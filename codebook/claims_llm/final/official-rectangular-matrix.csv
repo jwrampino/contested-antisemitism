@@ -1,0 +1,49 @@
+group,name,hypothesis,hypothesis_source,claims,claim_ids,ihra,nexus,jda
+G21,Targeting Israel as the Jewish collective,hostility toward Israel as an embodiment of the Jewish collective,refined,5,2-1 22-1 22-2 22-3 22-4,1,1,0
+G47,Jews controlling finance,Jews secretly controlling the world's economy,refined,5,7-11 60-2 53-2 60-1 27-2,1,1,1
+G58,Jews associated with wealth,associating Jews with wealth,refined,2,56-1 57-3,0,0,1
+G60,Jews' loyalty to Israel,Jews being loyal to Israel over their own countries,refined,5,11-1 67-1 30-2 56-3 65-2,1,1,1
+G61,Jews' loyalty to world Jewry,Jews having overriding loyalty to the Jewish people,refined,2,11-2 30-1,1,1,0
+G62,Holding Israel to different standards,criticizing Israel for conduct tolerated in other democracies,refined,3,13-1 13-2 81-3,1,0,-1
+G64,Blaming Jews for Israel's actions,blaming Jews for conduct attributed to Israel,refined,8,16-1 29-1 29-3 32-2 65-1 29-2 32-1 29-4,1,1,1
+G65,Blaming all Jews for others' acts,blaming Jews as a people for deeds attributed to other people,refined,5,8-1 8-2 8-4 8-3 8-5,1,0,0
+G70,Antisemitism accusations to silence Israel critics,using accusations of antisemitism to suppress criticism of Israel,refined,5,39-1 40-1 40-2 40-3 40-4,0,-1,0
+G73,Equality between river and sea,supporting full equality for everyone between the river and the sea,refined,6,71-1 71-2 71-3 71-4 71-5 70-3,0,0,-1
+G75,Jews controlling the media,Jews secretly controlling the media,refined,3,7-10 53-3 27-1,1,1,1
+G77,Justifying violence against Jews,endorsing violence against Jews for an extremist cause,refined,8,6-9 6-10 6-11 6-12 6-1 6-2 6-3 6-4,1,0,0
+G84,Negative depictions of Jews,depicting Jews with negative traits,refined,6,57-1 57-2 7-3 7-5 5-5 5-6,1,0,1
+G87,Understating the Holocaust death toll,denying the true scale of the Holocaust,refined,3,9-2 63-4 63-8,1,0,1
+G91,Denying Israeli Jews' equal existence,denying the right of Jews in Israel the equal right to exist as Jews,seed,8,68-3 68-4 68-1 68-2 12-1 36-1 35-1 35-2,1,1,1
+G98,Israel views shaped by harm from its creation,an attitude toward Israel shaped by harm suffered from Israel's creation,refined,2,45-5 45-7,0,-1,0
+G99,Zionism views shaped by harm from Israel's creation,an attitude toward Zionism shaped by harm suffered from Israel's creation,refined,2,45-6 45-8,0,-1,0
+G118,Criticism of Zionism,opposing Zionism,refined,4,38-1 42-1 42-2 42-3,0,-1,0
+G122,Anti-Jewish imagery applied to Israelis,portraying Israelis with classic anti-Jewish myths,refined,23,14-2 14-4 14-6 14-8 64-1 64-2 64-3 26-8 26-21 14-7 26-7 26-13 14-5 26-23 26-22 14-3 26-24 26-14 26-16 26-5 26-15 14-1 26-6,1,1,1
+G127,Denigrating Jewish identity over favoriable views of Israel,discrediting the Jewish identity of Jews seen as too supportive of Israel,refined,2,31-2 31-4,0,1,0
+G135,Jews falsifying the Holocaust,Jews as a people falsifying the history of the Holocaust,refined,2,10-1 10-2,1,0,0
+G136,Israel falsifying the Holocaust,Israel falsifying the history of the Holocaust,refined,2,10-3 10-4,1,0,0
+G141,Supporting Palestinian rights,supporting Palestinian rights under international law,refined,2,69-1 69-2,0,0,-1
+G146,Denying Jews basic rights,denying rights to Jews,refined,2,36-2 36-3,0,1,0
+G151,Opposing Zionism as nationalism,objecting to Zionism as a form of nationalism,refined,4,45-2 45-4 70-2 70-1,0,-1,-1
+G152,Opposing Israel out of anti-nationalism,opposing Israel out of opposition to a form of nationalism,refined,2,45-1 45-3,0,-1,0
+G153,Opposition to Israel,opposition to the State of Israel,refined,3,42-4 42-5 42-6,0,-1,0
+G162,Denying the Holocaust happened,the Nazi genocide of the Jews never having happened,refined,3,9-1 63-1 63-5,1,0,1
+G173,Portraying Israel as the ultimate evil,Israel as a sinister force,refined,7,61-3 61-4 61-1 61-2 28-2 28-5 27-4,0,1,1
+G177,Economic pressure against states,using economic pressure to protest a state,refined,3,78-1 78-2 78-3,0,0,-1
+G178,Nonviolent political action against Israel,nonviolent political pressure on Israel,refined,3,38-4 79-1 38-5,0,-1,-1
+G185,Allegations of collective Jewish power,making false allegations about the power of Jews as a collective,refined,6,7-2 7-6 7-4 7-8 7-13 7-9,1,0,0
+G186,Jews controlling governments,Jews controlling governments,refined,3,7-12 53-1 27-3,1,1,1
+G194,Blaming world problems on Zionism,blaming the world's problems on Zionism,refined,2,28-3 28-6,0,1,0
+G195,Provoking violence against Israel-connected Jews,provoking violence against Jews connected to Israel,seed,2,34-1 34-2,0,1,0
+G216,Denying Holocaust killing methods,denying the methods used to murder Jews in the Holocaust,refined,5,63-2 63-6 9-3 63-7 63-3,1,0,1
+G237,Jewish conspiracy to harm humanity,Jews being the cause of harm in the world,refined,5,4-1 28-1 28-4 52-1 4-2,1,1,1
+G243,Hatred toward Jews,hostility toward Jews for being Jewish,refined,9,0-1 48-5 21-2 20-2 48-3 20-1 21-1 21-3 48-1,1,1,1
+G245,Speech targeting Jewish institutions,hostility toward Jewish institutions for being Jewish,refined,5,1-3 1-4 48-2 48-4 48-6,1,0,1
+G263,false generalizations,making sweeping negative generalizations about a group of people,refined,5,7-1 7-7 56-2 49-1 49-2,1,0,1
+G265,Myths about Zionism,promoting portrayals of Zionism that echo anti-Jewish tropes,refined,8,26-1 26-2 26-3 26-4 26-9 26-10 26-11 26-12,0,1,0
+G267,Attitudes about Zionism,promoting attitudes toward Zionism that echo anti-Jewish tropes,refined,4,26-17 26-18 26-19 26-20,0,1,0
+G268,Criticism of Israel's policies,voicing objections to the State of Israel,refined,19,3-1 41-1 41-2 38-3 74-1 74-2 41-3 41-4 74-3 74-4 74-5 38-2 72-1 81-1 81-2 74-6 74-7 73-1 73-2,-1,-1,-1
+G271,Comparing Israel to historical cases,comparing Israel to other historical regimes,seed,3,15-1 77-1 77-2,1,0,-1
+G273,Demanding Jews condemn Israel,requiring Jews to publicly condemn Israel,seed,2,66-1 66-2,0,0,1
+G277,Attention to Israel,singling out Israel among other countries,refined,2,46-1 46-2,0,-1,0
+G278,Jews linked to evil,Jews being linked to the forces of evil,refined,3,51-1 53-4 53-5,0,0,1
+G281,Denigrating Jewish identity over critical views of Israel,undermining the Jewish identity of Jews perceived as too critical of Israel,refined,2,31-1 31-3,0,1,0
