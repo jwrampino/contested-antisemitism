@@ -1,0 +1,2109 @@
+[
+  {
+    "claim_id": "0-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement that antisemitism is a perception expressed as hatred of Jews; a belief a text could state.",
+    "edge": true
+  },
+  {
+    "claim_id": "1-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Rhetoric directed at Jewish individuals is speech a text can contain.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Rhetoric directed at non-Jewish individuals is a scope claim; unclear whether a text would state it as a position.",
+    "edge": true
+  },
+  {
+    "claim_id": "1-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Rhetoric directed at Jewish institutions or religious facilities is speech a text can contain.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Rhetoric directed at Jewish institutions or religious facilities is speech a text can contain.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-5",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack on persons, institutions or property cannot be identified from text.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-6",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack on persons, institutions or property cannot be identified from text.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-7",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack on persons, institutions or property cannot be identified from text.",
+    "edge": false
+  },
+  {
+    "claim_id": "1-8",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack on persons, institutions or property cannot be identified from text.",
+    "edge": false
+  },
+  {
+    "claim_id": "2-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Targeting Israel conceived as a Jewish collectivity is a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "3-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel is not antisemitic governs how to apply the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "4-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews conspire to harm humanity is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "4-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Blaming Jews for problems is a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "5-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Channel of expression (speech or writing); a form descriptor rather than a position.",
+    "edge": true
+  },
+  {
+    "claim_id": "5-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Channel of expression (speech or writing); a form descriptor rather than a position.",
+    "edge": true
+  },
+  {
+    "claim_id": "5-3",
+    "label": "drop",
+    "category": "other",
+    "reason": "Visual form is a medium that cannot be judged from the words of a text.",
+    "edge": true
+  },
+  {
+    "claim_id": "5-4",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Action or deeds are non-verbal acts not identifiable from text.",
+    "edge": true
+  },
+  {
+    "claim_id": "5-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Employing sinister stereotypes or negative traits is a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "5-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Employing sinister stereotypes or negative traits is a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Calling for killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Calling for killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Calling for killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Calling for killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Aiding killing or harming may be physical; a text could only express support for it.",
+    "edge": true
+  },
+  {
+    "claim_id": "6-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Aiding killing or harming may be physical; a text could only express support for it.",
+    "edge": true
+  },
+  {
+    "claim_id": "6-7",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Aiding killing or harming may be physical; a text could only express support for it.",
+    "edge": true
+  },
+  {
+    "claim_id": "6-8",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Aiding killing or harming may be physical; a text could only express support for it.",
+    "edge": true
+  },
+  {
+    "claim_id": "6-9",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Justifying killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-10",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Justifying killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-11",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Justifying killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "6-12",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Justifying killing or harming Jews in the name of an ideology is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-7",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-8",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-9",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-10",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-11",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-12",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "7-13",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Mendacious, dehumanizing or stereotypical allegation about Jews or Jewish power, stated in words.",
+    "edge": false
+  },
+  {
+    "claim_id": "8-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews as a people of responsibility for wrongdoing is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "8-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews as a people of responsibility for wrongdoing is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "8-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews as a people of responsibility for wrongdoing is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "8-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews as a people of responsibility for wrongdoing is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "8-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews as a people of responsibility for wrongdoing is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "9-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of an element of the Holocaust is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "9-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of an element of the Holocaust is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "9-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of an element of the Holocaust is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "9-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of an element of the Holocaust is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "10-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews or Israel of inventing or exaggerating the Holocaust is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "10-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews or Israel of inventing or exaggerating the Holocaust is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "10-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews or Israel of inventing or exaggerating the Holocaust is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "10-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews or Israel of inventing or exaggerating the Holocaust is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "11-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews of divided loyalty is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "11-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Accusing Jews of divided loyalty is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "12-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying Jewish self-determination or calling Israel racist is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "13-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Applying a double standard to Israel is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "13-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Applying a double standard to Israel is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "14-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using classic antisemitic symbols to characterize Israel or Israelis is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "14-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using classic antisemitic symbols to characterize Israel or Israelis is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "14-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using classic antisemitic symbols to characterize Israel or Israelis is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "14-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using classic antisemitic symbols to characterize Israel or Israelis is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "14-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using antisemitic images to characterize Israel; images are visual but a text can describe or invoke them.",
+    "edge": true
+  },
+  {
+    "claim_id": "14-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using antisemitic images to characterize Israel; images are visual but a text can describe or invoke them.",
+    "edge": true
+  },
+  {
+    "claim_id": "14-7",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using antisemitic images to characterize Israel; images are visual but a text can describe or invoke them.",
+    "edge": true
+  },
+  {
+    "claim_id": "14-8",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using antisemitic images to characterize Israel; images are visual but a text can describe or invoke them.",
+    "edge": true
+  },
+  {
+    "claim_id": "15-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Comparing Israeli policy to the Nazis is a speech act that reasonable coders may dispute as antisemitic.",
+    "edge": true
+  },
+  {
+    "claim_id": "16-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding Jews collectively responsible for Israel's actions is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "17-1",
+    "label": "drop",
+    "category": "other",
+    "reason": "Legal status of antisemitic acts is a legal fact, not a stance a text would state.",
+    "edge": true
+  },
+  {
+    "claim_id": "17-2",
+    "label": "drop",
+    "category": "other",
+    "reason": "Legal status of antisemitic acts is a legal fact, not a stance a text would state.",
+    "edge": true
+  },
+  {
+    "claim_id": "18-1",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-2",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-3",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-4",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-5",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-6",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-7",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-8",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-9",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-10",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-11",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-12",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-13",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-14",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-15",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-16",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-17",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-18",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-19",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "18-20",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Attacks on people or property selected by target identity are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "19-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of opportunities or services to Jews is a discriminatory act; a text could state endorsement.",
+    "edge": true
+  },
+  {
+    "claim_id": "19-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denial of opportunities or services to Jews is a discriminatory act; a text could state endorsement.",
+    "edge": true
+  },
+  {
+    "claim_id": "19-3",
+    "label": "drop",
+    "category": "other",
+    "reason": "Statement that discrimination is illegal is a legal fact, not a stance.",
+    "edge": true
+  },
+  {
+    "claim_id": "20-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Anti-Jewish beliefs or attitudes are stances a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "20-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Anti-Jewish beliefs or attitudes are stances a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "20-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Anti-Jewish actions are a general category that may be non-verbal.",
+    "edge": true
+  },
+  {
+    "claim_id": "20-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Anti-Jewish systemic conditions are a discriminatory condition, not a text stance.",
+    "edge": true
+  },
+  {
+    "claim_id": "21-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Negative beliefs or feelings about Jews are stances a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "21-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Negative beliefs or feelings about Jews are stances a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "21-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Hostile behavior toward Jews may be verbal or physical; the category is broad.",
+    "edge": true
+  },
+  {
+    "claim_id": "21-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Conditions that discriminate against or impede Jews are discriminatory conditions, not text stances.",
+    "edge": true
+  },
+  {
+    "claim_id": "21-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Conditions that discriminate against or impede Jews are discriminatory conditions, not text stances.",
+    "edge": true
+  },
+  {
+    "claim_id": "22-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Claim that Israel embodies collective Jewish organization or action and attracts or receives antisemitism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "22-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Claim that Israel embodies collective Jewish organization or action and attracts or receives antisemitism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "22-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Claim that Israel embodies collective Jewish organization or action and attracts or receives antisemitism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "22-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Claim that Israel embodies collective Jewish organization or action and attracts or receives antisemitism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "25-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on how to judge speech or conduct about Zionism or Israel; procedural guidance on applying the definition.",
+    "edge": false
+  },
+  {
+    "claim_id": "25-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on how to judge speech or conduct about Zionism or Israel; procedural guidance on applying the definition.",
+    "edge": false
+  },
+  {
+    "claim_id": "25-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on how to judge speech or conduct about Zionism or Israel; procedural guidance on applying the definition.",
+    "edge": false
+  },
+  {
+    "claim_id": "25-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on how to judge speech or conduct about Zionism or Israel; procedural guidance on applying the definition.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-7",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-8",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-9",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-10",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-11",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-12",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-13",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-14",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-15",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-16",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-17",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-18",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-19",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-20",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-21",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-22",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-23",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "26-24",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Promoting myths, stereotypes or attitudes about Zionism or Israel tied to antisemitic accusations is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "27-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Characterizing Israel as part of a Jewish control conspiracy is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "27-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Characterizing Israel as part of a Jewish control conspiracy is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "27-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Characterizing Israel as part of a Jewish control conspiracy is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "27-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Characterizing Israel as part of a Jewish control conspiracy is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "28-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Indiscriminately blaming suffering or injustice on a Jewish conspiracy, Israel or Zionism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "29-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding individuals or institutions culpable because they are Jewish for Israel's conduct is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "29-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding individuals or institutions culpable because they are Jewish for Israel's conduct is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "29-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding individuals or institutions culpable because they are Jewish for Israel's conduct is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "29-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding individuals or institutions culpable because they are Jewish for Israel's conduct is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "30-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Considering Jews a priori incapable of setting aside loyalty is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "30-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Considering Jews a priori incapable of setting aside loyalty is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "31-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denigrating or denying the Jewish identity of Jews who hold a 'wrong' Israel position is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "31-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denigrating or denying the Jewish identity of Jews who hold a 'wrong' Israel position is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "31-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denigrating or denying the Jewish identity of Jews who hold a 'wrong' Israel position is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "31-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denigrating or denying the Jewish identity of Jews who hold a 'wrong' Israel position is a speech act.",
+    "edge": false
+  },
+  {
+    "claim_id": "32-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using symbols that present all Jews as collectively guilty for Israel is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "32-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Using images that present Jews as collectively guilty; images are visual but can be described.",
+    "edge": true
+  },
+  {
+    "claim_id": "33-1",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack or harm against a Jew is a physical act.",
+    "edge": false
+  },
+  {
+    "claim_id": "33-2",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Physical attack or harm against a Jew is a physical act.",
+    "edge": false
+  },
+  {
+    "claim_id": "34-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Conveying hostility that provokes violence is a speech act; intent or irresponsibility is hard to judge from text.",
+    "edge": true
+  },
+  {
+    "claim_id": "34-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Conveying hostility that provokes violence is a speech act; intent or irresponsibility is hard to judge from text.",
+    "edge": true
+  },
+  {
+    "claim_id": "35-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Treating Israel negatively based on denying Jews self-definition or self-determination is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "35-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Treating Israel negatively based on denying Jews self-definition or self-determination is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "36-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Advocating a political solution that denies Jewish self-determination is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "36-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying Jews physical safety or full rights is a discriminatory condition or act; unclear if a text would state it.",
+    "edge": true
+  },
+  {
+    "claim_id": "36-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying Jews physical safety or full rights is a discriminatory condition or act; unclear if a text would state it.",
+    "edge": true
+  },
+  {
+    "claim_id": "37-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Treating Israel differently solely because it is Jewish is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "38-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel or Zionism should not be deemed antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "38-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel or Zionism should not be deemed antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "38-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel or Zionism should not be deemed antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "38-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel or Zionism should not be deemed antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "38-5",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel or Zionism should not be deemed antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "39-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evaluative claim that accusations of antisemitism suppress criticism; a stance a text can state, not about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "40-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evaluative claim about the effects of accusations of antisemitism; a stance a text can state, not about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "40-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evaluative claim about the effects of accusations of antisemitism; a stance a text can state, not about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "40-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evaluative claim about the effects of accusations of antisemitism; a stance a text can state, not about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "40-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evaluative claim about the effects of accusations of antisemitism; a stance a text can state, not about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "41-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel is not per se antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "41-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel is not per se antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "41-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel is not per se antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "41-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that criticism of Israel is not per se antisemitic; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-5",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "42-6",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that opposition to Zionism or Israel does not necessarily reflect anti-Jewish animus; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "43-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Illustrative example of opposing nationalism, a stance a text could express; framed as an example.",
+    "edge": true
+  },
+  {
+    "claim_id": "43-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Illustrative example of opposing nationalism, a stance a text could express; framed as an example.",
+    "edge": true
+  },
+  {
+    "claim_id": "44-1",
+    "label": "drop",
+    "category": "incidental_detail",
+    "reason": "Background explanation of a possible motive; does not state a position a text could be coded for.",
+    "edge": true
+  },
+  {
+    "claim_id": "44-2",
+    "label": "drop",
+    "category": "incidental_detail",
+    "reason": "Background explanation of a possible motive; does not state a position a text could be coded for.",
+    "edge": true
+  },
+  {
+    "claim_id": "45-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that attitudes toward Israel or Zionism do not necessarily constitute antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "45-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that attitudes toward Israel or Zionism do not necessarily constitute antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "45-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that attitudes toward Israel or Zionism do not necessarily constitute antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "45-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that attitudes toward Israel or Zionism do not necessarily constitute antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "46-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that disproportionate attention to Israel is not proof of antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "46-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that disproportionate attention to Israel is not proof of antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "48-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement of discrimination, prejudice or hostility against Jews as Jews; a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "48-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement applied to Jewish institutions as Jewish; unclear how a text would state it.",
+    "edge": true
+  },
+  {
+    "claim_id": "48-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement of discrimination, prejudice or hostility against Jews as Jews; a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "48-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement applied to Jewish institutions as Jewish; unclear how a text would state it.",
+    "edge": true
+  },
+  {
+    "claim_id": "48-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement of discrimination, prejudice or hostility against Jews as Jews; a stance a text can express.",
+    "edge": false
+  },
+  {
+    "claim_id": "48-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Definitional statement applied to Jewish institutions as Jewish; unclear how a text would state it.",
+    "edge": true
+  },
+  {
+    "claim_id": "48-7",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Violence against Jews or Jewish institutions is a physical act.",
+    "edge": true
+  },
+  {
+    "claim_id": "48-8",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Violence against Jews or Jewish institutions is a physical act.",
+    "edge": true
+  },
+  {
+    "claim_id": "49-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Essentializing or sweeping negative generalization about a population is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "49-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Essentializing or sweeping negative generalization about a population is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "50-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Statement that racism in general applies to antisemitism is a rule on how to read the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "51-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews are linked to the forces of evil is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "52-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief in a Jewish conspiracy with hidden power is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "53-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews control governments, banks or media, or spread disease, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "53-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews control governments, banks or media, or spread disease, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "53-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews control governments, banks or media, or spread disease, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "53-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews control governments, banks or media, or spread disease, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "53-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Belief that Jews control governments, banks or media, or spread disease, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "54-1",
+    "label": "drop",
+    "category": "other",
+    "reason": "General observation that features can be instrumentalized; not a stance about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "55-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Channel of expression (words); a form descriptor rather than a position.",
+    "edge": true
+  },
+  {
+    "claim_id": "55-2",
+    "label": "drop",
+    "category": "other",
+    "reason": "Visual form is a medium that cannot be judged from the words of a text.",
+    "edge": true
+  },
+  {
+    "claim_id": "55-3",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Action or deeds are non-verbal acts not identifiable from text.",
+    "edge": true
+  },
+  {
+    "claim_id": "56-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Utterance that all Jews share a negative trait is a stereotype a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "56-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Utterance that all Jews share a negative trait is a stereotype a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "56-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Utterance that all Jews share a negative trait is a stereotype a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "57-1",
+    "label": "drop",
+    "category": "other",
+    "reason": "Visual caricature depiction cannot be judged from words unless described.",
+    "edge": true
+  },
+  {
+    "claim_id": "57-2",
+    "label": "drop",
+    "category": "other",
+    "reason": "Visual caricature depiction cannot be judged from words unless described.",
+    "edge": true
+  },
+  {
+    "claim_id": "57-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Stereotype that Jews are associated with wealth is a belief; generality of 'associated' is unclear.",
+    "edge": true
+  },
+  {
+    "claim_id": "58-1",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Assault, attacking a synagogue or daubing graves are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "58-2",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Assault, attacking a synagogue or daubing graves are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "58-3",
+    "label": "drop",
+    "category": "physical_act",
+    "reason": "Assault, attacking a synagogue or daubing graves are physical acts.",
+    "edge": false
+  },
+  {
+    "claim_id": "58-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Refusing to hire or promote Jews is a non-violent discriminatory act; a text could state endorsement.",
+    "edge": true
+  },
+  {
+    "claim_id": "58-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Refusing to hire or promote Jews is a non-violent discriminatory act; a text could state endorsement.",
+    "edge": true
+  },
+  {
+    "claim_id": "59-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Describes forms antisemitism can take; a rule for how to read the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "59-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Describes forms antisemitism can take; a rule for how to read the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "59-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Describes forms antisemitism can take; a rule for how to read the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "59-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Describes forms antisemitism can take; a rule for how to read the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "60-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Worked example showing how to read coded speech; procedural guidance.",
+    "edge": true
+  },
+  {
+    "claim_id": "60-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Worked example showing how to read coded speech; procedural guidance.",
+    "edge": true
+  },
+  {
+    "claim_id": "61-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Guidance on reading portrayals of Israel as coded antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "61-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Guidance on reading portrayals of Israel as coded antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "61-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Guidance on reading portrayals of Israel as coded antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "61-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Guidance on reading portrayals of Israel as coded antisemitism; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "62-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that identifying coded speech requires context and judgement.",
+    "edge": false
+  },
+  {
+    "claim_id": "62-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule that identifying coded speech requires context and judgement.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-5",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-6",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-7",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "63-8",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holocaust denial or minimization is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "64-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Applying classic antisemitic symbols or stereotypes to Israel is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "64-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Applying antisemitic images to Israel; images are visual but can be described.",
+    "edge": true
+  },
+  {
+    "claim_id": "64-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Applying classic antisemitic symbols or stereotypes to Israel is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "65-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding Jews collectively responsible for Israel, or treating them as its agents, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "65-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Holding Jews collectively responsible for Israel, or treating them as its agents, is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "66-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Demanding that Jews publicly condemn Israel or Zionism is a coercive speech act; coding is contestable.",
+    "edge": true
+  },
+  {
+    "claim_id": "66-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Demanding that Jews publicly condemn Israel or Zionism is a coercive speech act; coding is contestable.",
+    "edge": true
+  },
+  {
+    "claim_id": "67-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Assuming non-Israeli Jews are more loyal to Israel is a belief a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "68-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying the right of Jews in Israel to exist or flourish is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "68-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying the right of Jews in Israel to exist or flourish is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "68-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying the right of Jews in Israel to exist or flourish is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "68-4",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Denying the right of Jews in Israel to exist or flourish is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "69-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Supporting Palestinian rights is a political stance; it is a safe-harbor example, so relevance is disputed.",
+    "edge": true
+  },
+  {
+    "claim_id": "69-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Supporting Palestinian rights is a political stance; it is a safe-harbor example, so relevance is disputed.",
+    "edge": true
+  },
+  {
+    "claim_id": "70-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Criticizing or opposing Zionism as a form of nationalism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "70-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Criticizing or opposing Zionism as a form of nationalism is a stance a text can state.",
+    "edge": false
+  },
+  {
+    "claim_id": "70-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Arguing for specific constitutional arrangements is a political position; framed as a safe-harbor example.",
+    "edge": true
+  },
+  {
+    "claim_id": "71-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that supporting these arrangements is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "71-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that supporting these arrangements is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "71-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that supporting these arrangements is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "71-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that supporting these arrangements is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "71-5",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that supporting these arrangements is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "72-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Evidence-based criticism of Israel as a state is a stance a text can state; framed as a protected example.",
+    "edge": true
+  },
+  {
+    "claim_id": "73-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on what criticism of Israel covers; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "73-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on what criticism of Israel covers; procedural guidance on applying the definition.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-4",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-5",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-6",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "74-7",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Scope statement on which Israeli policies or practices criticism may cover; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "75-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that pointing out racial discrimination is not antisemitic; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "76-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on which norms of debate apply to Israel; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "76-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Rule on which norms of debate apply to Israel; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "77-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that comparing Israel to other cases is not antisemitic in itself; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "77-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that comparing Israel to other cases is not antisemitic in itself; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "78-1",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Boycott, divestment or sanctions as protest is a stance a text can state; contested as a protected example.",
+    "edge": true
+  },
+  {
+    "claim_id": "78-2",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Boycott, divestment or sanctions as protest is a stance a text can state; contested as a protected example.",
+    "edge": true
+  },
+  {
+    "claim_id": "78-3",
+    "label": "keep",
+    "category": "keep",
+    "reason": "Boycott, divestment or sanctions as protest is a stance a text can state; contested as a protected example.",
+    "edge": true
+  },
+  {
+    "claim_id": "79-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that boycotts against Israel are not antisemitic in themselves; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "80-1",
+    "label": "drop",
+    "category": "other",
+    "reason": "Legal statement about protection of political speech; not a belief or stance about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "80-2",
+    "label": "drop",
+    "category": "other",
+    "reason": "Legal statement about protection of political speech; not a belief or stance about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "80-3",
+    "label": "drop",
+    "category": "other",
+    "reason": "Legal statement about protection of political speech; not a belief or stance about Jews.",
+    "edge": true
+  },
+  {
+    "claim_id": "81-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that excessive or contentious criticism is not antisemitic in itself; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "81-2",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that excessive or contentious criticism is not antisemitic in itself; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "81-3",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "Classification rule that excessive or contentious criticism is not antisemitic in itself; procedural.",
+    "edge": true
+  },
+  {
+    "claim_id": "82-1",
+    "label": "drop",
+    "category": "exhortation_procedural",
+    "reason": "General rule on where the line between antisemitic and non-antisemitic speech falls; procedural.",
+    "edge": false
+  }
+]
