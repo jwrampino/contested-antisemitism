@@ -1,0 +1,16 @@
+{
+ "opus": {
+  "batch_id": "msgbatch_01RjWQNLyhH1GzNKeqyAiBzA",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "prompt_hash": "9be229fa5c",
+  "submitted": "2026-12-05T15:53:09"
+ },
+ "sol": {
+  "batch_id": "batch_6b1487c7c3748190822385a1a964d594",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "prompt_hash": "9be229fa5c",
+  "submitted": "2026-12-05T15:53:11"
+ }
+}

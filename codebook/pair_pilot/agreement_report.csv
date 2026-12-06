@@ -1,0 +1,39 @@
+level,measure,models,value,ci95,n
+6 words,"krippendorff alpha, all models, words marked by any",all models,0.531,"[0.291, 0.677]",n 3946
+1 pair,pairs judged by both,opus vs sol,76.0,,
+1 pair,"pairs with a match, opus",opus vs sol,7.0,,
+1 pair,"pairs with a match, sol",opus vs sol,4.0,,
+1 pair,dice on pairs with a match,opus vs sol,0.727,"[0.308, 1.000]",
+1 pair,cohen kappa on has a match,opus vs sol,0.708,"[0.277, 1.000]",
+2 claim,"claims, opus",opus vs sol,368.0,,
+2 claim,"claims, sol",opus vs sol,492.0,,
+2 claim,"mean best overlap, opus to sol",opus vs sol,0.785,"[0.771, 0.809]",
+2 claim,"mean best overlap, sol to opus",opus vs sol,0.699,"[0.663, 0.729]",
+2 claim,soft f1,opus vs sol,0.739,"[0.714, 0.767]",
+2 claim,"any-match f1, overlap >= 0.01",opus vs sol,0.988,"[0.981, 0.996]",
+2 claim,"any-match f1, overlap >= 0.5",opus vs sol,0.889,"[0.856, 0.932]",
+2 claim,"any-match f1, overlap >= 0.8",opus vs sol,0.468,"[0.417, 0.536]",
+2 claim,"any-match f1, overlap >= 1.0",opus vs sol,0.205,"[0.153, 0.245]",
+2 claim,"share with no overlap, opus",opus vs sol,0.005,"[0.000, 0.009]",
+2 claim,"share with no overlap, sol",opus vs sol,0.018,"[0.004, 0.036]",
+2 claim,"mean counterparts at overlap >= 0.2, opus",opus vs sol,2.489,"[2.199, 3.055]",
+2 claim,"mean counterparts at overlap >= 0.2, sol",opus vs sol,1.862,"[1.705, 2.058]",
+2 claim,"share with 2 or more counterparts, opus",opus vs sol,0.609,"[0.510, 0.734]",
+2 claim,"share with 2 or more counterparts, sol",opus vs sol,0.433,"[0.380, 0.492]",
+3 field,behavior soft f1,opus vs sol,0.668,"[0.636, 0.713]","opus 0.705, sol 0.636"
+3 field,target soft f1,opus vs sol,0.779,"[0.740, 0.837]","opus 0.823, sol 0.74"
+4 match,"matches, opus",opus vs sol,13.0,,
+4 match,"matches, sol",opus vs sol,9.0,,
+4 match,soft f1,opus vs sol,0.34,"[0.199, 0.493]",
+4 match,"any-match f1, overlap >= 0.01",opus vs sol,0.762,"[0.481, 1.000]",
+4 match,"any-match f1, overlap >= 0.5",opus vs sol,0.396,"[0.018, 0.857]",
+4 match,"any-match f1, overlap >= 0.8",opus vs sol,0.0,"[0.000, 0.000]",
+4 match,"any-match f1, overlap >= 1.0",opus vs sol,0.0,"[0.000, 0.000]",
+5 labels,"polarity agreement, weighted by overlap",opus vs sol,1.0,"[1.000, 1.000]",n 849
+5 labels,"status agreement, weighted by overlap",opus vs sol,0.966,"[0.921, 0.991]",n 849
+5 labels,"polarity agreement, overlap >= 0.5",opus vs sol,1.0,"[1.000, 1.000]","n 349, with -1 36"
+5 labels,"polarity kappa, overlap >= 0.5",opus vs sol,1.0,"[1.000, 1.000]",
+5 labels,"status agreement, overlap >= 0.5",opus vs sol,0.96,"[0.913, 0.992]",n 349
+5 labels,"status kappa, overlap >= 0.5",opus vs sol,0.593,"[0.228, 0.890]",
+6 words,"agreement, words marked by either model",opus vs sol,0.832,"[0.796, 0.871]",n 3946
+6 words,"cohen kappa, words marked by either model",opus vs sol,0.533,"[0.298, 0.679]",

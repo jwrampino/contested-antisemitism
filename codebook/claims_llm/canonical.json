@@ -1,0 +1,1118 @@
+{
+ "canonical": {
+  "2": {
+   "sentence": "Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.",
+   "claims": [
+    "Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "3": {
+   "sentence": "However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.",
+   "claims": [
+    "However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "4": {
+   "sentence": "Antisemitism frequently charges Jews with conspiring to harm humanity, and it is often used to blame Jews for “why things go wrong.”",
+   "claims": [
+    "Antisemitism frequently charges Jews with conspiring to harm humanity.",
+    "Antisemitism is often used to blame Jews for \"why things go wrong.\""
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "6": {
+   "sentence": "Calling for, aiding, or justifying the killing or harming of Jews in the name of a radical ideology or an extremist view of religion.",
+   "claims": [
+    "Calling for the killing of Jews in the name of a radical ideology.",
+    "Calling for the killing of Jews in the name of an extremist view of religion.",
+    "Calling for the harming of Jews in the name of a radical ideology.",
+    "Calling for the harming of Jews in the name of an extremist view of religion.",
+    "aiding the killing of Jews in the name of a radical ideology.",
+    "aiding the killing of Jews in the name of an extremist view of religion.",
+    "aiding the harming of Jews in the name of a radical ideology.",
+    "aiding the harming of Jews in the name of an extremist view of religion.",
+    "justifying the killing of Jews in the name of a radical ideology.",
+    "justifying the killing of Jews in the name of an extremist view of religion.",
+    "justifying the harming of Jews in the name of a radical ideology.",
+    "justifying the harming of Jews in the name of an extremist view of religion."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "9": {
+   "sentence": "Denying the fact, scope, mechanisms (e.g. gas chambers) or intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).",
+   "claims": [
+    "Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).",
+    "Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).",
+    "Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).",
+    "Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust)."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "10": {
+   "sentence": "Accusing the Jews as a people, or Israel as a state, of inventing or exaggerating the Holocaust.",
+   "claims": [
+    "Accusing the Jews as a people of inventing the Holocaust.",
+    "Accusing the Jews as a people of exaggerating the Holocaust.",
+    "Accusing Israel as a state of inventing the Holocaust.",
+    "Accusing Israel as a state of exaggerating the Holocaust."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "11": {
+   "sentence": "Accusing Jewish citizens of being more loyal to Israel, or to the alleged priorities of Jews worldwide, than to the interests of their own nations.",
+   "claims": [
+    "Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.",
+    "Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "12": {
+   "sentence": "Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.",
+   "claims": [
+    "Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "13": {
+   "sentence": "Applying double standards by requiring of it a behavior not expected or demanded of any other democratic nation.",
+   "claims": [
+    "Applying double standards by requiring of it a behavior not expected of any other democratic nation.",
+    "Applying double standards by requiring of it a behavior not demanded of any other democratic nation."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "14": {
+   "sentence": "Using the symbols and images associated with classic antisemitism (e.g., claims of Jews killing Jesus or blood libel) to characterize Israel or Israelis.",
+   "claims": [
+    "Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",
+    "Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",
+    "Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.",
+    "Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.",
+    "Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",
+    "Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",
+    "Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.",
+    "Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "15": {
+   "sentence": "Drawing comparisons of contemporary Israeli policy to that of the Nazis.",
+   "claims": [
+    "Drawing comparisons of contemporary Israeli policy to that of the Nazis."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "16": {
+   "sentence": "Holding Jews collectively responsible for actions of the state of Israel.",
+   "claims": [
+    "Holding Jews collectively responsible for actions of the state of Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "17": {
+   "sentence": "Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust or distribution of antisemitic materials in some countries).",
+   "claims": [
+    "Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).",
+    "Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries)."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "18": {
+   "sentence": "Criminal acts are antisemitic when the targets of attacks, whether they are people or property – such as buildings, schools, places of worship and cemeteries – are selected because they are, or are perceived to be, Jewish or linked to Jews.",
+   "claims": [
+    "Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.",
+    "Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "19": {
+   "sentence": "Antisemitic discrimination is the denial to Jews of opportunities or services available to others and is illegal in many countries.",
+   "claims": [
+    "Antisemitic discrimination is the denial to Jews of opportunities available to others.",
+    "Antisemitic discrimination is the denial to Jews of services available to others.",
+    "Antisemitic discrimination is illegal in many countries."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "20": {
+   "sentence": "Antisemitism consists of anti-Jewish beliefs, attitudes, actions or systemic conditions.",
+   "claims": [
+    "Antisemitism consists of anti-Jewish beliefs.",
+    "Antisemitism consists of anti-Jewish attitudes.",
+    "Antisemitism consists of anti-Jewish actions.",
+    "Antisemitism consists of anti-Jewish systemic conditions."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "21": {
+   "sentence": "It includes negative beliefs and feelings about Jews, hostile behavior directed against Jews (because they are Jews), and conditions that discriminate against Jews and significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.",
+   "claims": [
+    "It includes negative beliefs about Jews.",
+    "It includes negative feelings about Jews.",
+    "It includes hostile behavior directed against Jews (because they are Jews).",
+    "It includes conditions that discriminate against Jews.",
+    "It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "25": {
+   "sentence": "Whether speech or conduct about Zionism and Israel is antisemitic should be based on the standards for speech or conduct that apply to antisemitic behavior in general.",
+   "claims": [
+    "Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.",
+    "Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.",
+    "Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.",
+    "Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "26": {
+   "sentence": "It is antisemitic to promote myths, stereotypes or attitudes about Zionism and/or Israel that derive from and/or reinforce antisemitic accusations and tropes.",
+   "claims": [
+    "It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.",
+    "It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.",
+    "It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.",
+    "It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.",
+    "It is antisemitic to promote myths about Israel that derive from antisemitic accusations.",
+    "It is antisemitic to promote myths about Israel that derive from antisemitic tropes.",
+    "It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.",
+    "It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.",
+    "It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.",
+    "It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.",
+    "It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.",
+    "It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.",
+    "It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.",
+    "It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.",
+    "It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.",
+    "It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.",
+    "It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.",
+    "It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.",
+    "It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.",
+    "It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.",
+    "It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.",
+    "It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.",
+    "It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.",
+    "It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "28": {
+   "sentence": "Indiscriminately blaming suffering and injustices around the world on a hidden Jewish conspiracy or of being the maligning hand of Israel or Zionism.",
+   "claims": [
+    "Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.",
+    "Indiscriminately blaming suffering around the world of being the maligning hand of Israel.",
+    "Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.",
+    "Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.",
+    "Indiscriminately blaming injustices around the world of being the maligning hand of Israel.",
+    "Indiscriminately blaming injustices around the world of being the maligning hand of Zionism."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "29": {
+   "sentence": "Holding individuals or institutions, because they are Jewish and a priori culpable of real or imagined wrongdoing committed by Israel.",
+   "claims": [
+    "Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",
+    "Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.",
+    "Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",
+    "Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "30": {
+   "sentence": "Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people and/or Israel.",
+   "claims": [
+    "Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.",
+    "Considering Jews to be a priori incapable of setting aside their loyalty to Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "32": {
+   "sentence": "It is antisemitic to use symbols and images that present all Jews as collectively guilty for the actions of the State of Israel.",
+   "claims": [
+    "It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.",
+    "It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "33": {
+   "sentence": "It is antisemitic to attack and/or physically harm a Jew because of her/his relationship to Israel.",
+   "claims": [
+    "It is antisemitic to attack a Jew because of her/his relationship to Israel.",
+    "It is antisemitic to physically harm a Jew because of her/his relationship to Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "34": {
+   "sentence": "It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally or irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.",
+   "claims": [
+    "It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.",
+    "It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "35": {
+   "sentence": "It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people and/or to exercise any form of self-determination.",
+   "claims": [
+    "It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.",
+    "It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "37": {
+   "sentence": "It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.",
+   "claims": [
+    "It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "38": {
+   "sentence": "As a general rule, criticism of Zionism and Israel, opposition to Israel’s policies, or nonviolent political action directed at the State of Israel and/or its policies should not, as such, be deemed antisemitic.",
+   "claims": [
+    "As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.",
+    "As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",
+    "As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.",
+    "As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.",
+    "As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "39": {
+   "sentence": "Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.",
+   "claims": [
+    "Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "40": {
+   "sentence": "It distracts attention from bona fide antisemitism, infringes on the principle of freedom of expression, and militates against constructive dialogue and debate among people with differing opinions.",
+   "claims": [
+    "It distracts attention from bona fide antisemitism.",
+    "It infringes on the principle of freedom of expression.",
+    "It militates against constructive dialogue among people with differing opinions.",
+    "It militates against constructive debate among people with differing opinions."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "41": {
+   "sentence": "Even contentious, strident, or harsh criticism of Israel for its policies and actions, including those that led to the creation of Israel, is not per se illegitimate or antisemitic.",
+   "claims": [
+    "Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.",
+    "Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.",
+    "Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.",
+    "Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "43": {
+   "sentence": "For example, someone might oppose the principle of nationalism or ethnonationalist ideology.",
+   "claims": [
+    "For example, someone might oppose the principle of nationalism.",
+    "For example, someone might oppose ethnonationalist ideology."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "45": {
+   "sentence": "These motivations or attitudes toward Israel and/or Zionism do not necessarily constitute antisemitic behavior.",
+   "claims": [
+    "These motivations toward Israel do not necessarily constitute antisemitic behavior.",
+    "These motivations toward Zionism do not necessarily constitute antisemitic behavior.",
+    "These attitudes toward Israel do not necessarily constitute antisemitic behavior.",
+    "These attitudes toward Zionism do not necessarily constitute antisemitic behavior."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "46": {
+   "sentence": "Paying disproportionate attention to Israel and treating Israel differently than other countries is not prima facie proof of antisemitism.",
+   "claims": [
+    "Paying disproportionate attention to Israel is not prima facie proof of antisemitism.",
+    "Treating Israel differently than other countries is not prima facie proof of antisemitism."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "50": {
+   "sentence": "What is true of racism in general is true of antisemitism in particular.",
+   "claims": [
+    "What is true of racism in general is true of antisemitism in particular."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "51": {
+   "sentence": "What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.",
+   "claims": [
+    "What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "52": {
+   "sentence": "This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which “the Jews” possess hidden power that they use to promote their own collective agenda at the expense of other people.",
+   "claims": [
+    "This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which \"the Jews\" possess hidden power that they use to promote their own collective agenda at the expense of other people."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "53": {
+   "sentence": "This linkage between Jews and evil continues in the present: in the fantasy that “the Jews” control governments with a “hidden hand”, that they own the banks, control the media, act as “a state within a state”, and are responsible for spreading disease (such as Covid-19).",
+   "claims": [
+    "This linkage between Jews and evil continues in the present: in the fantasy that \"the Jews\" control governments with a \"hidden hand\".",
+    "This linkage between Jews and evil continues in the present: in the fantasy that \"the Jews\" own the banks.",
+    "This linkage between Jews and evil continues in the present: in the fantasy that \"the Jews\" control the media.",
+    "This linkage between Jews and evil continues in the present: in the fantasy that \"the Jews\" act as \"a state within a state\".",
+    "This linkage between Jews and evil continues in the present: in the fantasy that \"the Jews\" are responsible for spreading disease (such as Covid-19)."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "54": {
+   "sentence": "All these features can be instrumentalized by different (and even antagonistic) political causes.",
+   "claims": [
+    "All these features can be instrumentalized by different (and even antagonistic) political causes."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "55": {
+   "sentence": "Antisemitism can be manifested in words, visual images, and deeds.",
+   "claims": [
+    "Antisemitism can be manifested in words.",
+    "Antisemitism can be manifested in visual images.",
+    "Antisemitism can be manifested in deeds."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "56": {
+   "sentence": "Examples of antisemitic words include utterances that all Jews are wealthy, inherently stingy, or unpatriotic.",
+   "claims": [
+    "Examples of antisemitic words include utterances that all Jews are wealthy.",
+    "Examples of antisemitic words include utterances that all Jews are inherently stingy.",
+    "Examples of antisemitic words include utterances that all Jews are unpatriotic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "57": {
+   "sentence": "In antisemitic caricatures, Jews are often depicted as grotesque, with big noses and associated with wealth.",
+   "claims": [
+    "In antisemitic caricatures, Jews are often depicted as grotesque.",
+    "In antisemitic caricatures, Jews are often depicted with big noses.",
+    "In antisemitic caricatures, Jews are often associated with wealth."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "59": {
+   "sentence": "Antisemitism can be direct or indirect, explicit or coded.",
+   "claims": [
+    "Antisemitism can be direct.",
+    "Antisemitism can be indirect.",
+    "Antisemitism can be explicit.",
+    "Antisemitism can be coded."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "60": {
+   "sentence": "For example, “the Rothschilds control the world” is a coded statement about the alleged power of “the Jews” over banks and international finance.",
+   "claims": [
+    "For example, \"the Rothschilds control the world\" is a coded statement about the alleged power of \"the Jews\" over banks.",
+    "For example, \"the Rothschilds control the world\" is a coded statement about the alleged power of \"the Jews\" over international finance."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "61": {
+   "sentence": "Similarly, portraying Israel as the ultimate evil or grossly exaggerating its actual influence can be a coded way of racializing and stigmatizing Jews.",
+   "claims": [
+    "Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.",
+    "Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.",
+    "Similarly, grossly exaggerating its actual influence can be a coded way of racializing Jews.",
+    "Similarly, grossly exaggerating its actual influence can be a coded way of stigmatizing Jews."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "62": {
+   "sentence": "In many cases, identifying coded speech is a matter of context and judgement, taking account of these guidelines.",
+   "claims": [
+    "In many cases, identifying coded speech is a matter of context, taking account of these guidelines.",
+    "In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "64": {
+   "sentence": "Applying the symbols, images, and negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.",
+   "claims": [
+    "Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.",
+    "Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.",
+    "Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "65": {
+   "sentence": "Holding Jews collectively responsible for Israel’s conduct or treating Jews, simply because they are Jewish, as agents of Israel.",
+   "claims": [
+    "Holding Jews collectively responsible for Israel's conduct.",
+    "Treating Jews, simply because they are Jewish, as agents of Israel."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "66": {
+   "sentence": "Requiring people, because they are Jewish, publicly to condemn Israel or Zionism (for example, at a political meeting).",
+   "claims": [
+    "Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).",
+    "Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting)."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "67": {
+   "sentence": "Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.",
+   "claims": [
+    "Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "68": {
+   "sentence": "Denying the right of Jews in the State of Israel to exist and flourish, collectively and individually, as Jews, in accordance with the principle of equality.",
+   "claims": [
+    "Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.",
+    "Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.",
+    "Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.",
+    "Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "72": {
+   "sentence": "Evidence-based criticism of Israel as a state.",
+   "claims": [
+    "Evidence-based criticism of Israel as a state."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "73": {
+   "sentence": "This includes its institutions and founding principles.",
+   "claims": [
+    "This includes its institutions.",
+    "This includes its founding principles."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "75": {
+   "sentence": "It is not antisemitic to point out systematic racial discrimination.",
+   "claims": [
+    "It is not antisemitic to point out systematic racial discrimination."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "76": {
+   "sentence": "In general, the same norms of debate that apply to other states and to other conflicts over national self-determination apply in the case of Israel and Palestine.",
+   "claims": [
+    "In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.",
+    "In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "77": {
+   "sentence": "Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism or apartheid.",
+   "claims": [
+    "Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.",
+    "Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "78": {
+   "sentence": "Boycott, divestment, and sanctions are commonplace, non-violent forms of political protest against states.",
+   "claims": [
+    "Boycott are commonplace, non-violent forms of political protest against states.",
+    "Divestment are commonplace, non-violent forms of political protest against states.",
+    "Sanctions are commonplace, non-violent forms of political protest against states."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "79": {
+   "sentence": "In the Israeli case they are not, in and of themselves, antisemitic.",
+   "claims": [
+    "In the Israeli case they are not, in and of themselves, antisemitic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "81": {
+   "sentence": "Criticism that some may see as excessive or contentious, or as reflecting a “double standard”, is not, in and of itself, antisemitic.",
+   "claims": [
+    "Criticism that some may see as excessive is not, in and of itself, antisemitic.",
+    "Criticism that some may see as contentious is not, in and of itself, antisemitic.",
+    "Criticism that some may see as reflecting a \"double standard\", is not, in and of itself, antisemitic."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  },
+  "82": {
+   "sentence": "In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.",
+   "claims": [
+    "In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech."
+   ],
+   "how": "all models in one run",
+   "found_by": [
+    "opus:run_4",
+    "sol:run_4",
+    "gemini:run_4",
+    "opus:run_5",
+    "sol:run_5",
+    "gemini:run_5"
+   ],
+   "qualifying_sets": 1
+  }
+ },
+ "review": [
+  0,
+  1,
+  5,
+  7,
+  8,
+  22,
+  23,
+  24,
+  27,
+  31,
+  36,
+  42,
+  44,
+  47,
+  49,
+  69,
+  71,
+  74,
+  80
+ ]
+}

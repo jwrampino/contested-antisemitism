@@ -1,0 +1,60 @@
+{
+ "poll_seconds": 30,
+ "instructions": "You split one sentence from a definition of antisemitism into individual claims. A claim is one behavior or belief and its target, written as a sentence.\n\nEach claim must be the original sentence with some words deleted. Use only words from the sentence, in the same order. Do not add, reword or reorder anything.\n\nRules:\n1. If a sentence lists several behaviors, beliefs or things that share a target or an object, write one claim for each item and keep the shared words in every claim.\n2. If lists are nested, write one claim for each combination.\n3. Split a list of common nouns or verbs. Split \"or\" between names, as in \"Israel or Zionism\". Do not split \"and\" between names of the parties to one relation, as in \"Jews and Palestinians\" or \"Israel and Palestine\". Never split \"between X and Y\".\n4. Keep a list of modifiers together when it only describes one thing, as in \"political, religious or social life\". Split a pair of modifiers that gives the scope of a claim when each part could be asserted or denied separately and could match a different aspect, as in \"publicly and privately\".\n5. Keep each item's own object and conditions with that item, as in \"refusing to hire people because they are Jewish\" or \"because she or he is Jewish\".\n6. Name the subject in every claim. If the sentence refers to the subject with a pronoun, use the noun it refers to.\n7. A phrase that follows a list belongs to every item it modifies in context, and only to those items. Decide from the meaning of the sentence.\n8. If a sentence has a single claim, return it unchanged.\n\nReturn only JSON in this form: {\"claims\": [\"...\", \"...\"]}\n\nExample 1\nSentence: Antisemitism is discrimination, prejudice, hostility or violence against Jews as Jews (or Jewish institutions as Jewish).\nClaims: {\"claims\": [\"Antisemitism is discrimination against Jews as Jews.\", \"Antisemitism is discrimination against Jewish institutions as Jewish.\", \"Antisemitism is prejudice against Jews as Jews.\", \"Antisemitism is prejudice against Jewish institutions as Jewish.\", \"Antisemitism is hostility against Jews as Jews.\", \"Antisemitism is hostility against Jewish institutions as Jewish.\", \"Antisemitism is violence against Jews as Jews.\", \"Antisemitism is violence against Jewish institutions as Jewish.\"]}\n\nExample 2\nSentence: Examples of antisemitic deeds are: assaulting someone because she or he is Jewish, attacking a synagogue, daubing swastikas on Jewish graves, or refusing to hire or promote people because they are Jewish.\nClaims: {\"claims\": [\"Examples of antisemitic deeds are: assaulting someone because she or he is Jewish.\", \"Examples of antisemitic deeds are: attacking a synagogue.\", \"Examples of antisemitic deeds are: daubing swastikas on Jewish graves.\", \"Examples of antisemitic deeds are: refusing to hire people because they are Jewish.\", \"Examples of antisemitic deeds are: refusing to promote people because they are Jewish.\"]}\n\nExample 3\nSentence: Denying or minimizing the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place, or that there were no extermination camps or gas chambers, or that the number of victims was a fraction of the actual total, is antisemitic.\nClaims: {\"claims\": [\"Denying the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.\", \"Denying the Holocaust by claiming that there were no extermination camps is antisemitic.\", \"Denying the Holocaust by claiming that there were no gas chambers is antisemitic.\", \"Denying the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.\", \"Minimizing the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.\", \"Minimizing the Holocaust by claiming that there were no extermination camps is antisemitic.\", \"Minimizing the Holocaust by claiming that there were no gas chambers is antisemitic.\", \"Minimizing the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.\"]}\n\nExample 4\nSentence: Criticizing or opposing Zionism as a form of nationalism, or arguing for a variety of constitutional arrangements for Jews and Palestinians in the area between the Jordan River and the Mediterranean.\nClaims: {\"claims\": [\"Criticizing Zionism as a form of nationalism.\", \"Opposing Zionism as a form of nationalism.\", \"Arguing for a variety of constitutional arrangements for Jews and Palestinians in the area between the Jordan River and the Mediterranean.\"]}",
+ "user_template": "Sentence: {s}",
+ "models": {
+  "opus": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "max_tokens": 8192,
+   "output_config": {
+    "effort": "low"
+   },
+   "thinking": {
+    "type": "adaptive"
+   }
+  },
+  "sol": {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "max_output_tokens": 8192,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "gemini": {
+   "provider": "google",
+   "model": "gemini-3.8-flash",
+   "max_output_tokens": 8192,
+   "thinking_level": "low"
+  }
+ },
+ "pilot": [
+  53,
+  59,
+  61,
+  65,
+  68,
+  69,
+  76,
+  82
+ ],
+ "fewshot": [
+  48,
+  58,
+  63,
+  70
+ ],
+ "texts": {
+  "53": "This linkage between Jews and evil continues in the present: in the fantasy that “the Jews” control governments with a “hidden hand”, that they own the banks, control the media, act as “a state within a state”, and are responsible for spreading disease (such as Covid-19).",
+  "59": "Antisemitism can be direct or indirect, explicit or coded.",
+  "61": "Similarly, portraying Israel as the ultimate evil or grossly exaggerating its actual influence can be a coded way of racializing and stigmatizing Jews.",
+  "65": "Holding Jews collectively responsible for Israel’s conduct or treating Jews, simply because they are Jewish, as agents of Israel.",
+  "68": "Denying the right of Jews in the State of Israel to exist and flourish, collectively and individually, as Jews, in accordance with the principle of equality.",
+  "69": "Supporting the Palestinian demand for justice and the full grant of their political, national, civil, and human rights, as encapsulated in international law.",
+  "76": "In general, the same norms of debate that apply to other states and to other conflicts over national self-determination apply in the case of Israel and Palestine.",
+  "82": "In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech."
+ },
+ "prompt_hash": "3fac3d8bf9",
+ "created": "2026-12-05T17:41:02"
+}

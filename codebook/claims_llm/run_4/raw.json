@@ -1,0 +1,2846 @@
+[
+ {
+  "sid": 79,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In the Israeli case they are not, in and of themselves, antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 35,
+   "output": 80,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 29,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 55,
+   "output": 438,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 17,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).\", \"Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries).\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 61,
+   "output": 209,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 43,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, someone might oppose the principle of nationalism.\", \"For example, someone might oppose ethnonationalist ideology.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 40,
+   "output": 51,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 34,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.\", \"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 81,
+   "output": 193,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 13,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying double standards by requiring of it a behavior not expected of any other democratic nation.\", \"Applying double standards by requiring of it a behavior not demanded of any other democratic nation.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 43,
+   "output": 211,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 23,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, it is important for Jews and their allies to understand what is and what is not antisemitic in relation to Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 48,
+   "output": 213,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 6,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Calling for the killing of Jews in the name of a radical ideology.\", \"Calling for the killing of Jews in the name of an extremist view of religion.\", \"Calling for the harming of Jews in the name of a radical ideology.\", \"Calling for the harming of Jews in the name of an extremist view of religion.\", \"aiding the killing of Jews in the name of a radical ideology.\", \"aiding the killing of Jews in the name of an extremist view of religion.\", \"aiding the harming of Jews in the name of a radical ideology.\", \"aiding the harming of Jews in the name of an extremist view of religion.\", \"justifying the killing of Jews in the name of a radical ideology.\", \"justifying the killing of Jews in the name of an extremist view of religion.\", \"justifying the harming of Jews in the name of a radical ideology.\", \"justifying the harming of Jews in the name of an extremist view of religion.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 54,
+   "output": 301,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 7,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious allegations about Jews as such.\", \"Making mendacious allegations about the power of Jews as collective.\", \"Making dehumanizing allegations about Jews as such.\", \"Making dehumanizing allegations about the power of Jews as collective.\", \"Making demonizing allegations about Jews as such.\", \"Making demonizing allegations about the power of Jews as collective.\", \"Making stereotypical allegations about Jews as such.\", \"Making stereotypical allegations about the power of Jews as collective.\", \"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.\", \"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.\", \"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.\", \"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 106,
+   "output": 1126,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 45,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"These motivations toward Israel do not necessarily constitute antisemitic behavior.\", \"These motivations toward Zionism do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Israel do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Zionism do not necessarily constitute antisemitic behavior.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 50,
+   "output": 255,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 71,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\", whether in two states.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\", whether in a binational state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\", whether in unitary democratic state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\", whether in federal state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\", whether in whatever form.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 78,
+   "output": 284,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 37,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 143,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 9,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 89,
+   "output": 450,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 53,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control governments with a \\\"hidden hand\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" own the banks.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control the media.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" act as \\\"a state within a state\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" are responsible for spreading disease (such as Covid-19).\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 95,
+   "output": 221,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 38,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 81,
+   "output": 454,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 49,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is racist to essentialize (treat a character trait as inherent) about a given population.\", \"It is racist to make sweeping negative generalizations about a given population.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 50,
+   "output": 309,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 81,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Criticism that some may see as excessive is not, in and of itself, antisemitic.\", \"Criticism that some may see as contentious is not, in and of itself, antisemitic.\", \"Criticism that some may see as reflecting a \\\"double standard\\\", is not, in and of itself, antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 56,
+   "output": 104,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 54,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"All these features can be instrumentalized by different (and even antagonistic) political causes.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 37,
+   "output": 81,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 76,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.\", \"In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 55,
+   "output": 138,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 28,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.\", \"Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Zionism.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 64,
+   "output": 435,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 39,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 47,
+   "output": 47,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 44,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, someone's personal experience may have been adversely affected by the creation of the State of Israel.\", \"Similarly, someone's national experience may have been adversely affected by the creation of the State of Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 46,
+   "output": 149,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 61,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.\", \"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.\", \"Similarly, grossly exaggerating Israel actual influence can be a coded way of racializing Jews.\", \"Similarly, grossly exaggerating Israel actual influence can be a coded way of stigmatizing Jews.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 65,
+   "output": 157,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 5,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism is expressed in speech.\", \"Antisemitism is expressed in writing.\", \"Antisemitism is expressed in visual forms.\", \"Antisemitism is expressed in action.\", \"Antisemitism employs sinister stereotypes.\", \"Antisemitism employs negative character traits.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 48,
+   "output": 441,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 80,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be measured to be protected under other human rights instruments.\", \"Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be proportional to be protected under other human rights instruments.\", \"Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be tempered to be protected under other human rights instruments.\", \"Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be reasonable to be protected under other human rights instruments.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 86,
+   "output": 625,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 10,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing the Jews as a people of inventing the Holocaust.\", \"Accusing the Jews as a people of exaggerating the Holocaust.\", \"Accusing Israel as a state of inventing the Holocaust.\", \"Accusing Israel as a state of exaggerating the Holocaust.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 48,
+   "output": 107,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 59,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be direct.\", \"Antisemitism can be indirect.\", \"Antisemitism can be explicit.\", \"Antisemitism can be coded.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 33,
+   "output": 63,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 67,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 55,
+   "output": 95,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 12,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 56,
+   "output": 56,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 14,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 65,
+   "output": 611,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 41,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 68,
+   "output": 474,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 65,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for Israel's conduct.\", \"Treating Jews, simply because they are Jewish, as agents of Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 57,
+   "output": 60,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 16,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for actions of the state of Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 34,
+   "output": 34,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 22,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"As an embodiment of collective Jewish organization and action, Israel is a magnet for antisemitic behavior.\", \"As an embodiment of collective Jewish organization and action, Israel is a target of antisemitic behavior.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 261,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 2,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 44,
+   "output": 44,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 30,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.\", \"Considering Jews to be a priori incapable of setting aside their loyalty to Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 49,
+   "output": 224,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 31,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Denigrating the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too critical) on Israel.\", \"Denigrating the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too favorable) on Israel.\", \"Denying the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too critical) on Israel.\", \"Denying the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too favorable) on Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 65,
+   "output": 469,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 1,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.\", \"Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.\", \"Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Rhetorical manifestations of antisemitism are directed toward Jewish religious facilities.\", \"Physical manifestations of antisemitism are directed toward Jewish individuals and/or their property.\", \"Physical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.\", \"Physical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Physical manifestations of antisemitism are directed toward Jewish religious facilities.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 72,
+   "output": 898,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 78,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Boycott is commonplace, non-violent forms of political protest against states.\", \"divestment are commonplace, non-violent forms of political protest against states.\", \"sanctions are commonplace, non-violent forms of political protest against states.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 44,
+   "output": 83,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 75,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to point out systematic racial discrimination.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 32,
+   "output": 32,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 27,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 62,
+   "output": 461,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 26,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 69,
+   "output": 1030,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 73,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"This includes its institutions.\", \"This includes its founding principles.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 24,
+   "output": 140,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 35,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.\", \"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 70,
+   "output": 106,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 66,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).\", \"Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting).\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 85,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 56,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 94,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 69,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Supporting the Palestinian demand for justice, as encapsulated in international law.\", \"Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 55,
+   "output": 455,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 68,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 59,
+   "output": 231,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 57,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque.\", \"In antisemitic caricatures, Jews are often depicted with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 48,
+   "output": 87,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 19,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic discrimination is the denial to Jews of opportunities available to others.\", \"Antisemitic discrimination is the denial to Jews of services available to others.\", \"Antisemitic discrimination is illegal in many countries.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 49,
+   "output": 172,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 51,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 42,
+   "output": 42,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 74,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It also includes its policies, domestic.\", \"It also includes its policies, abroad.\", \"It also includes its practices, domestic.\", \"It also includes its practices, abroad.\", \"It also includes its policies, such as the conduct of Israel in the West Bank and Gaza.\", \"It also includes its policies, such as the role Israel plays in the region.\", \"It also includes its policies, such as any other way in which, as a state, it influences events in the world.\", \"It also includes its practices, such as the conduct of Israel in the West Bank and Gaza.\", \"It also includes its practices, such as the role Israel plays in the region.\", \"It also includes its practices, such as any other way in which, as a state, it influences events in the world.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 82,
+   "output": 767,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 25,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\", \"Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 64,
+   "output": 447,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 64,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 58,
+   "output": 125,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 20,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism consists of anti-Jewish beliefs.\", \"Antisemitism consists of anti-Jewish attitudes.\", \"Antisemitism consists of anti-Jewish actions.\", \"Antisemitism consists of anti-Jewish systemic conditions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 47,
+   "output": 101,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 3,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 45,
+   "output": 45,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 60,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over banks.\", \"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over international finance.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 53,
+   "output": 148,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 46,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Paying disproportionate attention to Israel is not prima facie proof of antisemitism.\", \"Treating Israel differently than other countries is not prima facie proof of antisemitism.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 52,
+   "output": 69,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 62,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In many cases, identifying coded speech is a matter of context, taking account of these guidelines.\", \"In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 44,
+   "output": 174,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 82,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 68,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 47,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"There are numerous reasons for devoting special attention to Israel, e.g., some people care about Israel more.\", \"There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel has a special relationship with the United States.\", \"There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel receives $4 billion in American aid.\", \"There are numerous reasons for treating Israel differently, e.g., some people care about Israel more.\", \"There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel has a special relationship with the United States.\", \"There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel receives $4 billion in American aid.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 87,
+   "output": 580,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 40,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It distracts attention from bona fide antisemitism.\", \"It infringes on the principle of freedom of expression.\", \"It militates against constructive dialogue among people with differing opinions.\", \"It militates against constructive debate among people with differing opinions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 66,
+   "output": 262,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 42,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Zionism does not necessarily purposefully lead to antisemitic behaviors.\", \"Opposition to Zionism does not necessarily purposefully lead to antisemitic conditions.\", \"Opposition to Israel does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Israel does not necessarily purposefully lead to antisemitic behaviors.\", \"Opposition to Israel does not necessarily purposefully lead to antisemitic conditions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 69,
+   "output": 497,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 52,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which \\\"the Jews\\\" possess hidden power that they use to promote their own collective agenda at the expense of other people.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 82,
+   "output": 215,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 11,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.\", \"Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 62,
+   "output": 89,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 72,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Evidence-based criticism of Israel as a state.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 28,
+   "output": 28,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 50,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"What is true of racism in general is true of antisemitism in particular.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 31,
+   "output": 31,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 15,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Drawing comparisons of contemporary Israeli policy to that of the Nazis.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 39,
+   "output": 39,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 36,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to deny Jews the right to physical safety.\", \"It is antisemitic to deny Jews full human, civil, and religious rights.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 91,
+   "output": 774,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 21,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews.\", \"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 94,
+   "output": 460,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 77,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.\", \"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 63,
+   "output": 104,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 8,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jews as a people of being responsible for real or imagined wrongdoing committed by a single Jewish person.\", \"Accusing Jews as a people of being responsible for real or imagined wrongdoing committed by a single Jewish group.\", \"Accusing Jews as a people of being responsible even for acts committed by non-Jews.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 65,
+   "output": 350,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 24,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"All claims of antisemitism made by Jews, like all claims of discrimination in general, should be given serious attention.\", \"All claims of antisemitism made by Jews, like all claims of oppression in general, should be given serious attention.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 50,
+   "output": 298,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 32,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\", \"It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 50,
+   "output": 108,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 33,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to attack a Jew because of her/his relationship to Israel.\", \"It is antisemitic to physically harm a Jew because of her/his relationship to Israel.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 45,
+   "output": 165,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 55,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be manifested in words.\", \"Antisemitism can be manifested in visual images.\", \"Antisemitism can be manifested in deeds.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 34,
+   "output": 61,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 0,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 44,
+   "output": 123,
+   "cache_read": 0
+  }
+ },
+ {
+  "sid": 18,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 87,
+   "output": 1299,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 4,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism frequently charges Jews with conspiring to harm humanity.\", \"Antisemitism is often used to blame Jews for \\\"why things go wrong.\\\"\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 58,
+   "output": 65,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 0,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism is a certain perception of Jews.\", \"Antisemitism may be expressed as hatred toward Jews.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1015,
+   "output": 32,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 1,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Rhetorical manifestations of antisemitism are directed toward Jewish individuals.\", \"Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals.\", \"Rhetorical manifestations of antisemitism are directed toward their property.\", \"Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Rhetorical manifestations of antisemitism are directed toward religious facilities.\", \"Physical manifestations of antisemitism are directed toward Jewish individuals.\", \"Physical manifestations of antisemitism are directed toward non-Jewish individuals.\", \"Physical manifestations of antisemitism are directed toward their property.\", \"Physical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Physical manifestations of antisemitism are directed toward religious facilities.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1028,
+   "output": 171,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 2,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1014,
+   "output": 28,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 3,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1017,
+   "output": 31,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 4,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism frequently charges Jews with conspiring to harm humanity.\", \"Antisemitism is often used to blame Jews for \\\"why things go wrong.\\\"\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1024,
+   "output": 40,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 5,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is expressed in speech.\", \"It is expressed in writing.\", \"It is expressed in visual forms.\", \"It is expressed in action.\", \"It employs sinister stereotypes.\", \"It employs negative character traits.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1017,
+   "output": 45,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 6,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Calling for the killing of Jews in the name of a radical ideology.\", \"Calling for the killing of Jews in the name of an extremist view of religion.\", \"Calling for the harming of Jews in the name of a radical ideology.\", \"Calling for the harming of Jews in the name of an extremist view of religion.\", \"Aiding the killing of Jews in the name of a radical ideology.\", \"Aiding the killing of Jews in the name of an extremist view of religion.\", \"Aiding the harming of Jews in the name of a radical ideology.\", \"Aiding the harming of Jews in the name of an extremist view of religion.\", \"Justifying the killing of Jews in the name of a radical ideology.\", \"Justifying the killing of Jews in the name of an extremist view of religion.\", \"Justifying the harming of Jews in the name of a radical ideology.\", \"Justifying the harming of Jews in the name of an extremist view of religion.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1023,
+   "output": 217,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 7,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1052,
+   "output": 241,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 8,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish person.\", \"Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish group.\", \"Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish person.\", \"Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish group.\", \"Accusing Jews as a people of being responsible even for acts committed by non-Jews.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1028,
+   "output": 117,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 9,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1041,
+   "output": 165,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 10,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing the Jews as a people of inventing the Holocaust.\", \"Accusing the Jews as a people of exaggerating the Holocaust.\", \"Accusing Israel as a state of inventing the Holocaust.\", \"Accusing Israel as a state of exaggerating the Holocaust.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1018,
+   "output": 59,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 11,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.\", \"Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1024,
+   "output": 52,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 12,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1026,
+   "output": 41,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 13,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying double standards by requiring of it a behavior not expected of any other democratic nation.\", \"Applying double standards by requiring of it a behavior not demanded of any other democratic nation.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1014,
+   "output": 43,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 14,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1026,
+   "output": 205,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 15,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Drawing comparisons of contemporary Israeli policy to that of the Nazis.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1007,
+   "output": 21,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 16,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for actions of the state of Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1007,
+   "output": 21,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 17,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).\", \"Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries).\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1028,
+   "output": 73,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 18,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1046,
+   "output": 683,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 19,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic discrimination is the denial to Jews of opportunities available to others.\", \"Antisemitic discrimination is the denial to Jews of services available to others.\", \"Antisemitic discrimination is illegal in many countries.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1019,
+   "output": 52,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 20,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism consists of anti-Jewish beliefs.\", \"Antisemitism consists of anti-Jewish attitudes.\", \"Antisemitism consists of anti-Jewish actions.\", \"Antisemitism consists of anti-Jewish systemic conditions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1014,
+   "output": 58,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 21,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews.\", \"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1043,
+   "output": 84,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 22,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"As an embodiment of collective Jewish organization, Israel is a magnet for antisemitic behavior.\", \"As an embodiment of collective Jewish organization, Israel is a target of antisemitic behavior.\", \"As an embodiment of collective Jewish action, Israel is a magnet for antisemitic behavior.\", \"As an embodiment of collective Jewish action, Israel is a target of antisemitic behavior.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1019,
+   "output": 81,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 23,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, it is important for Jews to understand what is antisemitic in relation to Israel.\", \"Thus, it is important for Jews to understand what is not antisemitic in relation to Israel.\", \"Thus, it is important for their allies to understand what is antisemitic in relation to Israel.\", \"Thus, it is important for their allies to understand what is not antisemitic in relation to Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1021,
+   "output": 101,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 24,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"All claims of antisemitism made by Jews should be given serious attention.\", \"All claims of discrimination in general should be given serious attention.\", \"All claims of oppression in general should be given serious attention.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1021,
+   "output": 48,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 25,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\", \"Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1028,
+   "output": 127,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 26,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1027,
+   "output": 505,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 27,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1025,
+   "output": 98,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 28,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.\", \"Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Zionism.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1025,
+   "output": 132,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 29,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1018,
+   "output": 85,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 30,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.\", \"Considering Jews to be a priori incapable of setting aside their loyalty to Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1015,
+   "output": 41,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 31,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Denigrating the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (too critical) on Israel.\", \"Denigrating the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (too favorable) on Israel.\", \"Denying the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (too critical) on Israel.\", \"Denying the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (too favorable) on Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1028,
+   "output": 129,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 32,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\", \"It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1021,
+   "output": 57,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 33,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to attack a Jew because of her/his relationship to Israel.\", \"It is antisemitic to physically harm a Jew because of her/his relationship to Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1017,
+   "output": 46,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 34,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.\", \"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1035,
+   "output": 75,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 35,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.\", \"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1037,
+   "output": 74,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 36,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to deny them the right to physical safety.\", \"It is antisemitic to deny them the right to full human rights.\", \"It is antisemitic to deny them the right to full civil rights.\", \"It is antisemitic to deny them the right to full religious rights.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1053,
+   "output": 121,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 37,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1022,
+   "output": 36,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 38,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1040,
+   "output": 138,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 39,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1015,
+   "output": 29,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 40,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It distracts attention from bona fide antisemitism.\", \"It infringes on the principle of freedom of expression.\", \"It militates against constructive dialogue among people with differing opinions.\", \"It militates against constructive debate among people with differing opinions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1030,
+   "output": 55,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 41,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1033,
+   "output": 151,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 42,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Zionism does not purposefully lead to antisemitic behaviors.\", \"Opposition to Zionism does not purposefully lead to antisemitic conditions.\", \"Opposition to Israel does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Israel does not purposefully lead to antisemitic behaviors.\", \"Opposition to Israel does not purposefully lead to antisemitic conditions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1025,
+   "output": 120,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 43,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, someone might oppose the principle of nationalism.\", \"For example, someone might oppose ethnonationalist ideology.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1012,
+   "output": 32,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 44,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, someone's personal experience may have been adversely affected by the creation of the State of Israel.\", \"Similarly, someone's national experience may have been adversely affected by the creation of the State of Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1017,
+   "output": 49,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 45,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"These motivations toward Israel do not necessarily constitute antisemitic behavior.\", \"These motivations toward Zionism do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Israel do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Zionism do not necessarily constitute antisemitic behavior.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1014,
+   "output": 63,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 46,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Paying disproportionate attention to Israel is not prima facie proof of antisemitism.\", \"Treating Israel differently than other countries is not prima facie proof of antisemitism.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1019,
+   "output": 45,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 47,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"There are numerous reasons for devoting special attention to Israel.\", \"There are numerous reasons for treating Israel differently.\", \"Some people care about Israel more.\", \"Others may pay more attention because Israel has a special relationship with the United States.\", \"Others may pay more attention because Israel receives $4 billion in American aid.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1046,
+   "output": 68,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 49,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is racist to essentialize (treat a character trait as inherent) about a given population.\", \"It is racist to make sweeping negative generalizations about a given population.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1022,
+   "output": 43,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 50,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"What is true of racism in general is true of antisemitism in particular.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1011,
+   "output": 25,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 51,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1016,
+   "output": 30,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 52,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which \\\"the Jews\\\" possess hidden power that they use to promote their own collective agenda at the expense of other people.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1041,
+   "output": 55,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 53,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control governments with a \\\"hidden hand\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" own the banks.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control the media.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" act as \\\"a state within a state\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" are responsible for spreading disease (such as Covid-19).\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1054,
+   "output": 158,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 54,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"All these features can be instrumentalized by different (and even antagonistic) political causes.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1013,
+   "output": 27,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 55,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be manifested in words.\", \"Antisemitism can be manifested in visual images.\", \"Antisemitism can be manifested in deeds.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1011,
+   "output": 40,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 56,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1020,
+   "output": 59,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 57,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque.\", \"In antisemitic caricatures, Jews are often depicted with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1018,
+   "output": 53,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 59,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be direct.\", \"Antisemitism can be indirect.\", \"Antisemitism can be explicit.\", \"Antisemitism can be coded.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1009,
+   "output": 41,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 60,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over banks.\", \"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over international finance.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1026,
+   "output": 66,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 61,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.\", \"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.\", \"Similarly, grossly exaggerating its actual influence can be a coded way of racializing Jews.\", \"Similarly, grossly exaggerating its actual influence can be a coded way of stigmatizing Jews.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1025,
+   "output": 97,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 62,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In many cases, identifying coded speech is a matter of context, taking account of these guidelines.\", \"In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1016,
+   "output": 47,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 64,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1024,
+   "output": 79,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 65,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for Israel's conduct.\", \"Treating Jews, simply because they are Jewish, as agents of Israel.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1018,
+   "output": 33,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 66,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).\", \"Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting).\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1020,
+   "output": 55,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 67,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1021,
+   "output": 36,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 68,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1026,
+   "output": 133,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 69,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Supporting the Palestinian demand for justice.\", \"Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1024,
+   "output": 43,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 71,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in two states.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a binational state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a unitary democratic state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a federal state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in whatever form.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1042,
+   "output": 169,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 72,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Evidence-based criticism of Israel as a state.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1004,
+   "output": 18,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 73,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"This includes its institutions.\", \"This includes its founding principles.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1003,
+   "output": 20,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 74,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It also includes its policies, domestic.\", \"It also includes its policies abroad, such as the conduct of Israel in the West Bank and Gaza.\", \"It also includes its policies abroad, such as the role Israel plays in the region.\", \"It also includes its policies abroad, such as any other way in which, as a state, it influences events in the world.\", \"It also includes its practices, domestic.\", \"It also includes its practices abroad, such as the conduct of Israel in the West Bank and Gaza.\", \"It also includes its practices abroad, such as the role Israel plays in the region.\", \"It also includes its practices abroad, such as any other way in which, as a state, it influences events in the world.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1046,
+   "output": 171,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 75,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to point out systematic racial discrimination.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1008,
+   "output": 22,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 76,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.\", \"In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1027,
+   "output": 59,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 77,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.\", \"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1031,
+   "output": 72,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 78,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Boycott are commonplace, non-violent forms of political protest against states.\", \"Divestment are commonplace, non-violent forms of political protest against states.\", \"Sanctions are commonplace, non-violent forms of political protest against states.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1017,
+   "output": 55,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 79,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In the Israeli case they are not, in and of themselves, antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1012,
+   "output": 26,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 80,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be measured to be protected under other human rights instruments.\", \"Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be proportional to be protected under other human rights instruments.\", \"Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be tempered to be protected under other human rights instruments.\", \"Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be reasonable to be protected under other human rights instruments.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1041,
+   "output": 289,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 81,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Criticism that some may see as excessive or contentious is not, in and of itself, antisemitic.\", \"Criticism that some may see as reflecting a \\\"double standard\\\" is not, in and of itself, antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1026,
+   "output": 56,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 82,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1022,
+   "output": 36,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 0,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1092,
+   "output": 26,
+   "reasoning": 166
+  }
+ },
+ {
+  "sid": 1,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.\", \"Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.\", \"Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Rhetorical manifestations of antisemitism are directed toward Jewish religious facilities.\", \"Physical manifestations of antisemitism are directed toward Jewish individuals and/or their property.\", \"Physical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.\", \"Physical manifestations of antisemitism are directed toward Jewish community institutions.\", \"Physical manifestations of antisemitism are directed toward Jewish religious facilities.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 137,
+   "reasoning": 1408
+  }
+ },
+ {
+  "sid": 2,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1092,
+   "output": 25,
+   "reasoning": 155
+  }
+ },
+ {
+  "sid": 3,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1093,
+   "output": 26,
+   "reasoning": 138
+  }
+ },
+ {
+  "sid": 4,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism frequently charges Jews with conspiring to harm humanity.\", \"Antisemitism is often used to blame Jews for \\\"why things go wrong.\\\"\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1101,
+   "output": 38,
+   "reasoning": 356
+  }
+ },
+ {
+  "sid": 5,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is expressed in speech.\", \"It is expressed in writing.\", \"It is expressed in visual forms.\", \"It is expressed in action.\", \"It employs sinister stereotypes.\", \"It employs negative character traits.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1095,
+   "output": 46,
+   "reasoning": 455
+  }
+ },
+ {
+  "sid": 6,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Calling for the killing of Jews in the name of a radical ideology.\", \"Calling for the killing of Jews in the name of an extremist view of religion.\", \"Calling for the harming of Jews in the name of a radical ideology.\", \"Calling for the harming of Jews in the name of an extremist view of religion.\", \"Aiding the killing of Jews in the name of a radical ideology.\", \"Aiding the killing of Jews in the name of an extremist view of religion.\", \"Aiding the harming of Jews in the name of a radical ideology.\", \"Aiding the harming of Jews in the name of an extremist view of religion.\", \"Justifying the killing of Jews in the name of a radical ideology.\", \"Justifying the killing of Jews in the name of an extremist view of religion.\", \"Justifying the harming of Jews in the name of a radical ideology.\", \"Justifying the harming of Jews in the name of an extremist view of religion.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1100,
+   "output": 197,
+   "reasoning": 550
+  }
+ },
+ {
+  "sid": 7,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1128,
+   "output": 215,
+   "reasoning": 1565
+  }
+ },
+ {
+  "sid": 8,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish person.\", \"Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish group.\", \"Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish person.\", \"Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish group.\", \"Accusing Jews as a people of being responsible for acts committed by non-Jews.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1107,
+   "output": 104,
+   "reasoning": 686
+  }
+ },
+ {
+  "sid": 9,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1120,
+   "output": 146,
+   "reasoning": 756
+  }
+ },
+ {
+  "sid": 10,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing the Jews as a people of inventing the Holocaust.\", \"Accusing the Jews as a people of exaggerating the Holocaust.\", \"Accusing Israel as a state of inventing the Holocaust.\", \"Accusing Israel as a state of exaggerating the Holocaust.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1095,
+   "output": 57,
+   "reasoning": 243
+  }
+ },
+ {
+  "sid": 11,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.\", \"Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1102,
+   "output": 50,
+   "reasoning": 271
+  }
+ },
+ {
+  "sid": 12,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 37,
+   "reasoning": 155
+  }
+ },
+ {
+  "sid": 13,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying double standards by requiring of it a behavior not expected of any other democratic nation.\", \"Applying double standards by requiring of it a behavior not demanded of any other democratic nation.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1092,
+   "output": 41,
+   "reasoning": 318
+  }
+ },
+ {
+  "sid": 14,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.\", \"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1103,
+   "output": 185,
+   "reasoning": 1053
+  }
+ },
+ {
+  "sid": 15,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Drawing comparisons of contemporary Israeli policy to that of the Nazis.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1085,
+   "output": 18,
+   "reasoning": 102
+  }
+ },
+ {
+  "sid": 16,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for actions of the state of Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1085,
+   "output": 18,
+   "reasoning": 111
+  }
+ },
+ {
+  "sid": 17,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).\", \"Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries).\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 60,
+   "reasoning": 493
+  }
+ },
+ {
+  "sid": 18,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, people, are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, people, are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, people, are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, people, are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as buildings – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as buildings – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as buildings – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as buildings – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as schools – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as schools – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as schools – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as schools – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as places of worship – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as places of worship – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as places of worship – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as places of worship – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, property – such as cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1121,
+   "output": 547,
+   "reasoning": 1046
+  }
+ },
+ {
+  "sid": 19,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitic discrimination is the denial to Jews of opportunities available to others.\", \"Antisemitic discrimination is the denial to Jews of services available to others.\", \"Antisemitic discrimination is illegal in many countries.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1096,
+   "output": 51,
+   "reasoning": 386
+  }
+ },
+ {
+  "sid": 20,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism consists of anti-Jewish beliefs.\", \"Antisemitism consists of anti-Jewish attitudes.\", \"Antisemitism consists of anti-Jewish actions.\", \"Antisemitism consists of anti-Jewish systemic conditions.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1090,
+   "output": 54,
+   "reasoning": 180
+  }
+ },
+ {
+  "sid": 21,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews and significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1121,
+   "output": 65,
+   "reasoning": 1067
+  }
+ },
+ {
+  "sid": 22,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"As an embodiment of collective Jewish organization, Israel is a magnet for antisemitic behavior.\", \"As an embodiment of collective Jewish organization, Israel is a target of antisemitic behavior.\", \"As an embodiment of collective Jewish action, Israel is a magnet for antisemitic behavior.\", \"As an embodiment of collective Jewish action, Israel is a target of antisemitic behavior.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1096,
+   "output": 77,
+   "reasoning": 387
+  }
+ },
+ {
+  "sid": 23,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, it is important for Jews and their allies to understand what is antisemitic in relation to Israel.\", \"Thus, it is important for Jews and their allies to understand what is not antisemitic in relation to Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1098,
+   "output": 50,
+   "reasoning": 689
+  }
+ },
+ {
+  "sid": 24,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"All claims of antisemitism made by Jews, like all claims of discrimination and oppression in general, should be given serious attention.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1098,
+   "output": 31,
+   "reasoning": 411
+  }
+ },
+ {
+  "sid": 25,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.\", \"Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\", \"Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 107,
+   "reasoning": 598
+  }
+ },
+ {
+  "sid": 26,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.\", \"It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 412,
+   "reasoning": 790
+  }
+ },
+ {
+  "sid": 27,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1103,
+   "output": 86,
+   "reasoning": 616
+  }
+ },
+ {
+  "sid": 28,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.\", \"Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Israel.\", \"Indiscriminately blaming injustices around the world of being the maligning hand of Zionism.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1102,
+   "output": 115,
+   "reasoning": 496
+  }
+ },
+ {
+  "sid": 29,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\", \"Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1095,
+   "output": 81,
+   "reasoning": 384
+  }
+ },
+ {
+  "sid": 30,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.\", \"Considering Jews to be a priori incapable of setting aside their loyalty to Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1094,
+   "output": 39,
+   "reasoning": 411
+  }
+ },
+ {
+  "sid": 31,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Denigrating the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too critical or too favorable) on Israel.\", \"Denying the Jewish identity of certain Jews because they are perceived as holding the \\\"wrong\\\" position (whether too critical or too favorable) on Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1106,
+   "output": 68,
+   "reasoning": 974
+  }
+ },
+ {
+  "sid": 32,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\", \"It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1098,
+   "output": 53,
+   "reasoning": 348
+  }
+ },
+ {
+  "sid": 33,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to attack a Jew because of her/his relationship to Israel.\", \"It is antisemitic to physically harm a Jew because of her/his relationship to Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1095,
+   "output": 42,
+   "reasoning": 244
+  }
+ },
+ {
+  "sid": 34,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.\", \"It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1112,
+   "output": 70,
+   "reasoning": 429
+  }
+ },
+ {
+  "sid": 35,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.\", \"It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1114,
+   "output": 69,
+   "reasoning": 456
+  }
+ },
+ {
+  "sid": 36,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to deny them the right to physical safety.\", \"It is antisemitic to deny them full human, civil, and religious rights.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1130,
+   "output": 74,
+   "reasoning": 1396
+  }
+ },
+ {
+  "sid": 37,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1099,
+   "output": 32,
+   "reasoning": 159
+  }
+ },
+ {
+  "sid": 38,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1119,
+   "output": 121,
+   "reasoning": 1038
+  }
+ },
+ {
+  "sid": 39,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1092,
+   "output": 25,
+   "reasoning": 138
+  }
+ },
+ {
+  "sid": 40,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It distracts attention from bona fide antisemitism.\", \"It infringes on the principle of freedom of expression.\", \"It militates against constructive dialogue among people with differing opinions.\", \"It militates against constructive debate among people with differing opinions.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1107,
+   "output": 54,
+   "reasoning": 319
+  }
+ },
+ {
+  "sid": 41,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.\", \"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1109,
+   "output": 135,
+   "reasoning": 526
+  }
+ },
+ {
+  "sid": 42,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Zionism does not purposefully lead to antisemitic behaviors.\", \"Opposition to Zionism does not purposefully lead to antisemitic conditions.\", \"Opposition to Israel does not necessarily reflect specific anti-Jewish animus.\", \"Opposition to Israel does not purposefully lead to antisemitic behaviors.\", \"Opposition to Israel does not purposefully lead to antisemitic conditions.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1101,
+   "output": 90,
+   "reasoning": 599
+  }
+ },
+ {
+  "sid": 43,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, someone might oppose the principle of nationalism.\", \"For example, someone might oppose ethnonationalist ideology.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1090,
+   "output": 30,
+   "reasoning": 147
+  }
+ },
+ {
+  "sid": 44,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, someone's personal or national experience may have been adversely affected by the creation of the State of Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1096,
+   "output": 28,
+   "reasoning": 508
+  }
+ },
+ {
+  "sid": 45,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"These motivations toward Israel do not necessarily constitute antisemitic behavior.\", \"These motivations toward Zionism do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Israel do not necessarily constitute antisemitic behavior.\", \"These attitudes toward Zionism do not necessarily constitute antisemitic behavior.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1092,
+   "output": 59,
+   "reasoning": 326
+  }
+ },
+ {
+  "sid": 46,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Paying disproportionate attention to Israel is not prima facie proof of antisemitism.\", \"Treating Israel differently than other countries is not prima facie proof of antisemitism.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1094,
+   "output": 37,
+   "reasoning": 281
+  }
+ },
+ {
+  "sid": 47,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"There are numerous reasons for devoting special attention to Israel, e.g., some people care about Israel more.\", \"There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel has a special relationship with the United States.\", \"There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel receives $4 billion in American aid.\", \"There are numerous reasons for treating Israel differently, e.g., some people care about Israel more.\", \"There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel has a special relationship with the United States.\", \"There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel receives $4 billion in American aid.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1124,
+   "output": 171,
+   "reasoning": 948
+  }
+ },
+ {
+  "sid": 49,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is racist to essentialize (treat a character trait as inherent).\", \"It is racist to make sweeping negative generalizations about a given population.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1098,
+   "output": 34,
+   "reasoning": 949
+  }
+ },
+ {
+  "sid": 50,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"What is true of racism in general is true of antisemitism in particular.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1088,
+   "output": 21,
+   "reasoning": 93
+  }
+ },
+ {
+  "sid": 51,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1093,
+   "output": 26,
+   "reasoning": 141
+  }
+ },
+ {
+  "sid": 52,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which \\\"the Jews\\\" possess hidden power that they use to promote their own collective agenda at the expense of other people.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1118,
+   "output": 51,
+   "reasoning": 304
+  }
+ },
+ {
+  "sid": 53,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control governments with a \\\"hidden hand\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" own the banks.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" control the media.\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" act as \\\"a state within a state\\\".\", \"This linkage between Jews and evil continues in the present: in the fantasy that \\\"the Jews\\\" are responsible for spreading disease (such as Covid-19).\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1133,
+   "output": 145,
+   "reasoning": 786
+  }
+ },
+ {
+  "sid": 54,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"All these features can be instrumentalized by different (and even antagonistic) political causes.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1090,
+   "output": 23,
+   "reasoning": 227
+  }
+ },
+ {
+  "sid": 55,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be manifested in words.\", \"Antisemitism can be manifested in visual images.\", \"Antisemitism can be manifested in deeds.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1088,
+   "output": 39,
+   "reasoning": 145
+  }
+ },
+ {
+  "sid": 56,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1095,
+   "output": 51,
+   "reasoning": 288
+  }
+ },
+ {
+  "sid": 57,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque.\", \"In antisemitic caricatures, Jews are often depicted with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1094,
+   "output": 48,
+   "reasoning": 355
+  }
+ },
+ {
+  "sid": 59,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Antisemitism can be direct.\", \"Antisemitism can be indirect.\", \"Antisemitism can be explicit.\", \"Antisemitism can be coded.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1086,
+   "output": 41,
+   "reasoning": 301
+  }
+ },
+ {
+  "sid": 60,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over banks.\", \"For example, \\\"the Rothschilds control the world\\\" is a coded statement about the alleged power of \\\"the Jews\\\" over international finance.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1103,
+   "output": 61,
+   "reasoning": 368
+  }
+ },
+ {
+  "sid": 61,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.\", \"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.\", \"Similarly, grossly exaggerating its actual influence can be a coded way of racializing Jews.\", \"Similarly, grossly exaggerating its actual influence can be a coded way of stigmatizing Jews.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1101,
+   "output": 81,
+   "reasoning": 693
+  }
+ },
+ {
+  "sid": 62,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In many cases, identifying coded speech is a matter of context, taking account of these guidelines.\", \"In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1094,
+   "output": 45,
+   "reasoning": 407
+  }
+ },
+ {
+  "sid": 64,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\", \"Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1101,
+   "output": 75,
+   "reasoning": 325
+  }
+ },
+ {
+  "sid": 65,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Holding Jews collectively responsible for Israel's conduct.\", \"Treating Jews, simply because they are Jewish, as agents of Israel.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1097,
+   "output": 32,
+   "reasoning": 271
+  }
+ },
+ {
+  "sid": 66,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).\", \"Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting).\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1097,
+   "output": 52,
+   "reasoning": 242
+  }
+ },
+ {
+  "sid": 67,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1098,
+   "output": 31,
+   "reasoning": 164
+  }
+ },
+ {
+  "sid": 68,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.\", \"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 117,
+   "reasoning": 382
+  }
+ },
+ {
+  "sid": 69,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Supporting the Palestinian demand for justice, as encapsulated in international law.\", \"Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1101,
+   "output": 46,
+   "reasoning": 543
+  }
+ },
+ {
+  "sid": 71,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in two states.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a binational state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a unitary democratic state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in a federal state.\", \"It is not antisemitic to support arrangements that accord full equality to all inhabitants \\\"between the river and the sea\\\" in whatever form.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1118,
+   "output": 150,
+   "reasoning": 885
+  }
+ },
+ {
+  "sid": 72,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Evidence-based criticism of Israel as a state.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1083,
+   "output": 16,
+   "reasoning": 93
+  }
+ },
+ {
+  "sid": 73,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"This includes its institutions.\", \"This includes its founding principles.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1081,
+   "output": 18,
+   "reasoning": 214
+  }
+ },
+ {
+  "sid": 74,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It also includes its policies, domestic.\", \"It also includes its policies, abroad.\", \"It also includes its practices, domestic.\", \"It also includes its practices, abroad.\", \"It also includes the conduct of Israel in the West Bank and Gaza.\", \"It also includes the role Israel plays in the region.\", \"It also includes any other way in which, as a state, it influences events in the world.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1124,
+   "output": 89,
+   "reasoning": 1452
+  }
+ },
+ {
+  "sid": 75,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is not antisemitic to point out systematic racial discrimination.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1085,
+   "output": 18,
+   "reasoning": 108
+  }
+ },
+ {
+  "sid": 76,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.\", \"In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1104,
+   "output": 56,
+   "reasoning": 508
+  }
+ },
+ {
+  "sid": 77,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.\", \"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1106,
+   "output": 66,
+   "reasoning": 428
+  }
+ },
+ {
+  "sid": 78,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Boycott are commonplace, non-violent forms of political protest against states.\", \"Divestment are commonplace, non-violent forms of political protest against states.\", \"Sanctions are commonplace, non-violent forms of political protest against states.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1094,
+   "output": 54,
+   "reasoning": 462
+  }
+ },
+ {
+  "sid": 79,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In the Israeli case they are not, in and of themselves, antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1089,
+   "output": 22,
+   "reasoning": 121
+  }
+ },
+ {
+  "sid": 80,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under other human rights instruments.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1121,
+   "output": 94,
+   "reasoning": 799
+  }
+ },
+ {
+  "sid": 81,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Criticism that some may see as excessive is not, in and of itself, antisemitic.\", \"Criticism that some may see as contentious is not, in and of itself, antisemitic.\", \"Criticism that some may see as reflecting a \\\"double standard\\\" is not, in and of itself, antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1102,
+   "output": 70,
+   "reasoning": 609
+  }
+ },
+ {
+  "sid": 82,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.\"]}",
+  "usage": {
+   "model": "gemini-4-neon",
+   "input": 1099,
+   "output": 32,
+   "reasoning": 139
+  }
+ }
+]

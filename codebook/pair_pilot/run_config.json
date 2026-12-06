@@ -1,0 +1,39 @@
+{
+ "instructions": "You compare two short texts, Text A and Text B, taken from definitions of antisemitism.\n\nOverlap: a part of Text A and a part of Text B overlap if they describe the exact same behavior or belief aimed at the exact same target. The wording can differ, and it does not matter whether either text calls the behavior antisemitic or not antisemitic. Overlapping only topically is not enough.\n\nEach text contains one or more claims. A claim is one behavior or belief and its target. Treat every behavior or belief as its own claim. If a sentence lists several behaviors that share one target, each behavior together with that target is its own claim.\n\nList every overlap as one match, between one claim in Text A and one claim in Text B. For each match, give a for Text A and b for Text B. Each of them has two lists: behavior, with strings copied from that text that state the behavior or belief, and target, with strings copied from that text that state who or what it is aimed at. Each list can hold multiple strings. Each string is one continuous piece of text, copied exactly. Together, the behavior and target strings must cover that claim and nothing else. The same string can appear in more than one match. If there is no overlap, return an empty list.\n\nAlso list every claim that has no overlap in the other text under unmatched, in a for claims in Text A and in b for claims in Text B. Each unmatched claim has behavior and target lists, written the same way as in a match, and a polarity. A claim that appears in a match is not listed under unmatched.\n\nFor each match, set a_polarity to 1 if Text A says its content counts as antisemitic, or -1 if it says its content does not count as antisemitic. Set b_polarity the same way for Text B.\n\nReturn only JSON in this form:\n{\"matches\": [{\"a\": {\"behavior\": [\"...\"], \"target\": [\"...\"]}, \"b\": {\"behavior\": [\"...\"], \"target\": [\"...\"]}, \"a_polarity\": 1, \"b_polarity\": 1}],\n \"unmatched\": {\"a\": [{\"behavior\": [\"...\"], \"target\": [\"...\"], \"polarity\": 1}], \"b\": [{\"behavior\": [\"...\"], \"target\": [\"...\"], \"polarity\": 1}]}}",
+ "user_template": "Text A:\n{a}\n\nText B:\n{b}",
+ "models": {
+  "opus": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "max_tokens": 4096,
+   "output_config": {
+    "effort": "low"
+   },
+   "thinking": {
+    "type": "adaptive"
+   }
+  },
+  "sol": {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "max_output_tokens": 4096,
+   "reasoning": {
+    "effort": "low"
+   }
+  }
+ },
+ "price": {
+  "opus": [
+   4.0,
+   20.0
+  ],
+  "sol": [
+   2.0,
+   10.0
+  ]
+ },
+ "batch_discount": 0.5,
+ "poll_seconds": 30,
+ "prompt_hash": "9be229fa5c",
+ "created": "2026-12-05T15:51:23"
+}

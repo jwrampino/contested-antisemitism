@@ -1,0 +1,23 @@
+{
+ "opus": {
+  "ok": true,
+  "text": "{\"matches\": [{\"a\": {\"behavior\": [\"hostile behavior directed against\"], \"target\": [\"Jews (because they are Jews)\"]}, \"b\": {\"behavior\": [\"hostility\"], \"target\": [\"Jews as Jews\"]}, \"a_polarity\": 1, \"b_polarity\": 1}, {\"a\": {\"behavior\": [\"conditions that discriminate against\"], \"target\": [\"Jews\"]}, \"b\": {\"behavior\": [\"discrimination\"], \"target\": [\"Jews as Jews\"]}, \"a_polarity\": 1, \"b_polarity\": 1}, {\"a\": {\"behavior\": [\"negative beliefs and feelings about\"], \"target\": [\"Jews\"]}, \"b\": {\"behavior\": [\"prejudice\"], \"target\": [\"Jews as Jews\"]}, \"a_polarity\": 1, \"b_polarity\": 1}],\n \"unmatched\": {\"a\": [{\"behavior\": [\"significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life\"], \"target\": [\"Jews\"], \"polarity\": 1}], \"b\": [{\"behavior\": [\"violence\"], \"target\": [\"Jews as Jews\"], \"polarity\": 1}, {\"behavior\": [\"discrimination, prejudice, hostility or violence against\"], \"target\": [\"Jewish institutions as Jewish\"], \"polarity\": 1}]}}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 883,
+   "output": 452,
+   "cost_usd": 0.012572
+  }
+ },
+ "sol": {
+  "ok": true,
+  "text": "{\n  \"matches\": [\n    {\n      \"a\": {\"behavior\": [\"negative beliefs\"], \"target\": [\"about Jews\"]},\n      \"b\": {\"behavior\": [\"prejudice\"], \"target\": [\"Jews as Jews\"]},\n      \"a_polarity\": 1,\n      \"b_polarity\": 1\n    },\n    {\n      \"a\": {\"behavior\": [\"hostile behavior\"], \"target\": [\"Jews (because they are Jews)\"]},\n      \"b\": {\"behavior\": [\"hostility\"], \"target\": [\"Jews as Jews\"]},\n      \"a_polarity\": 1,\n      \"b_polarity\": 1\n    },\n    {\n      \"a\": {\"behavior\": [\"conditions that discriminate against\"], \"target\": [\"Jews\"]},\n      \"b\": {\"behavior\": [\"discrimination\"], \"target\": [\"Jews as Jews\"]},\n      \"a_polarity\": 1,\n      \"b_polarity\": 1\n    }\n  ],\n  \"unmatched\": {\n    \"a\": [\n      {\"behavior\": [\"negative\", \"feelings\"], \"target\": [\"about Jews\"], \"polarity\": 1},\n      {\"behavior\": [\"conditions\", \"significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life\"], \"target\": [\"Jews\"], \"polarity\": 1}\n    ],\n    \"b\": [\n      {\"behavior\": [\"violence\"], \"target\": [\"Jews as Jews\"], \"polarity\": 1},\n      {\"behavior\": [\"discrimination\"], \"target\": [\"Jewish institutions as Jewish\"], \"polarity\": 1},\n      {\"behavior\": [\"prejudice\"], \"target\": [\"Jewish institutions as Jewish\"], \"polarity\": 1},\n      {\"behavior\": [\"hostility\"], \"target\": [\"Jewish institutions as Jewish\"], \"polarity\": 1},\n      {\"behavior\": [\"violence\"], \"target\": [\"Jewish institutions as Jewish\"], \"polarity\": 1}\n    ]\n  }\n}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 600,
+   "output": 430,
+   "reasoning": 0,
+   "cost_usd": 0.0055
+  }
+ }
+}

@@ -1,0 +1,203 @@
+sid,claim_no,claim,how
+2,1,"Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.",all models in one run
+3,1,"However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.",all models in one run
+4,1,Antisemitism frequently charges Jews with conspiring to harm humanity.,all models in one run
+4,2,"Antisemitism is often used to blame Jews for ""why things go wrong.""",all models in one run
+6,1,Calling for the killing of Jews in the name of a radical ideology.,all models in one run
+6,2,Calling for the killing of Jews in the name of an extremist view of religion.,all models in one run
+6,3,Calling for the harming of Jews in the name of a radical ideology.,all models in one run
+6,4,Calling for the harming of Jews in the name of an extremist view of religion.,all models in one run
+6,5,aiding the killing of Jews in the name of a radical ideology.,all models in one run
+6,6,aiding the killing of Jews in the name of an extremist view of religion.,all models in one run
+6,7,aiding the harming of Jews in the name of a radical ideology.,all models in one run
+6,8,aiding the harming of Jews in the name of an extremist view of religion.,all models in one run
+6,9,justifying the killing of Jews in the name of a radical ideology.,all models in one run
+6,10,justifying the killing of Jews in the name of an extremist view of religion.,all models in one run
+6,11,justifying the harming of Jews in the name of a radical ideology.,all models in one run
+6,12,justifying the harming of Jews in the name of an extremist view of religion.,all models in one run
+9,1,Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,all models in one run
+9,2,Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,all models in one run
+9,3,Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,all models in one run
+9,4,Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,all models in one run
+10,1,Accusing the Jews as a people of inventing the Holocaust.,all models in one run
+10,2,Accusing the Jews as a people of exaggerating the Holocaust.,all models in one run
+10,3,Accusing Israel as a state of inventing the Holocaust.,all models in one run
+10,4,Accusing Israel as a state of exaggerating the Holocaust.,all models in one run
+11,1,Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.,all models in one run
+11,2,Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.,all models in one run
+12,1,"Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.",all models in one run
+13,1,Applying double standards by requiring of it a behavior not expected of any other democratic nation.,all models in one run
+13,2,Applying double standards by requiring of it a behavior not demanded of any other democratic nation.,all models in one run
+14,1,"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",all models in one run
+14,2,"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",all models in one run
+14,3,"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.",all models in one run
+14,4,"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.",all models in one run
+14,5,"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",all models in one run
+14,6,"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",all models in one run
+14,7,"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.",all models in one run
+14,8,"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis.",all models in one run
+15,1,Drawing comparisons of contemporary Israeli policy to that of the Nazis.,all models in one run
+16,1,Holding Jews collectively responsible for actions of the state of Israel.,all models in one run
+17,1,"Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).",all models in one run
+17,2,"Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries).",all models in one run
+18,1,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are Jewish.",all models in one run
+18,2,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are linked to Jews.",all models in one run
+18,3,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be Jewish.",all models in one run
+18,4,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be linked to Jews.",all models in one run
+18,5,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.",all models in one run
+18,6,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.",all models in one run
+18,7,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.",all models in one run
+18,8,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.",all models in one run
+18,9,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.",all models in one run
+18,10,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.",all models in one run
+18,11,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.",all models in one run
+18,12,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.",all models in one run
+18,13,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.",all models in one run
+18,14,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.",all models in one run
+18,15,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.",all models in one run
+18,16,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.",all models in one run
+18,17,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.",all models in one run
+18,18,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.",all models in one run
+18,19,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.",all models in one run
+18,20,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.",all models in one run
+19,1,Antisemitic discrimination is the denial to Jews of opportunities available to others.,all models in one run
+19,2,Antisemitic discrimination is the denial to Jews of services available to others.,all models in one run
+19,3,Antisemitic discrimination is illegal in many countries.,all models in one run
+20,1,Antisemitism consists of anti-Jewish beliefs.,all models in one run
+20,2,Antisemitism consists of anti-Jewish attitudes.,all models in one run
+20,3,Antisemitism consists of anti-Jewish actions.,all models in one run
+20,4,Antisemitism consists of anti-Jewish systemic conditions.,all models in one run
+21,1,It includes negative beliefs about Jews.,all models in one run
+21,2,It includes negative feelings about Jews.,all models in one run
+21,3,It includes hostile behavior directed against Jews (because they are Jews).,all models in one run
+21,4,It includes conditions that discriminate against Jews.,all models in one run
+21,5,"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.",all models in one run
+25,1,Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.,all models in one run
+25,2,Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.,all models in one run
+25,3,Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.,all models in one run
+25,4,Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.,all models in one run
+26,1,It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.,all models in one run
+26,2,It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.,all models in one run
+26,3,It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.,all models in one run
+26,4,It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.,all models in one run
+26,5,It is antisemitic to promote myths about Israel that derive from antisemitic accusations.,all models in one run
+26,6,It is antisemitic to promote myths about Israel that derive from antisemitic tropes.,all models in one run
+26,7,It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.,all models in one run
+26,8,It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.,all models in one run
+26,9,It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.,all models in one run
+26,10,It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.,all models in one run
+26,11,It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.,all models in one run
+26,12,It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.,all models in one run
+26,13,It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.,all models in one run
+26,14,It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.,all models in one run
+26,15,It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.,all models in one run
+26,16,It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.,all models in one run
+26,17,It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.,all models in one run
+26,18,It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.,all models in one run
+26,19,It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.,all models in one run
+26,20,It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.,all models in one run
+26,21,It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.,all models in one run
+26,22,It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.,all models in one run
+26,23,It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.,all models in one run
+26,24,It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes.,all models in one run
+28,1,Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.,all models in one run
+28,2,Indiscriminately blaming suffering around the world of being the maligning hand of Israel.,all models in one run
+28,3,Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.,all models in one run
+28,4,Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.,all models in one run
+28,5,Indiscriminately blaming injustices around the world of being the maligning hand of Israel.,all models in one run
+28,6,Indiscriminately blaming injustices around the world of being the maligning hand of Zionism.,all models in one run
+29,1,"Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",all models in one run
+29,2,"Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.",all models in one run
+29,3,"Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",all models in one run
+29,4,"Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.",all models in one run
+30,1,Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.,all models in one run
+30,2,Considering Jews to be a priori incapable of setting aside their loyalty to Israel.,all models in one run
+32,1,It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.,all models in one run
+32,2,It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.,all models in one run
+33,1,It is antisemitic to attack a Jew because of her/his relationship to Israel.,all models in one run
+33,2,It is antisemitic to physically harm a Jew because of her/his relationship to Israel.,all models in one run
+34,1,It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.,all models in one run
+34,2,It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.,all models in one run
+35,1,It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.,all models in one run
+35,2,It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination.,all models in one run
+37,1,"It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.",all models in one run
+38,1,"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.",all models in one run
+38,2,"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",all models in one run
+38,3,"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.",all models in one run
+38,4,"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.",all models in one run
+38,5,"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.",all models in one run
+39,1,Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.,all models in one run
+40,1,It distracts attention from bona fide antisemitism.,all models in one run
+40,2,It infringes on the principle of freedom of expression.,all models in one run
+40,3,It militates against constructive dialogue among people with differing opinions.,all models in one run
+40,4,It militates against constructive debate among people with differing opinions.,all models in one run
+41,1,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.",all models in one run
+41,2,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.",all models in one run
+41,3,"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.",all models in one run
+41,4,"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic.",all models in one run
+43,1,"For example, someone might oppose the principle of nationalism.",all models in one run
+43,2,"For example, someone might oppose ethnonationalist ideology.",all models in one run
+45,1,These motivations toward Israel do not necessarily constitute antisemitic behavior.,all models in one run
+45,2,These motivations toward Zionism do not necessarily constitute antisemitic behavior.,all models in one run
+45,3,These attitudes toward Israel do not necessarily constitute antisemitic behavior.,all models in one run
+45,4,These attitudes toward Zionism do not necessarily constitute antisemitic behavior.,all models in one run
+46,1,Paying disproportionate attention to Israel is not prima facie proof of antisemitism.,all models in one run
+46,2,Treating Israel differently than other countries is not prima facie proof of antisemitism.,all models in one run
+50,1,What is true of racism in general is true of antisemitism in particular.,all models in one run
+51,1,What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.,all models in one run
+52,1,"This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which ""the Jews"" possess hidden power that they use to promote their own collective agenda at the expense of other people.",all models in one run
+53,1,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" control governments with a ""hidden hand"".",all models in one run
+53,2,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" own the banks.",all models in one run
+53,3,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" control the media.",all models in one run
+53,4,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" act as ""a state within a state"".",all models in one run
+53,5,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" are responsible for spreading disease (such as Covid-19).",all models in one run
+54,1,All these features can be instrumentalized by different (and even antagonistic) political causes.,all models in one run
+55,1,Antisemitism can be manifested in words.,all models in one run
+55,2,Antisemitism can be manifested in visual images.,all models in one run
+55,3,Antisemitism can be manifested in deeds.,all models in one run
+56,1,Examples of antisemitic words include utterances that all Jews are wealthy.,all models in one run
+56,2,Examples of antisemitic words include utterances that all Jews are inherently stingy.,all models in one run
+56,3,Examples of antisemitic words include utterances that all Jews are unpatriotic.,all models in one run
+57,1,"In antisemitic caricatures, Jews are often depicted as grotesque.",all models in one run
+57,2,"In antisemitic caricatures, Jews are often depicted with big noses.",all models in one run
+57,3,"In antisemitic caricatures, Jews are often associated with wealth.",all models in one run
+59,1,Antisemitism can be direct.,all models in one run
+59,2,Antisemitism can be indirect.,all models in one run
+59,3,Antisemitism can be explicit.,all models in one run
+59,4,Antisemitism can be coded.,all models in one run
+60,1,"For example, ""the Rothschilds control the world"" is a coded statement about the alleged power of ""the Jews"" over banks.",all models in one run
+60,2,"For example, ""the Rothschilds control the world"" is a coded statement about the alleged power of ""the Jews"" over international finance.",all models in one run
+61,1,"Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.",all models in one run
+61,2,"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.",all models in one run
+61,3,"Similarly, grossly exaggerating its actual influence can be a coded way of racializing Jews.",all models in one run
+61,4,"Similarly, grossly exaggerating its actual influence can be a coded way of stigmatizing Jews.",all models in one run
+62,1,"In many cases, identifying coded speech is a matter of context, taking account of these guidelines.",all models in one run
+62,2,"In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines.",all models in one run
+64,1,Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,all models in one run
+64,2,Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,all models in one run
+64,3,Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,all models in one run
+65,1,Holding Jews collectively responsible for Israel's conduct.,all models in one run
+65,2,"Treating Jews, simply because they are Jewish, as agents of Israel.",all models in one run
+66,1,"Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).",all models in one run
+66,2,"Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting).",all models in one run
+67,1,"Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.",all models in one run
+68,1,"Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.",all models in one run
+68,2,"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.",all models in one run
+68,3,"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.",all models in one run
+68,4,"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.",all models in one run
+72,1,Evidence-based criticism of Israel as a state.,all models in one run
+73,1,This includes its institutions.,all models in one run
+73,2,This includes its founding principles.,all models in one run
+75,1,It is not antisemitic to point out systematic racial discrimination.,all models in one run
+76,1,"In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.",all models in one run
+76,2,"In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine.",all models in one run
+77,1,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.",all models in one run
+77,2,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.",all models in one run
+78,1,"Boycott are commonplace, non-violent forms of political protest against states.",all models in one run
+78,2,"Divestment are commonplace, non-violent forms of political protest against states.",all models in one run
+78,3,"Sanctions are commonplace, non-violent forms of political protest against states.",all models in one run
+79,1,"In the Israeli case they are not, in and of themselves, antisemitic.",all models in one run
+81,1,"Criticism that some may see as excessive is not, in and of itself, antisemitic.",all models in one run
+81,2,"Criticism that some may see as contentious is not, in and of itself, antisemitic.",all models in one run
+81,3,"Criticism that some may see as reflecting a ""double standard"", is not, in and of itself, antisemitic.",all models in one run
+82,1,"In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.",all models in one run

@@ -1,0 +1,23 @@
+{
+ "opus": {
+  "batch_id": "msgbatch_01Jnvna4Qq7CiRd1qQimXssc",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "prompt_hash": "3fac3d8bf9",
+  "submitted": "2026-12-05T17:41:11"
+ },
+ "sol": {
+  "batch_id": "batch_6b14a11aa2148190a0d0728db3729cab",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "prompt_hash": "3fac3d8bf9",
+  "submitted": "2026-12-05T17:41:13"
+ },
+ "gemini": {
+  "batch_id": "batches/y6xmhl4iauho6pzefevaanhrg64e73tuhuqo",
+  "provider": "google",
+  "model": "gemini-3.8-flash",
+  "prompt_hash": "3fac3d8bf9",
+  "submitted": "2026-12-05T17:52:49"
+ }
+}

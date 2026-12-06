@@ -1,0 +1,362 @@
+[
+ {
+  "sid": 80,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be measured to be protected under other human rights instruments.\", \"Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be proportional to be protected under other human rights instruments.\", \"Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be tempered to be protected under other human rights instruments.\", \"Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be reasonable to be protected under other human rights instruments.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 86,
+   "output": 773,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 57,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque, with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 48,
+   "output": 66,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 56,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 51,
+   "output": 94,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 9,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 89,
+   "output": 411,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 36,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to advocate a political solution that denies Jews the right to physical safety.\", \"It is antisemitic to advocate a political solution that denies Jews full human, civil, and religious rights.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 91,
+   "output": 1028,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 38,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 81,
+   "output": 438,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 7,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 106,
+   "output": 1035,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 18,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 87,
+   "output": 1430,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 21,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews.\", \"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 94,
+   "output": 350,
+   "cache_read": 0
+  }
+ },
+ {
+  "sid": 27,
+  "model": "opus",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "claude-opus-5-5",
+   "input": 62,
+   "output": 466,
+   "cache_read": 1608
+  }
+ },
+ {
+  "sid": 7,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1052,
+   "output": 241,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 9,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1041,
+   "output": 152,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 18,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people, are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1046,
+   "output": 683,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 21,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews.\", \"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1043,
+   "output": 84,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 27,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1025,
+   "output": 86,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 36,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to deny them the right to physical safety.\", \"It is antisemitic to deny them the right to full human, civil, and religious rights.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1053,
+   "output": 92,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 38,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1040,
+   "output": 124,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 56,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1020,
+   "output": 59,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 57,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque.\", \"In antisemitic caricatures, Jews are often depicted with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1018,
+   "output": 53,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 80,
+  "model": "sol",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be measured to be protected under other human rights instruments.\", \"Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be proportional to be protected under other human rights instruments.\", \"Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be tempered to be protected under other human rights instruments.\", \"Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights.\", \"Political speech does not have to be reasonable to be protected under other human rights instruments.\"]}",
+  "usage": {
+   "model": "gpt-6.2-sol",
+   "input": 1041,
+   "output": 289,
+   "reasoning": 0
+  }
+ },
+ {
+  "sid": 7,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such — such as, especially but not exclusively, the myth about Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such — such as, especially but not exclusively, the myth about Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such — such as, especially but not exclusively, the myth about Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such — such as, especially but not exclusively, the myth about Jews controlling other societal institutions.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about Jews controlling the media.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about Jews controlling the economy.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about Jews controlling the government.\", \"Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about Jews controlling other societal institutions.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1032,
+   "output": 393,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 9,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\", \"Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1024,
+   "output": 164,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 18,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Criminal acts are antisemitic when the targets of attacks, whether they are people or property – such as buildings, schools, places of worship and cemeteries – are selected because they are Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people or property – such as buildings, schools, places of worship and cemeteries – are selected because they are linked to Jews.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people or property – such as buildings, schools, places of worship and cemeteries – are selected because they are perceived to be Jewish.\", \"Criminal acts are antisemitic when the targets of attacks, whether they are people or property – such as buildings, schools, places of worship and cemeteries – are selected because they are perceived to be linked to Jews.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1025,
+   "output": 166,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 21,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It includes negative beliefs about Jews.\", \"It includes negative feelings about Jews.\", \"It includes hostile behavior directed against Jews (because they are Jews).\", \"It includes conditions that discriminate against Jews.\", \"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1025,
+   "output": 88,
+   "reasoning": 997
+  }
+ },
+ {
+  "sid": 27,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.\", \"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1007,
+   "output": 85,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 36,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.\", \"It is antisemitic to advocate a political solution to deny Jews the right to physical safety and full human, civil, and religious rights.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1034,
+   "output": 70,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 38,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.\", \"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\", \"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.\", \"As a general rule, nonviolent political action directed at the State of Israel and/or its policies should not, as such, be deemed antisemitic.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1023,
+   "output": 116,
+   "reasoning": 7861
+  }
+ },
+ {
+  "sid": 56,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Examples of antisemitic words include utterances that all Jews are wealthy.\", \"Examples of antisemitic words include utterances that all Jews are inherently stingy.\", \"Examples of antisemitic words include utterances that all Jews are unpatriotic.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 999,
+   "output": 50,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 57,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"In antisemitic caricatures, Jews are often depicted as grotesque.\", \"In antisemitic caricatures, Jews are often depicted with big noses.\", \"In antisemitic caricatures, Jews are often associated with wealth.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 998,
+   "output": 61,
+   "reasoning": null
+  }
+ },
+ {
+  "sid": 80,
+  "model": "gemini",
+  "ok": true,
+  "text": "{\"claims\": [\"Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights and other human rights instruments.\", \"Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights and other human rights instruments.\", \"Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights and other human rights instruments.\", \"Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.\", \"Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights and other human rights instruments.\"]}",
+  "usage": {
+   "model": "gemini-3.8-flash",
+   "input": 1025,
+   "output": 224,
+   "reasoning": null
+  }
+ }
+]

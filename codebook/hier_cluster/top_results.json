@@ -1,0 +1,3798 @@
+[
+ {
+  "rank": 1,
+  "config": "all-mpnet-base-v2|single|w0.2|item|k32",
+  "stats": {
+   "mean_ari": 0.8109258282840899,
+   "sd_ari": 0.0744308781781385,
+   "cophenetic": 0.8160177404950091,
+   "n_clusters": 32,
+   "singleton_frac": 0.3253012048192771,
+   "largest_frac": 0.3614457831325301,
+   "n_cross": 3,
+   "cross_frac": 0.6265060240963856
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 5,
+    "stability": 0.384647761924776,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     4,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     17,
+     18
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 17,
+    "stability": 0.9132513757221518,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 30,
+    "stability": 0.6713965694156412,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     2,
+     3,
+     19,
+     20,
+     22,
+     23,
+     25,
+     26,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     41,
+     42,
+     45,
+     46,
+     48,
+     50,
+     55,
+     58,
+     59,
+     64,
+     75,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     56
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     21
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     77
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     63
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     70
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     32
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     15
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     72
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 25,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 26,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 27,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 28,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 29,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 30,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 31,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 32,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 2,
+  "config": "all-mpnet-base-v2|average|w0.2|item|k24",
+  "stats": {
+   "mean_ari": 0.7969948068050806,
+   "sd_ari": 0.0994004968309757,
+   "cophenetic": 0.8641766965290104,
+   "n_clusters": 24,
+   "singleton_frac": 0.2048192771084337,
+   "largest_frac": 0.253012048192771,
+   "n_cross": 5,
+   "cross_frac": 0.7349397590361446
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 18,
+    "stability": 0.8582279289964067,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 8,
+    "stability": 0.5848528952841906,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     4,
+     22,
+     23,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.4456205894562059,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24,
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 12,
+    "stability": 0.8794998586702509,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 21,
+    "stability": 0.6983340984219328,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     55,
+     56,
+     58,
+     59,
+     63,
+     64
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 0.10294117647058823,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 0.9298245614035088,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 3,
+  "config": "all-mpnet-base-v2|average|w0.1|list|k24",
+  "stats": {
+   "mean_ari": 0.7937036729926716,
+   "sd_ari": 0.1043774734241855,
+   "cophenetic": 0.8653837048581927,
+   "n_clusters": 24,
+   "singleton_frac": 0.2048192771084337,
+   "largest_frac": 0.253012048192771,
+   "n_cross": 5,
+   "cross_frac": 0.7349397590361446
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 18,
+    "stability": 0.8355907068247183,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 8,
+    "stability": 0.5627730326388073,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     4,
+     22,
+     23,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.4456205894562059,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24,
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 12,
+    "stability": 0.8661535194163432,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 21,
+    "stability": 0.7208827910049939,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     55,
+     56,
+     58,
+     59,
+     63,
+     64
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 0.058823529411764705,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 4,
+  "config": "all-mpnet-base-v2|average|w0.1|item|k24",
+  "stats": {
+   "mean_ari": 0.7892348144311835,
+   "sd_ari": 0.0982872521376929,
+   "cophenetic": 0.8661712913725343,
+   "n_clusters": 24,
+   "singleton_frac": 0.2048192771084337,
+   "largest_frac": 0.253012048192771,
+   "n_cross": 5,
+   "cross_frac": 0.7349397590361446
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 18,
+    "stability": 0.8395722003805434,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 8,
+    "stability": 0.5626847636355539,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     4,
+     22,
+     23,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.4456205894562059,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24,
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 12,
+    "stability": 0.8747214386590516,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 21,
+    "stability": 0.7032081751630685,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     55,
+     56,
+     58,
+     59,
+     63,
+     64
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 0.10294117647058823,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 0.9473684210526315,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 5,
+  "config": "all-mpnet-base-v2|average|w0.0|none|k24",
+  "stats": {
+   "mean_ari": 0.7834883812877278,
+   "sd_ari": 0.1116029251699513,
+   "cophenetic": 0.8679652960184251,
+   "n_clusters": 24,
+   "singleton_frac": 0.2048192771084337,
+   "largest_frac": 0.253012048192771,
+   "n_cross": 5,
+   "cross_frac": 0.7349397590361446
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 18,
+    "stability": 0.8423658768123626,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 7,
+    "stability": 0.742207093943635,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     4,
+     22,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.4648540196485402,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24,
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 13,
+    "stability": 0.7902348638850442,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     23,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 21,
+    "stability": 0.6936136264180223,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     55,
+     56,
+     58,
+     59,
+     63,
+     64
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 0.1323529411764706,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 0.9473684210526315,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 6,
+  "config": "all-mpnet-base-v2|average|w0.2|list|k32",
+  "stats": {
+   "mean_ari": 0.782452912468266,
+   "sd_ari": 0.0841153749823583,
+   "cophenetic": 0.8638475748056368,
+   "n_clusters": 32,
+   "singleton_frac": 0.2650602409638554,
+   "largest_frac": 0.2048192771084337,
+   "n_cross": 6,
+   "cross_frac": 0.6385542168674698
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 17,
+    "stability": 0.6697123832285216,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     21
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 5,
+    "stability": 0.8326165966918844,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     4,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 3,
+    "stability": 0.3996527777777778,
+    "docs": [
+     "ihra",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     22,
+     23
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     50,
+     75
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 10,
+    "stability": 0.5027212014185127,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     25,
+     41,
+     42,
+     45,
+     46,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 6,
+    "stability": 0.6991065451493133,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     1,
+     55,
+     56,
+     58,
+     59,
+     64
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     17,
+     18
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 12,
+    "stability": 0.7997043206677141,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     19,
+     20,
+     26,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     63
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     32
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     15
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     72
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 2,
+    "stability": 0.8947368421052632,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 25,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 26,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 27,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 28,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 29,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 30,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 31,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 32,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 7,
+  "config": "all-mpnet-base-v2|average|w0.2|list|k24",
+  "stats": {
+   "mean_ari": 0.7785716295500663,
+   "sd_ari": 0.1112921512576923,
+   "cophenetic": 0.8638475748056368,
+   "n_clusters": 24,
+   "singleton_frac": 0.2048192771084337,
+   "largest_frac": 0.253012048192771,
+   "n_cross": 5,
+   "cross_frac": 0.7349397590361446
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 18,
+    "stability": 0.822666475763853,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 8,
+    "stability": 0.5902370404858919,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     4,
+     22,
+     23,
+     51,
+     52,
+     53,
+     61
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.4456205894562059,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24,
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 12,
+    "stability": 0.8145117180847963,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 21,
+    "stability": 0.6860381351180611,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     55,
+     56,
+     58,
+     59,
+     63,
+     64
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 2,
+    "stability": 0.10294117647058823,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8,
+  "config": "all-mpnet-base-v2|average|w0.3|list|k24",
+  "stats": {
+   "mean_ari": 0.7771991846211734,
+   "sd_ari": 0.0934790325677105,
+   "cophenetic": 0.840518523280897,
+   "n_clusters": 24,
+   "singleton_frac": 0.180722891566265,
+   "largest_frac": 0.216867469879518,
+   "n_cross": 7,
+   "cross_frac": 0.7710843373493976
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 2,
+    "stability": 0.11764705882352941,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     15,
+     72
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 3,
+    "stability": 0.9270833333333334,
+    "docs": [
+     "ihra",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     22,
+     23
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     44
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69,
+     70
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 7,
+    "stability": 0.6190854928781219,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     1,
+     55,
+     56,
+     57,
+     58,
+     59,
+     64
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 13,
+    "stability": 0.6799996375363241,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     24,
+     25,
+     41,
+     42,
+     45,
+     46,
+     50,
+     75,
+     77,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 15,
+    "stability": 0.7951495595844459,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     17,
+     18,
+     19,
+     20,
+     26,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     63
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 6,
+    "stability": 0.7541268293490161,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     4,
+     51,
+     52,
+     53,
+     60,
+     61
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 18,
+    "stability": 0.8699691931009065,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     21,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 9,
+  "config": "all-mpnet-base-v2|average|w0.5|item|k32",
+  "stats": {
+   "mean_ari": 0.7743166267765325,
+   "sd_ari": 0.0921690264272037,
+   "cophenetic": 0.8316959722128758,
+   "n_clusters": 32,
+   "singleton_frac": 0.180722891566265,
+   "largest_frac": 0.1686746987951807,
+   "n_cross": 8,
+   "cross_frac": 0.6024096385542169
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 2,
+    "stability": 0.45161290322580644,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73,
+     74
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 2,
+    "stability": 0.014492753623188406,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43,
+     44
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 3,
+    "stability": 0.4895696953827355,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     16,
+     29,
+     66
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 14,
+    "stability": 0.7345433521673034,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     27,
+     28,
+     30,
+     31,
+     65,
+     68
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     21
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 3,
+    "stability": 0.4351600241545894,
+    "docs": [
+     "ihra",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     22,
+     23
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60,
+     61
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 4,
+    "stability": 0.811962334340851,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     4,
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     57,
+     58
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 5,
+    "stability": 0.5172613728920314,
+    "docs": [
+     "ihra",
+     "jda"
+    ],
+    "sids": [
+     1,
+     55,
+     56,
+     59,
+     64
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     32
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     17,
+     18
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 12,
+    "stability": 0.7060210651428759,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     19,
+     20,
+     26,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     48,
+     63
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     50,
+     75
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 3,
+    "stability": 1.0,
+    "docs": [
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     25,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 6,
+    "stability": 0.8551417145499794,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     3,
+     41,
+     42,
+     45,
+     46,
+     79
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24
+    ]
+   },
+   {
+    "cluster": 25,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76,
+     77
+    ]
+   },
+   {
+    "cluster": 26,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     15
+    ]
+   },
+   {
+    "cluster": 27,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     72
+    ]
+   },
+   {
+    "cluster": 28,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     70,
+     71
+    ]
+   },
+   {
+    "cluster": 29,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69
+    ]
+   },
+   {
+    "cluster": 30,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 31,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 32,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 10,
+  "config": "all-mpnet-base-v2|single|w0.5|item|k32",
+  "stats": {
+   "mean_ari": 0.7674651333624312,
+   "sd_ari": 0.0969111784133644,
+   "cophenetic": 0.653194801671541,
+   "n_clusters": 32,
+   "singleton_frac": 0.2771084337349397,
+   "largest_frac": 0.3132530120481928,
+   "n_cross": 3,
+   "cross_frac": 0.5542168674698795
+  },
+  "clusters": [
+   {
+    "cluster": 1,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     73
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     74
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     70
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     71
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     17,
+     18
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     39,
+     40
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 17,
+    "stability": 0.8119078822766888,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     16,
+     27,
+     28,
+     29,
+     30,
+     31,
+     65,
+     66,
+     68
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 2,
+    "stability": 0.6615384615384615,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     76,
+     77
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 3,
+    "stability": 0.927536231884058,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 2,
+    "stability": 1.0,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     60,
+     61
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 3,
+    "stability": 0.6639529624604251,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     42,
+     44,
+     45
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 3,
+    "stability": 0.9270833333333334,
+    "docs": [
+     "ihra",
+     "nexus"
+    ],
+    "sids": [
+     2,
+     22,
+     23
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 26,
+    "stability": 0.6323389388849118,
+    "docs": [
+     "ihra",
+     "jda",
+     "nexus"
+    ],
+    "sids": [
+     0,
+     1,
+     3,
+     4,
+     19,
+     20,
+     21,
+     25,
+     26,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     41,
+     46,
+     48,
+     55,
+     56,
+     57,
+     59,
+     64,
+     79,
+     81,
+     82
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     43
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     58
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     75
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     50
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     49
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     47
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     63
+    ]
+   },
+   {
+    "cluster": 21,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     32
+    ]
+   },
+   {
+    "cluster": 22,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "nexus"
+    ],
+    "sids": [
+     24
+    ]
+   },
+   {
+    "cluster": 23,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     5
+    ]
+   },
+   {
+    "cluster": 24,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     80
+    ]
+   },
+   {
+    "cluster": 25,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     15
+    ]
+   },
+   {
+    "cluster": 26,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     54
+    ]
+   },
+   {
+    "cluster": 27,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     69
+    ]
+   },
+   {
+    "cluster": 28,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     72
+    ]
+   },
+   {
+    "cluster": 29,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     78
+    ]
+   },
+   {
+    "cluster": 30,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     62
+    ]
+   },
+   {
+    "cluster": 31,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "ihra"
+    ],
+    "sids": [
+     13
+    ]
+   },
+   {
+    "cluster": 32,
+    "size": 1,
+    "stability": null,
+    "docs": [
+     "jda"
+    ],
+    "sids": [
+     67
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,376 @@
+pair_id,item_a,item_b,label_a,label_b,sim,rank_a_to_b,rank_b_to_a
+nexus-1__jda-1,nexus-1,jda-1,nexus para,jda para,0.9336810111999512,1.0,1.0
+ihra-1__nexus-1,ihra-1,nexus-1,ihra para,nexus para,0.9317365288734436,1.0,1.0
+ihra-1__jda-1,ihra-1,jda-1,ihra para,jda para,0.9255479574203491,1.0,1.0
+ihra-18__jda-1,ihra-18,jda-1,ihra para,jda para,0.8424287438392639,1.0,2.0
+ihra-15__jda-8,ihra-15,jda-8,ihra b11,jda 7,0.8367401957511902,1.0,1.0
+nexus-13__jda-1,nexus-13,jda-1,nexus 6,jda para,0.826471745967865,1.0,2.0
+ihra-11__jda-11,ihra-11,jda-11,ihra b7,jda 10,0.826418399810791,1.0,1.0
+nexus-15__jda-1,nexus-15,jda-1,nexus 8,jda para,0.8219066262245178,1.0,3.0
+ihra-1__nexus-13,ihra-1,nexus-13,ihra para,nexus 6,0.8176703453063965,2.0,1.0
+ihra-3__nexus-2,ihra-3,nexus-2,ihra para,nexus para,0.8060341477394104,1.0,1.0
+ihra-1__nexus-15,ihra-1,nexus-15,ihra para,nexus 8,0.8058589696884155,3.0,1.0
+ihra-3__jda-3,ihra-3,jda-3,ihra para,jda 2,0.8016310334205627,1.0,1.0
+ihra-15__nexus-8,ihra-15,nexus-8,ihra b11,nexus 3c,0.7938339114189148,1.0,1.0
+nexus-14__jda-1,nexus-14,jda-1,nexus 7,jda para,0.7867659330368042,1.0,4.0
+nexus-8__jda-8,nexus-8,jda-8,nexus 3c,jda 7,0.7823073863983154,1.0,1.0
+ihra-1__nexus-5,ihra-1,nexus-5,ihra para,nexus 3,0.7822449207305908,4.0,1.0
+ihra-13__nexus-11,ihra-13,nexus-11,ihra b9,nexus 4,0.7806187272071838,1.0,1.0
+ihra-18__nexus-1,ihra-18,nexus-1,ihra para,nexus para,0.7805373668670654,1.0,2.0
+nexus-2__jda-7,nexus-2,jda-7,nexus para,jda 6,0.7800955772399902,1.0,1.0
+ihra-3__nexus-18,ihra-3,nexus-18,ihra para,nexus 2 (not),0.7790544629096985,2.0,1.0
+ihra-7__nexus-7,ihra-7,nexus-7,ihra b3,nexus 3b,0.7775840163230896,1.0,1.0
+ihra-1__nexus-14,ihra-1,nexus-14,ihra para,nexus 7,0.777474582195282,5.0,1.0
+ihra-3__nexus-13,ihra-3,nexus-13,ihra para,nexus 6,0.7768542170524597,3.0,2.0
+nexus-1__jda-3,nexus-1,jda-3,nexus para,jda 2,0.7760250568389893,2.0,1.0
+nexus-5__jda-1,nexus-5,jda-1,nexus 3,jda para,0.7747682929039001,1.0,5.0
+ihra-3__nexus-1,ihra-3,nexus-1,ihra para,nexus para,0.7737175822257996,4.0,3.0
+ihra-3__nexus-14,ihra-3,nexus-14,ihra para,nexus 7,0.7723168730735779,5.0,2.0
+ihra-18__nexus-15,ihra-18,nexus-15,ihra para,nexus 8,0.7696641683578491,2.0,2.0
+ihra-10__nexus-10,ihra-10,nexus-10,ihra b6,nexus 3e,0.7675266861915588,1.0,1.0
+ihra-3__jda-7,ihra-3,jda-7,ihra para,jda 6,0.7673367857933044,2.0,1.0
+ihra-13__jda-7,ihra-13,jda-7,ihra b9,jda 6,0.7665539979934692,1.0,2.0
+ihra-3__jda-5,ihra-3,jda-5,ihra para,jda 4,0.7652720212936401,3.0,1.0
+ihra-10__nexus-7,ihra-10,nexus-7,ihra b6,nexus 3b,0.7609895467758179,2.0,2.0
+nexus-11__jda-7,nexus-11,jda-7,nexus 4,jda 6,0.760582447052002,1.0,2.0
+ihra-3__nexus-20,ihra-3,nexus-20,ihra para,nexus 4 (not),0.7604128122329712,,1.0
+ihra-10__nexus-9,ihra-10,nexus-9,ihra b6,nexus 3d,0.7594385743141174,3.0,1.0
+nexus-20__jda-14,nexus-20,jda-14,nexus 4 (not),jda 13 (not),0.7561704516410828,1.0,1.0
+ihra-1__jda-4,ihra-1,jda-4,ihra para,jda 3,0.7549548149108887,2.0,1.0
+ihra-3__jda-4,ihra-3,jda-4,ihra para,jda 3,0.7547957897186279,4.0,2.0
+ihra-11__nexus-10,ihra-11,nexus-10,ihra b7,nexus 3e,0.7547674179077148,1.0,2.0
+nexus-2__jda-3,nexus-2,jda-3,nexus para,jda 2,0.7541860342025757,2.0,2.0
+ihra-10__jda-8,ihra-10,jda-8,ihra b6,jda 7,0.7529104351997375,1.0,2.0
+ihra-7__nexus-10,ihra-7,nexus-10,ihra b3,nexus 3e,0.7509474754333496,2.0,3.0
+ihra-1__jda-3,ihra-1,jda-3,ihra para,jda 2,0.7496376037597656,3.0,2.0
+nexus-17__jda-15,nexus-17,jda-15,nexus 1 (not),jda 14 (not),0.7489684224128723,1.0,1.0
+ihra-3__nexus-5,ihra-3,nexus-5,ihra para,nexus 3,0.7478168606758118,,2.0
+ihra-3__nexus-17,ihra-3,nexus-17,ihra para,nexus 1 (not),0.7466260194778442,,1.0
+ihra-3__jda-1,ihra-3,jda-1,ihra para,jda para,0.7462631464004517,5.0,3.0
+nexus-17__jda-14,nexus-17,jda-14,nexus 1 (not),jda 13 (not),0.7419432401657104,2.0,2.0
+nexus-20__jda-13,nexus-20,jda-13,nexus 4 (not),jda 12 (not),0.7417243719100952,2.0,1.0
+ihra-18__nexus-14,ihra-18,nexus-14,ihra para,nexus 7,0.7381445169448853,3.0,3.0
+ihra-3__jda-14,ihra-3,jda-14,ihra para,jda 13 (not),0.7370353937149048,,1.0
+nexus-19__jda-14,nexus-19,jda-14,nexus 3 (not),jda 13 (not),0.7358035445213318,1.0,3.0
+ihra-7__jda-8,ihra-7,jda-8,ihra b3,jda 7,0.7354254722595215,1.0,3.0
+nexus-16__jda-14,nexus-16,jda-14,nexus 9,jda 13 (not),0.7344001531600952,1.0,4.0
+nexus-17__jda-1,nexus-17,jda-1,nexus 1 (not),jda para,0.7332817912101746,3.0,
+nexus-2__jda-14,nexus-2,jda-14,nexus para,jda 13 (not),0.7313351631164551,3.0,5.0
+nexus-12__jda-1,nexus-12,jda-1,nexus 5,jda para,0.7307720184326172,1.0,
+ihra-1__nexus-17,ihra-1,nexus-17,ihra para,nexus 1 (not),0.7280269265174866,,2.0
+nexus-9__jda-8,nexus-9,jda-8,nexus 3d,jda 7,0.7276665568351746,1.0,2.0
+nexus-17__jda-13,nexus-17,jda-13,nexus 1 (not),jda 12 (not),0.7271100282669067,4.0,2.0
+ihra-6__nexus-10,ihra-6,nexus-10,ihra b2,nexus 3e,0.7261532545089722,1.0,4.0
+nexus-5__jda-7,nexus-5,jda-7,nexus 3,jda 6,0.7260795831680298,2.0,3.0
+nexus-1__jda-4,nexus-1,jda-4,nexus para,jda 3,0.7251906394958496,3.0,1.0
+ihra-10__nexus-6,ihra-10,nexus-6,ihra b6,nexus 3a,0.7250641584396362,4.0,1.0
+ihra-1__nexus-2,ihra-1,nexus-2,ihra para,nexus para,0.7223645448684692,,2.0
+ihra-9__nexus-7,ihra-9,nexus-7,ihra b5,nexus 3b,0.7222417593002319,1.0,3.0
+nexus-15__jda-3,nexus-15,jda-3,nexus 8,jda 2,0.7198688983917236,2.0,3.0
+ihra-17__jda-1,ihra-17,jda-1,ihra para,jda para,0.7193875312805176,1.0,4.0
+ihra-13__nexus-5,ihra-13,nexus-5,ihra b9,nexus 3,0.7186654806137085,2.0,3.0
+ihra-18__nexus-16,ihra-18,nexus-16,ihra para,nexus 9,0.7186316251754761,4.0,1.0
+nexus-14__jda-14,nexus-14,jda-14,nexus 7,jda 13 (not),0.7159394025802612,2.0,
+nexus-15__jda-6,nexus-15,jda-6,nexus 8,jda 5,0.7159314751625061,3.0,1.0
+ihra-17__nexus-13,ihra-17,nexus-13,ihra para,nexus 6,0.715802788734436,1.0,3.0
+nexus-4__jda-16,nexus-4,jda-16,nexus 2,jda 15 (not),0.7155367136001587,1.0,1.0
+ihra-3__nexus-12,ihra-3,nexus-12,ihra para,nexus 5,0.7133346796035767,,1.0
+nexus-21__jda-14,nexus-21,jda-14,nexus 5 (not),jda 13 (not),0.7130714654922485,1.0,
+ihra-3__nexus-21,ihra-3,nexus-21,ihra para,nexus 5 (not),0.7130649089813232,,1.0
+nexus-14__jda-7,nexus-14,jda-7,nexus 7,jda 6,0.7130430936813354,3.0,4.0
+ihra-8__jda-6,ihra-8,jda-6,ihra b4,jda 5,0.712253987789154,1.0,1.0
+nexus-16__jda-1,nexus-16,jda-1,nexus 9,jda para,0.7118943929672241,2.0,
+nexus-16__jda-15,nexus-16,jda-15,nexus 9,jda 14 (not),0.7117805480957031,3.0,2.0
+nexus-7__jda-8,nexus-7,jda-8,nexus 3b,jda 7,0.7106931209564209,1.0,3.0
+nexus-2__jda-1,nexus-2,jda-1,nexus para,jda para,0.7105200290679932,4.0,
+ihra-17__nexus-1,ihra-17,nexus-1,ihra para,nexus para,0.7098414897918701,2.0,4.0
+nexus-13__jda-3,nexus-13,jda-3,nexus 6,jda 2,0.7096693515777588,2.0,4.0
+ihra-3__nexus-15,ihra-3,nexus-15,ihra para,nexus 8,0.7086759805679321,,3.0
+ihra-3__nexus-19,ihra-3,nexus-19,ihra para,nexus 3 (not),0.7085542678833008,,1.0
+nexus-10__jda-8,nexus-10,jda-8,nexus 3e,jda 7,0.7085410356521606,1.0,4.0
+ihra-18__nexus-13,ihra-18,nexus-13,ihra para,nexus 6,0.7081571221351624,5.0,4.0
+ihra-3__nexus-11,ihra-3,nexus-11,ihra para,nexus 4,0.706834077835083,,2.0
+nexus-6__jda-8,nexus-6,jda-8,nexus 3a,jda 7,0.7064416408538818,1.0,5.0
+ihra-11__nexus-7,ihra-11,nexus-7,ihra b7,nexus 3b,0.7063668966293335,2.0,4.0
+nexus-20__jda-15,nexus-20,jda-15,nexus 4 (not),jda 14 (not),0.7055420875549316,3.0,3.0
+nexus-21__jda-15,nexus-21,jda-15,nexus 5 (not),jda 14 (not),0.7054183483123779,2.0,4.0
+ihra-13__nexus-10,ihra-13,nexus-10,ihra b9,nexus 3e,0.7026544809341431,3.0,5.0
+nexus-18__jda-7,nexus-18,jda-7,nexus 2 (not),jda 6,0.7016527652740479,1.0,5.0
+nexus-20__jda-7,nexus-20,jda-7,nexus 4 (not),jda 6,0.7007714509963989,4.0,
+ihra-5__nexus-10,ihra-5,nexus-10,ihra b1,nexus 3e,0.6990355253219604,1.0,
+ihra-5__nexus-7,ihra-5,nexus-7,ihra b1,nexus 3b,0.6987146139144897,2.0,5.0
+ihra-3__nexus-16,ihra-3,nexus-16,ihra para,nexus 9,0.6980343461036682,,2.0
+nexus-4__jda-14,nexus-4,jda-14,nexus 2,jda 13 (not),0.697418749332428,2.0,
+nexus-18__jda-14,nexus-18,jda-14,nexus 2 (not),jda 13 (not),0.6969237327575684,2.0,
+ihra-17__nexus-12,ihra-17,nexus-12,ihra para,nexus 5,0.6966495513916016,3.0,2.0
+ihra-8__nexus-7,ihra-8,nexus-7,ihra b4,nexus 3b,0.6964840888977051,1.0,
+ihra-6__nexus-7,ihra-6,nexus-7,ihra b2,nexus 3b,0.6959971189498901,2.0,
+nexus-18__jda-5,nexus-18,jda-5,nexus 2 (not),jda 4,0.6952741146087646,3.0,1.0
+nexus-17__jda-7,nexus-17,jda-7,nexus 1 (not),jda 6,0.6948702335357666,5.0,
+ihra-9__nexus-6,ihra-9,nexus-6,ihra b5,nexus 3a,0.6947265863418579,2.0,2.0
+nexus-1__jda-7,nexus-1,jda-7,nexus para,jda 6,0.6942421197891235,4.0,
+nexus-5__jda-3,nexus-5,jda-3,nexus 3,jda 2,0.6939617991447449,3.0,5.0
+nexus-14__jda-15,nexus-14,jda-15,nexus 7,jda 14 (not),0.6937284469604492,4.0,5.0
+ihra-1__nexus-12,ihra-1,nexus-12,ihra para,nexus 5,0.6935418844223022,,3.0
+ihra-1__nexus-20,ihra-1,nexus-20,ihra para,nexus 4 (not),0.6927073001861572,,2.0
+ihra-1__jda-7,ihra-1,jda-7,ihra para,jda 6,0.6924564838409424,4.0,3.0
+nexus-14__jda-13,nexus-14,jda-13,nexus 7,jda 12 (not),0.6916377544403076,5.0,3.0
+ihra-16__jda-1,ihra-16,jda-1,ihra para,jda para,0.6880975365638733,1.0,5.0
+nexus-4__jda-5,nexus-4,jda-5,nexus 2,jda 4,0.686669111251831,3.0,2.0
+ihra-11__jda-9,ihra-11,jda-9,ihra b7,jda 8,0.6851532459259033,2.0,1.0
+nexus-2__jda-5,nexus-2,jda-5,nexus para,jda 4,0.6835623979568481,5.0,3.0
+nexus-13__jda-4,nexus-13,jda-4,nexus 6,jda 3,0.6828399896621704,3.0,2.0
+nexus-18__jda-15,nexus-18,jda-15,nexus 2 (not),jda 14 (not),0.6817075610160828,4.0,
+nexus-20__jda-1,nexus-20,jda-1,nexus 4 (not),jda para,0.6813197135925293,5.0,
+ihra-16__nexus-13,ihra-16,nexus-13,ihra para,nexus 6,0.6809996366500854,1.0,5.0
+nexus-15__jda-13,nexus-15,jda-13,nexus 8,jda 12 (not),0.6805074214935303,4.0,4.0
+nexus-19__jda-15,nexus-19,jda-15,nexus 3 (not),jda 14 (not),0.6804889440536499,2.0,
+nexus-16__jda-7,nexus-16,jda-7,nexus 9,jda 6,0.6804671287536621,4.0,
+ihra-1__jda-6,ihra-1,jda-6,ihra para,jda 5,0.6799519062042236,5.0,2.0
+nexus-10__jda-9,nexus-10,jda-9,nexus 3e,jda 8,0.6797069311141968,2.0,1.0
+nexus-14__jda-6,nexus-14,jda-6,nexus 7,jda 5,0.679539680480957,,2.0
+ihra-1__jda-5,ihra-1,jda-5,ihra para,jda 4,0.679405689239502,,2.0
+ihra-13__jda-4,ihra-13,jda-4,ihra b9,jda 3,0.6788449883460999,2.0,3.0
+ihra-18__nexus-12,ihra-18,nexus-12,ihra para,nexus 5,0.6779047250747681,,4.0
+ihra-1__nexus-18,ihra-1,nexus-18,ihra para,nexus 2 (not),0.6768704652786255,,2.0
+ihra-17__nexus-15,ihra-17,nexus-15,ihra para,nexus 8,0.6761983633041382,4.0,4.0
+ihra-8__nexus-10,ihra-8,nexus-10,ihra b4,nexus 3e,0.6749945282936096,2.0,
+ihra-16__nexus-17,ihra-16,nexus-17,ihra para,nexus 1 (not),0.6749650239944458,2.0,3.0
+ihra-18__nexus-5,ihra-18,nexus-5,ihra para,nexus 3,0.6737431287765503,,4.0
+ihra-3__nexus-4,ihra-3,nexus-4,ihra para,nexus 2,0.6735813617706299,,1.0
+nexus-2__jda-13,nexus-2,jda-13,nexus para,jda 12 (not),0.6733013391494751,,5.0
+nexus-5__jda-5,nexus-5,jda-5,nexus 3,jda 4,0.6731067895889282,4.0,4.0
+ihra-16__nexus-1,ihra-16,nexus-1,ihra para,nexus para,0.6729944944381714,3.0,5.0
+nexus-10__jda-11,nexus-10,jda-11,nexus 3e,jda 10,0.6727765798568726,3.0,1.0
+ihra-13__jda-5,ihra-13,jda-5,ihra b9,jda 4,0.6720422506332397,3.0,3.0
+ihra-6__nexus-6,ihra-6,nexus-6,ihra b2,nexus 3a,0.6716473698616028,3.0,3.0
+ihra-13__nexus-18,ihra-13,nexus-18,ihra b9,nexus 2 (not),0.6711012125015259,4.0,3.0
+nexus-4__jda-7,nexus-4,jda-7,nexus 2,jda 6,0.6707717776298523,4.0,
+nexus-13__jda-7,nexus-13,jda-7,nexus 6,jda 6,0.6704803705215454,4.0,
+ihra-9__nexus-10,ihra-9,nexus-10,ihra b5,nexus 3e,0.6697258353233337,3.0,
+ihra-11__nexus-9,ihra-11,nexus-9,ihra b7,nexus 3d,0.6688975095748901,3.0,2.0
+nexus-18__jda-3,nexus-18,jda-3,nexus 2 (not),jda 2,0.6679142117500305,5.0,
+nexus-13__jda-5,nexus-13,jda-5,nexus 6,jda 4,0.6663627028465271,5.0,5.0
+nexus-8__jda-9,nexus-8,jda-9,nexus 3c,jda 8,0.6654224991798401,2.0,2.0
+ihra-16__nexus-15,ihra-16,nexus-15,ihra para,nexus 8,0.6649401783943176,4.0,5.0
+ihra-1__nexus-16,ihra-1,nexus-16,ihra para,nexus 9,0.663692831993103,,3.0
+nexus-19__jda-13,nexus-19,jda-13,nexus 3 (not),jda 12 (not),0.6636462807655334,3.0,
+ihra-17__jda-3,ihra-17,jda-3,ihra para,jda 2,0.663607120513916,2.0,3.0
+nexus-16__jda-13,nexus-16,jda-13,nexus 9,jda 12 (not),0.6626222133636475,5.0,
+nexus-5__jda-4,nexus-5,jda-4,nexus 3,jda 3,0.6626124382019043,5.0,3.0
+nexus-9__jda-11,nexus-9,jda-11,nexus 3d,jda 10,0.6621098518371582,2.0,2.0
+nexus-1__jda-5,nexus-1,jda-5,nexus para,jda 4,0.6620250940322876,5.0,
+ihra-13__nexus-13,ihra-13,nexus-13,ihra b9,nexus 6,0.6616660952568054,5.0,
+ihra-16__jda-6,ihra-16,jda-6,ihra para,jda 5,0.6612826585769653,2.0,3.0
+ihra-3__nexus-6,ihra-3,nexus-6,ihra para,nexus 3a,0.6601392030715942,,4.0
+nexus-13__jda-6,nexus-13,jda-6,nexus 6,jda 5,0.6597585082054138,,3.0
+nexus-11__jda-4,nexus-11,jda-4,nexus 4,jda 3,0.659530758857727,2.0,4.0
+nexus-1__jda-2,nexus-1,jda-2,nexus para,jda 1,0.6589558720588684,,1.0
+ihra-3__jda-13,ihra-3,jda-13,ihra para,jda 12 (not),0.6587778329849243,,1.0
+ihra-13__nexus-6,ihra-13,nexus-6,ihra b9,nexus 3a,0.6583704948425293,,5.0
+ihra-11__jda-8,ihra-11,jda-8,ihra b7,jda 7,0.6580889225006104,3.0,4.0
+nexus-5__jda-6,nexus-5,jda-6,nexus 3,jda 5,0.6578288078308105,,4.0
+nexus-15__jda-2,nexus-15,jda-2,nexus 8,jda 1,0.6574608087539673,5.0,2.0
+ihra-16__nexus-12,ihra-16,nexus-12,ihra para,nexus 5,0.6573851108551025,5.0,5.0
+ihra-17__nexus-17,ihra-17,nexus-17,ihra para,nexus 1 (not),0.6573813557624817,5.0,4.0
+ihra-10__jda-9,ihra-10,jda-9,ihra b6,jda 8,0.6554871201515198,2.0,2.0
+ihra-7__nexus-6,ihra-7,nexus-6,ihra b3,nexus 3a,0.6551392674446106,3.0,
+ihra-10__jda-11,ihra-10,jda-11,ihra b6,jda 10,0.654578447341919,3.0,2.0
+ihra-16__nexus-14,ihra-16,nexus-14,ihra para,nexus 7,0.6540817618370056,,4.0
+ihra-17__nexus-2,ihra-17,nexus-2,ihra para,nexus para,0.653437077999115,,3.0
+ihra-17__nexus-14,ihra-17,nexus-14,ihra para,nexus 7,0.6510071754455566,,5.0
+ihra-7__nexus-9,ihra-7,nexus-9,ihra b3,nexus 3d,0.6508121490478516,4.0,3.0
+nexus-1__jda-6,nexus-1,jda-6,nexus para,jda 5,0.6505088806152344,,5.0
+ihra-10__nexus-8,ihra-10,nexus-8,ihra b6,nexus 3c,0.6500203609466553,5.0,2.0
+ihra-18__nexus-17,ihra-18,nexus-17,ihra para,nexus 1 (not),0.6493656635284424,,5.0
+nexus-5__jda-2,nexus-5,jda-2,nexus 3,jda 1,0.6486414670944214,,3.0
+ihra-13__jda-3,ihra-13,jda-3,ihra b9,jda 2,0.6476050019264221,4.0,4.0
+nexus-12__jda-15,nexus-12,jda-15,nexus 5,jda 14 (not),0.6466267108917236,2.0,
+ihra-17__nexus-5,ihra-17,nexus-5,ihra para,nexus 3,0.6462949514389038,,5.0
+ihra-11__nexus-6,ihra-11,nexus-6,ihra b7,nexus 3a,0.644605278968811,4.0,
+ihra-5__jda-8,ihra-5,jda-8,ihra b1,jda 7,0.6441082954406738,1.0,5.0
+ihra-11__nexus-14,ihra-11,nexus-14,ihra b7,nexus 7,0.6431440114974976,5.0,
+ihra-17__jda-4,ihra-17,jda-4,ihra para,jda 3,0.6430444717407227,3.0,4.0
+nexus-13__jda-2,nexus-13,jda-2,nexus 6,jda 1,0.642574667930603,,4.0
+nexus-17__jda-16,nexus-17,jda-16,nexus 1 (not),jda 15 (not),0.6425566673278809,,2.0
+nexus-3__jda-1,nexus-3,jda-1,nexus 1,jda para,0.6415239572525024,1.0,
+nexus-14__jda-2,nexus-14,jda-2,nexus 7,jda 1,0.6414206027984619,,5.0
+ihra-17__nexus-11,ihra-17,nexus-11,ihra para,nexus 4,0.641262412071228,,3.0
+ihra-3__jda-15,ihra-3,jda-15,ihra para,jda 14 (not),0.6407965421676636,,1.0
+ihra-13__jda-1,ihra-13,jda-1,ihra b9,jda para,0.6406280994415283,5.0,
+ihra-6__jda-3,ihra-6,jda-3,ihra b2,jda 2,0.6405035257339478,1.0,5.0
+ihra-7__nexus-8,ihra-7,nexus-8,ihra b3,nexus 3c,0.6389214992523193,5.0,3.0
+ihra-15__nexus-6,ihra-15,nexus-6,ihra b11,nexus 3a,0.6384807229042053,2.0,
+ihra-18__jda-6,ihra-18,jda-6,ihra para,jda 5,0.6377978324890137,2.0,4.0
+nexus-4__jda-13,nexus-4,jda-13,nexus 2,jda 12 (not),0.6376426219940186,5.0,
+ihra-1__jda-2,ihra-1,jda-2,ihra para,jda 1,0.637637734413147,,1.0
+nexus-11__jda-3,nexus-11,jda-3,nexus 4,jda 2,0.6375780701637268,3.0,
+ihra-8__jda-11,ihra-8,jda-11,ihra b4,jda 10,0.6375311613082886,2.0,3.0
+ihra-3__nexus-3,ihra-3,nexus-3,ihra para,nexus 1,0.6369568705558777,,1.0
+nexus-18__jda-16,nexus-18,jda-16,nexus 2 (not),jda 15 (not),0.6365821361541748,,3.0
+ihra-16__nexus-16,ihra-16,nexus-16,ihra para,nexus 9,0.636216402053833,,4.0
+nexus-12__jda-3,nexus-12,jda-3,nexus 5,jda 2,0.6357018351554871,3.0,
+ihra-6__jda-5,ihra-6,jda-5,ihra b2,jda 4,0.6354788541793823,2.0,4.0
+ihra-1__nexus-11,ihra-1,nexus-11,ihra para,nexus 4,0.6354247331619263,,4.0
+ihra-1__nexus-21,ihra-1,nexus-21,ihra para,nexus 5 (not),0.6353270411491394,,2.0
+ihra-9__jda-6,ihra-9,jda-6,ihra b5,jda 5,0.6347930431365967,1.0,5.0
+ihra-6__jda-8,ihra-6,jda-8,ihra b2,jda 7,0.6330052018165588,3.0,
+nexus-11__jda-1,nexus-11,jda-1,nexus 4,jda para,0.632839024066925,4.0,
+nexus-6__jda-3,nexus-6,jda-3,nexus 3a,jda 2,0.6324621438980103,2.0,
+ihra-13__nexus-2,ihra-13,nexus-2,ihra b9,nexus para,0.631088137626648,,4.0
+nexus-21__jda-1,nexus-21,jda-1,nexus 5 (not),jda para,0.6306482553482056,3.0,
+ihra-9__jda-8,ihra-9,jda-8,ihra b5,jda 7,0.6304957866668701,2.0,
+nexus-11__jda-5,nexus-11,jda-5,nexus 4,jda 4,0.6302866339683533,5.0,
+ihra-17__nexus-16,ihra-17,nexus-16,ihra para,nexus 9,0.6301723122596741,,5.0
+ihra-16__nexus-4,ihra-16,nexus-4,ihra para,nexus 2,0.6282955408096313,,2.0
+ihra-14__jda-7,ihra-14,jda-7,ihra b10,jda 6,0.6282703876495361,1.0,4.0
+ihra-9__jda-11,ihra-9,jda-11,ihra b5,jda 10,0.6281389594078064,3.0,4.0
+ihra-11__jda-14,ihra-11,jda-14,ihra b7,jda 13 (not),0.627587080001831,4.0,2.0
+nexus-7__jda-3,nexus-7,jda-3,nexus 3b,jda 2,0.6275714635848999,2.0,
+nexus-12__jda-7,nexus-12,jda-7,nexus 5,jda 6,0.6274944543838501,4.0,
+nexus-19__jda-7,nexus-19,jda-7,nexus 3 (not),jda 6,0.6273366212844849,4.0,
+nexus-15__jda-16,nexus-15,jda-16,nexus 8,jda 15 (not),0.6266589164733887,,4.0
+ihra-10__jda-14,ihra-10,jda-14,ihra b6,jda 13 (not),0.6263875961303711,4.0,3.0
+nexus-9__jda-9,nexus-9,jda-9,nexus 3d,jda 8,0.6249860525131226,3.0,3.0
+ihra-15__jda-11,ihra-15,jda-11,ihra b11,jda 10,0.6246461868286133,2.0,5.0
+nexus-3__jda-3,nexus-3,jda-3,nexus 1,jda 2,0.6243146657943726,2.0,
+nexus-15__jda-4,nexus-15,jda-4,nexus 8,jda 3,0.6233823299407959,,5.0
+ihra-16__nexus-11,ihra-16,nexus-11,ihra para,nexus 4,0.6233062148094177,,5.0
+nexus-7__jda-9,nexus-7,jda-9,nexus 3b,jda 8,0.6231825947761536,3.0,4.0
+nexus-21__jda-7,nexus-21,jda-7,nexus 5 (not),jda 6,0.6230750679969788,4.0,
+ihra-18__nexus-3,ihra-18,nexus-3,ihra para,nexus 1,0.6226385831832886,,2.0
+ihra-7__jda-11,ihra-7,jda-11,ihra b3,jda 10,0.6218780279159546,2.0,
+nexus-7__jda-11,nexus-7,jda-11,nexus 3b,jda 10,0.6217644810676575,4.0,3.0
+ihra-13__jda-9,ihra-13,jda-9,ihra b9,jda 8,0.6210869550704956,,3.0
+ihra-13__jda-14,ihra-13,jda-14,ihra b9,jda 13 (not),0.6209713220596313,,4.0
+ihra-18__nexus-2,ihra-18,nexus-2,ihra para,nexus para,0.6199076175689697,,5.0
+nexus-9__jda-10,nexus-9,jda-10,nexus 3d,jda 9,0.6197323799133301,4.0,1.0
+ihra-15__jda-9,ihra-15,jda-9,ihra b11,jda 8,0.6181626915931702,3.0,4.0
+ihra-10__jda-10,ihra-10,jda-10,ihra b6,jda 9,0.617847740650177,5.0,1.0
+nexus-3__jda-5,nexus-3,jda-5,nexus 1,jda 4,0.615619421005249,3.0,
+ihra-6__nexus-5,ihra-6,nexus-5,ihra b2,nexus 3,0.6150562763214111,4.0,
+ihra-16__jda-15,ihra-16,jda-15,ihra para,jda 14 (not),0.614882230758667,3.0,2.0
+ihra-18__jda-2,ihra-18,jda-2,ihra para,jda 1,0.6143063306808472,3.0,2.0
+nexus-3__jda-7,nexus-3,jda-7,nexus 1,jda 6,0.6136741042137146,4.0,
+ihra-16__jda-4,ihra-16,jda-4,ihra para,jda 3,0.6135125756263733,4.0,5.0
+ihra-17__nexus-4,ihra-17,nexus-4,ihra para,nexus 2,0.6130158305168152,,3.0
+ihra-18__jda-3,ihra-18,jda-3,ihra para,jda 2,0.6123723387718201,4.0,
+ihra-14__jda-14,ihra-14,jda-14,ihra b10,jda 13 (not),0.6118239164352417,2.0,5.0
+nexus-21__jda-3,nexus-21,jda-3,nexus 5 (not),jda 2,0.6115283966064453,5.0,
+ihra-18__jda-4,ihra-18,jda-4,ihra para,jda 3,0.6111531257629395,5.0,
+nexus-8__jda-11,nexus-8,jda-11,nexus 3c,jda 10,0.6101368069648743,3.0,4.0
+ihra-5__nexus-9,ihra-5,nexus-9,ihra b1,nexus 3d,0.6098185777664185,3.0,4.0
+ihra-1__nexus-3,ihra-1,nexus-3,ihra para,nexus 1,0.609812319278717,,3.0
+ihra-18__jda-5,ihra-18,jda-5,ihra para,jda 4,0.6097501516342163,,5.0
+ihra-10__jda-13,ihra-10,jda-13,ihra b6,jda 12 (not),0.609592616558075,,2.0
+ihra-15__nexus-2,ihra-15,nexus-2,ihra b11,nexus para,0.6089556813240051,3.0,
+ihra-9__jda-9,ihra-9,jda-9,ihra b5,jda 8,0.6086521148681641,4.0,5.0
+ihra-17__jda-6,ihra-17,jda-6,ihra para,jda 5,0.6085973978042603,4.0,
+nexus-7__jda-5,nexus-7,jda-5,nexus 3b,jda 4,0.6085717678070068,5.0,
+ihra-17__jda-5,ihra-17,jda-5,ihra para,jda 4,0.6075097322463989,5.0,
+ihra-1__nexus-4,ihra-1,nexus-4,ihra para,nexus 2,0.6073846817016602,,4.0
+ihra-16__nexus-18,ihra-16,nexus-18,ihra para,nexus 2 (not),0.6073603630065918,,4.0
+nexus-6__jda-9,nexus-6,jda-9,nexus 3a,jda 8,0.6071484088897705,3.0,5.0
+nexus-3__jda-6,nexus-3,jda-6,nexus 1,jda 5,0.6068345308303833,5.0,
+ihra-18__nexus-20,ihra-18,nexus-20,ihra para,nexus 4 (not),0.6068071126937866,,3.0
+ihra-7__jda-9,ihra-7,jda-9,ihra b3,jda 8,0.6061252951622009,3.0,
+nexus-10__jda-7,nexus-10,jda-7,nexus 3e,jda 6,0.6054671406745911,4.0,
+nexus-10__jda-14,nexus-10,jda-14,nexus 3e,jda 13 (not),0.6050422191619873,5.0,
+ihra-1__jda-13,ihra-1,jda-13,ihra para,jda 12 (not),0.60499507188797,,3.0
+ihra-18__nexus-21,ihra-18,nexus-21,ihra para,nexus 5 (not),0.6045393943786621,,3.0
+ihra-18__jda-15,ihra-18,jda-15,ihra para,jda 14 (not),0.6043156385421753,,3.0
+ihra-15__nexus-9,ihra-15,nexus-9,ihra b11,nexus 3d,0.6041651964187622,4.0,5.0
+ihra-11__nexus-8,ihra-11,nexus-8,ihra b7,nexus 3c,0.603617250919342,,4.0
+ihra-16__jda-3,ihra-16,jda-3,ihra para,jda 2,0.6033413410186768,5.0,
+ihra-17__nexus-18,ihra-17,nexus-18,ihra para,nexus 2 (not),0.6025795936584473,,5.0
+ihra-15__nexus-7,ihra-15,nexus-7,ihra b11,nexus 3b,0.6021878123283386,5.0,
+nexus-19__jda-1,nexus-19,jda-1,nexus 3 (not),jda para,0.6018273830413818,5.0,
+ihra-18__jda-7,ihra-18,jda-7,ihra para,jda 6,0.6017752885818481,,5.0
+nexus-12__jda-14,nexus-12,jda-14,nexus 5,jda 13 (not),0.6015788316726685,5.0,
+ihra-8__nexus-6,ihra-8,nexus-6,ihra b4,nexus 3a,0.6008878946304321,3.0,
+ihra-17__nexus-20,ihra-17,nexus-20,ihra para,nexus 4 (not),0.6007177829742432,,4.0
+ihra-10__nexus-20,ihra-10,nexus-20,ihra b6,nexus 4 (not),0.5999811887741089,,5.0
+nexus-6__jda-11,nexus-6,jda-11,nexus 3a,jda 10,0.5992180705070496,4.0,5.0
+ihra-1__jda-15,ihra-1,jda-15,ihra para,jda 14 (not),0.5972785949707031,,4.0
+ihra-1__nexus-19,ihra-1,nexus-19,ihra para,nexus 3 (not),0.5966932773590088,,2.0
+ihra-18__nexus-4,ihra-18,nexus-4,ihra para,nexus 2,0.5965725183486938,,5.0
+nexus-6__jda-14,nexus-6,jda-14,nexus 3a,jda 13 (not),0.596125602722168,5.0,
+ihra-5__jda-1,ihra-5,jda-1,ihra b1,jda para,0.5955910086631775,2.0,
+ihra-6__jda-4,ihra-6,jda-4,ihra b2,jda 3,0.5940841436386108,4.0,
+ihra-15__jda-12,ihra-15,jda-12,ihra b11,jda 11 (not),0.5909216403961182,4.0,1.0
+ihra-3__nexus-8,ihra-3,nexus-8,ihra para,nexus 3c,0.5906782746315002,,5.0
+ihra-16__jda-16,ihra-16,jda-16,ihra para,jda 15 (not),0.5905603170394897,,1.0
+ihra-8__jda-8,ihra-8,jda-8,ihra b4,jda 7,0.5899409055709839,3.0,
+ihra-5__nexus-13,ihra-5,nexus-13,ihra b1,nexus 6,0.5887243747711182,4.0,
+ihra-5__jda-9,ihra-5,jda-9,ihra b1,jda 8,0.5884125232696533,3.0,
+ihra-17__jda-15,ihra-17,jda-15,ihra para,jda 14 (not),0.5882174372673035,,5.0
+ihra-7__jda-3,ihra-7,jda-3,ihra b3,jda 2,0.5877496004104614,4.0,
+nexus-8__jda-14,nexus-8,jda-14,nexus 3c,jda 13 (not),0.5877285003662109,4.0,
+ihra-9__nexus-9,ihra-9,nexus-9,ihra b5,nexus 3d,0.5868346691131592,4.0,
+ihra-8__jda-9,ihra-8,jda-9,ihra b4,jda 8,0.5845741033554077,4.0,
+ihra-14__nexus-2,ihra-14,nexus-2,ihra b10,nexus para,0.58408123254776,1.0,
+ihra-9__nexus-8,ihra-9,nexus-8,ihra b5,nexus 3c,0.5840339660644531,5.0,
+ihra-16__nexus-19,ihra-16,nexus-19,ihra para,nexus 3 (not),0.5837277770042419,,3.0
+ihra-7__jda-5,ihra-7,jda-5,ihra b3,jda 4,0.583193302154541,5.0,
+ihra-10__nexus-21,ihra-10,nexus-21,ihra b6,nexus 5 (not),0.5824965238571167,,4.0
+ihra-9__jda-5,ihra-9,jda-5,ihra b5,jda 4,0.5804119110107422,5.0,
+ihra-3__jda-16,ihra-3,jda-16,ihra para,jda 15 (not),0.5795395970344543,,2.0
+ihra-3__jda-2,ihra-3,jda-2,ihra para,jda 1,0.5795131921768188,,3.0
+ihra-6__jda-11,ihra-6,jda-11,ihra b2,jda 10,0.5792950391769409,5.0,
+ihra-10__nexus-19,ihra-10,nexus-19,ihra b6,nexus 3 (not),0.5791909694671631,,4.0
+ihra-17__nexus-3,ihra-17,nexus-3,ihra para,nexus 1,0.57696533203125,,4.0
+ihra-6__nexus-18,ihra-6,nexus-18,ihra b2,nexus 2 (not),0.5739164352416992,5.0,
+ihra-8__jda-5,ihra-8,jda-5,ihra b4,jda 4,0.5738142728805542,5.0,
+ihra-11__jda-1,ihra-11,jda-1,ihra b7,jda para,0.5731878280639648,5.0,
+nexus-14__jda-16,nexus-14,jda-16,nexus 7,jda 15 (not),0.5727914571762085,,5.0
+ihra-5__nexus-6,ihra-5,nexus-6,ihra b1,nexus 3a,0.5719475746154785,5.0,
+ihra-13__nexus-3,ihra-13,nexus-3,ihra b9,nexus 1,0.5716704726219177,,5.0
+ihra-11__jda-13,ihra-11,jda-13,ihra b7,jda 12 (not),0.5715027451515198,,4.0
+ihra-8__nexus-9,ihra-8,nexus-9,ihra b4,nexus 3d,0.5709999203681946,4.0,
+ihra-18__jda-13,ihra-18,jda-13,ihra para,jda 12 (not),0.570213794708252,,5.0
+nexus-8__jda-12,nexus-8,jda-12,nexus 3c,jda 11 (not),0.5697107315063477,5.0,1.0
+ihra-1__jda-16,ihra-1,jda-16,ihra para,jda 15 (not),0.5680491924285889,,3.0
+ihra-5__jda-11,ihra-5,jda-11,ihra b1,jda 10,0.5639601349830627,4.0,
+ihra-13__nexus-21,ihra-13,nexus-21,ihra b9,nexus 5 (not),0.5624558925628662,,5.0
+ihra-14__nexus-8,ihra-14,nexus-8,ihra b10,nexus 3c,0.5616451501846313,2.0,
+ihra-18__nexus-19,ihra-18,nexus-19,ihra para,nexus 3 (not),0.5611733794212341,,5.0
+ihra-18__jda-16,ihra-18,jda-16,ihra para,jda 15 (not),0.557289719581604,,4.0
+ihra-8__nexus-8,ihra-8,nexus-8,ihra b4,nexus 3c,0.5572353601455688,5.0,
+ihra-5__jda-5,ihra-5,jda-5,ihra b1,jda 4,0.5529963970184326,5.0,
+ihra-15__jda-3,ihra-15,jda-3,ihra b11,jda 2,0.5497921109199524,5.0,
+ihra-14__nexus-6,ihra-14,nexus-6,ihra b10,nexus 3a,0.5485168099403381,3.0,
+nexus-21__jda-10,nexus-21,jda-10,nexus 5 (not),jda 9,0.5464138388633728,,2.0
+nexus-16__jda-10,nexus-16,jda-10,nexus 9,jda 9,0.5461903810501099,,3.0
+ihra-14__nexus-20,ihra-14,nexus-20,ihra b10,nexus 4 (not),0.5454831123352051,4.0,
+ihra-14__nexus-16,ihra-14,nexus-16,ihra b10,nexus 9,0.5428630113601685,5.0,
+ihra-14__jda-8,ihra-14,jda-8,ihra b10,jda 7,0.5400837659835815,3.0,
+nexus-20__jda-10,nexus-20,jda-10,nexus 4 (not),jda 9,0.538151741027832,,4.0
+ihra-17__jda-2,ihra-17,jda-2,ihra para,jda 1,0.5352962613105774,,4.0
+nexus-9__jda-13,nexus-9,jda-13,nexus 3d,jda 12 (not),0.5337559580802917,5.0,
+ihra-14__jda-13,ihra-14,jda-13,ihra b10,jda 12 (not),0.5309733748435974,4.0,
+ihra-17__jda-16,ihra-17,jda-16,ihra para,jda 15 (not),0.5300681591033936,,5.0
+ihra-14__jda-3,ihra-14,jda-3,ihra b10,jda 2,0.523642897605896,5.0,
+nexus-2__jda-10,nexus-2,jda-10,nexus para,jda 9,0.5230975151062012,,5.0
+ihra-16__jda-2,ihra-16,jda-2,ihra para,jda 1,0.5176199674606323,,5.0
+ihra-10__jda-12,ihra-10,jda-12,ihra b6,jda 11 (not),0.5133146047592163,,2.0
+ihra-15__jda-10,ihra-15,jda-10,ihra b11,jda 9,0.5059899687767029,,2.0
+ihra-14__jda-12,ihra-14,jda-12,ihra b10,jda 11 (not),0.49639031291007996,,3.0
+ihra-12__jda-9,ihra-12,jda-9,ihra b8,jda 8,0.48683643341064453,1.0,
+nexus-6__jda-12,nexus-6,jda-12,nexus 3a,jda 11 (not),0.48508644104003906,,2.0
+ihra-14__jda-10,ihra-14,jda-10,ihra b10,jda 9,0.47681915760040283,,3.0
+ihra-11__jda-12,ihra-11,jda-12,ihra b7,jda 11 (not),0.46879225969314575,,4.0
+nexus-7__jda-12,nexus-7,jda-12,nexus 3b,jda 11 (not),0.46842294931411743,,3.0
+nexus-2__jda-12,nexus-2,jda-12,nexus para,jda 11 (not),0.45716381072998047,,4.0
+nexus-9__jda-12,nexus-9,jda-12,nexus 3d,jda 11 (not),0.43186479806900024,,5.0
+ihra-12__nexus-10,ihra-12,nexus-10,ihra b8,nexus 3e,0.4236146807670593,1.0,
+ihra-5__jda-12,ihra-5,jda-12,ihra b1,jda 11 (not),0.4225232005119324,,5.0
+ihra-3__jda-10,ihra-3,jda-10,ihra para,jda 9,0.4190369248390198,,4.0
+ihra-12__nexus-9,ihra-12,nexus-9,ihra b8,nexus 3d,0.40782198309898376,2.0,
+ihra-12__jda-16,ihra-12,jda-16,ihra b8,jda 15 (not),0.3979548215866089,2.0,
+ihra-11__jda-10,ihra-11,jda-10,ihra b7,jda 9,0.39764833450317383,,5.0
+ihra-12__nexus-7,ihra-12,nexus-7,ihra b8,nexus 3b,0.3929174542427063,3.0,
+ihra-12__jda-11,ihra-12,jda-11,ihra b8,jda 10,0.3907480835914612,3.0,
+ihra-12__jda-14,ihra-12,jda-14,ihra b8,jda 13 (not),0.38176605105400085,4.0,
+ihra-12__jda-8,ihra-12,jda-8,ihra b8,jda 7,0.37770217657089233,5.0,
+ihra-12__nexus-6,ihra-12,nexus-6,ihra b8,nexus 3a,0.37336277961730957,4.0,
+ihra-12__nexus-8,ihra-12,nexus-8,ihra b8,nexus 3c,0.37325263023376465,5.0,
