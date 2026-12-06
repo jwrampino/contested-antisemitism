@@ -1,0 +1,24 @@
+{
+ "run": "match_1",
+ "models": [
+  "gemini",
+  "opus",
+  "sol"
+ ],
+ "thresholds": [
+  1,
+  2,
+  3
+ ],
+ "comm_min_votes": 1,
+ "resolutions": [
+  0.5,
+  1,
+  2
+ ],
+ "max_size": 8,
+ "seed": 0,
+ "n_pairs": 17361,
+ "n_claims": 230,
+ "created": "2026-12-06T14:02:19"
+}
