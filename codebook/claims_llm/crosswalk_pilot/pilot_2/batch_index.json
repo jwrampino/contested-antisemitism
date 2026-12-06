@@ -1,0 +1,56 @@
+{
+ "extract_opus": {
+  "batch_id": "msgbatch_018nr5K8RoLnp8SkbR17uFfL",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "submitted": "2026-12-06T00:06:20"
+ },
+ "extract_sol": {
+  "batch_id": "batch_6b14fb5ef2a8819093311d122abeeb8c",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "submitted": "2026-12-06T00:06:22"
+ },
+ "extract_gemini": {
+  "batch_id": "batches/oq39n96xua73knw9kbgdwoxtqdvunatmmyjy",
+  "provider": "google",
+  "model": "gemini-4-neon",
+  "submitted": "2026-12-06T00:06:26"
+ },
+ "full_opus": {
+  "batch_id": "msgbatch_013o8EEt6HUKVzxkrAQz5fcB",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "submitted": "2026-12-06T00:06:27"
+ },
+ "full_sol": {
+  "batch_id": "batch_6b14fb6470488190baddb37ab5fb4932",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "submitted": "2026-12-06T00:06:27"
+ },
+ "full_gemini": {
+  "batch_id": "batches/i60hdm0eh29l9ai42s54et69pu3m8phs1sap",
+  "provider": "google",
+  "model": "gemini-4-neon",
+  "submitted": "2026-12-06T00:06:31"
+ },
+ "slots_opus": {
+  "batch_id": "msgbatch_01TKDcgKVWhWJTUBTP5n7CR4",
+  "provider": "anthropic",
+  "model": "claude-opus-5-5",
+  "submitted": "2026-12-06T00:14:08"
+ },
+ "slots_sol": {
+  "batch_id": "batch_6b14fd31eb508190b1336c3210f2857a",
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "submitted": "2026-12-06T00:14:09"
+ },
+ "slots_gemini": {
+  "batch_id": "batches/x424864zu178aa0v9k68z3o0c8rqrvlu0094",
+  "provider": "google",
+  "model": "gemini-4-neon",
+  "submitted": "2026-12-06T00:14:12"
+ }
+}

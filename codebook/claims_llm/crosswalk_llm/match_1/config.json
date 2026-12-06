@@ -1,0 +1,70 @@
+{
+ "poll_seconds": 30,
+ "prompts": {
+  "match": "You compare pairs of claims taken from three definitions of antisemitism.\n\nFor each pair, decide whether the two claims are about the same target and the same behavior.\n- The target is who or what the claim is about.\n- The behavior is what the claim says is done or said regarding the target.\n- Two claims match when both the target and the behavior are the same.\n- A claim can say the behavior is antisemitic and the other can say it is not. That does not change the answer. A claim stating that something is antisemitic and a claim stating that the same thing is not antisemitic are a match.\n- Claims that only share a topic, such as both mentioning Israel, are not a match.\n\nAnswer 1 for a match and 0 for no match. Judge each pair on its own.\n\nExamples:\n\nPair E1\nA: Drawing comparisons of contemporary Israeli policy to that of the Nazis.\nB: It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.\nAnswer: 0\n\nPair E2\nA: It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.\nB: Criticism that some may see as reflecting a \"double standard\", is not, in and of itself, antisemitic.\nAnswer: 1\n\nPair E3\nA: Evidence-based criticism of Israel as a state also includes Israel's policies, domestic.\nB: However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.\nAnswer: 1\n\nPair E4\nA: Examples of antisemitic words include utterances that all Jews are unpatriotic.\nB: Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.\nAnswer: 0\n\nPair E5\nA: Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.\nB: Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.\nAnswer: 1\n\nPair E6\nA: Treating Jews, simply because they are Jewish, as agents of Israel.\nB: Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too favorable) on Israel.\nAnswer: 0\n\nReturn only a JSON list with one entry per pair, in the same order as the pairs, in this form: [{\"pair\": \"P1\", \"match\": 1}, {\"pair\": \"P2\", \"match\": 0}]"
+ },
+ "models": {
+  "opus": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "max_tokens": 4096,
+   "output_config": {
+    "effort": "low"
+   },
+   "thinking": {
+    "type": "adaptive"
+   }
+  },
+  "sol": {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "max_output_tokens": 4096,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "gemini": {
+   "provider": "google",
+   "model": "gemini-4-neon",
+   "max_output_tokens": 4096,
+   "thinking_level": "low"
+  }
+ },
+ "batch": 10,
+ "jaccard_max": 0.25,
+ "seed": 0,
+ "examples": [
+  {
+   "claim_a": "15-1",
+   "claim_b": "32-2",
+   "label": "no"
+  },
+  {
+   "claim_a": "37-1",
+   "claim_b": "81-3",
+   "label": "same"
+  },
+  {
+   "claim_a": "74-1",
+   "claim_b": "3-1",
+   "label": "same"
+  },
+  {
+   "claim_a": "56-3",
+   "claim_b": "1-2",
+   "label": "no"
+  },
+  {
+   "claim_a": "30-1",
+   "claim_b": "11-2",
+   "label": "same"
+  },
+  {
+   "claim_a": "65-2",
+   "claim_b": "31-2",
+   "label": "no"
+  }
+ ],
+ "prompt_hash": "3acf28e39a",
+ "created": "2026-12-06T13:08:35"
+}

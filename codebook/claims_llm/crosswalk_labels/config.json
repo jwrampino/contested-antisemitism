@@ -1,0 +1,11 @@
+{
+ "k": 5,
+ "n_random": 2,
+ "seed": 0,
+ "lam": 0.5,
+ "mu": 0.25,
+ "claims": "c:\\Users\\jwram\\.ipython\\contested-antisemitism\\codebook\\claims_llm\\final\\claims_final.csv",
+ "src": "c:\\Users\\jwram\\.ipython\\contested-antisemitism\\codebook\\claims_llm\\crosswalk",
+ "n_claims": 230,
+ "created": "2026-12-06T01:49:56"
+}

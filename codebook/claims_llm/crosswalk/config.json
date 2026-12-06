@@ -1,0 +1,12 @@
+{
+ "model": "sentence-transformers/all-mpnet-base-v2",
+ "k": 5,
+ "lam": 0.5,
+ "j_min": 0.5,
+ "mu": 0.25,
+ "z": 0.8,
+ "n_pc": 5,
+ "claims": "c:\\Users\\jwram\\.ipython\\contested-antisemitism\\codebook\\claims_llm\\final\\claims_final.csv",
+ "n_claims": 230,
+ "created": "2026-12-05T22:16:47"
+}

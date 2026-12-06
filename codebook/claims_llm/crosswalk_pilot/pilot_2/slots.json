@@ -1,0 +1,83 @@
+{
+ "opus": {
+  "38-2": {
+   "target": "Israel",
+   "behavior_or_belief": "criticism of Israel",
+   "polarity": -1
+  },
+  "65-1": {
+   "target": "Jews",
+   "behavior_or_belief": "holding Jews collectively responsible for Israel's conduct",
+   "polarity": 1
+  },
+  "16-1": {
+   "target": "Jews",
+   "behavior_or_belief": "holding Jews collectively responsible for actions of the state of Israel",
+   "polarity": 1
+  },
+  "29-1": {
+   "target": "Jewish individuals",
+   "behavior_or_belief": "holding them a priori culpable, because they are Jewish, of real wrongdoing committed by Israel",
+   "polarity": 1
+  },
+  "32-1": {
+   "target": "Jews",
+   "behavior_or_belief": "using symbols that present all Jews as collectively guilty for the actions of the State of Israel",
+   "polarity": 1
+  }
+ },
+ "sol": {
+  "16-1": {
+   "target": "Jews",
+   "behavior_or_belief": "Holding Jews collectively responsible for actions of the state of Israel",
+   "polarity": 1
+  },
+  "65-1": {
+   "target": "Jews",
+   "behavior_or_belief": "Holding Jews collectively responsible for Israel's conduct",
+   "polarity": 1
+  },
+  "32-1": {
+   "target": "all Jews",
+   "behavior_or_belief": "using symbols that present all Jews as collectively guilty for the actions of the State of Israel",
+   "polarity": 1
+  },
+  "29-1": {
+   "target": "Jewish individuals",
+   "behavior_or_belief": "Holding individuals a priori culpable of real wrongdoing committed by Israel because they are Jewish",
+   "polarity": 1
+  },
+  "38-2": {
+   "target": "Israel",
+   "behavior_or_belief": "criticism of Israel",
+   "polarity": -1
+  }
+ },
+ "gemini": {
+  "16-1": {
+   "target": "Jews",
+   "behavior_or_belief": "holding collectively responsible for actions of the state of Israel",
+   "polarity": 1
+  },
+  "65-1": {
+   "target": "Jews",
+   "behavior_or_belief": "holding collectively responsible for Israel's conduct",
+   "polarity": 1
+  },
+  "32-1": {
+   "target": "Jews",
+   "behavior_or_belief": "using symbols that present all Jews as collectively guilty for the actions of the State of Israel",
+   "polarity": 1
+  },
+  "29-1": {
+   "target": "Jewish individuals",
+   "behavior_or_belief": "holding a priori culpable of real wrongdoing committed by Israel",
+   "polarity": 1
+  },
+  "38-2": {
+   "target": "Israel",
+   "behavior_or_belief": "criticism of Israel",
+   "polarity": -1
+  }
+ }
+}

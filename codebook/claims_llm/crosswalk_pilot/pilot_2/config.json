@@ -1,0 +1,77 @@
+{
+ "poll_seconds": 30,
+ "prompts": {
+  "extract": "You describe claims from definitions of antisemitism. You get one claim, the sentence it was split from, and the heading of that sentence when it has one. Give three things about the claim:\ntarget: who or what the claim is about, for example Jews, Israel, Zionism, Jewish institutions, the Holocaust.\nbehavior_or_belief: the behavior, belief or stance the claim states about the target, as a short phrase.\npolarity: 1 if the claim says the behavior or belief is antisemitic, or gives it as an example or form of antisemitism, and -1 if it says it is not antisemitic. A claim without a verdict of its own takes its polarity from the heading.\nUse the claim's own words where you can.\n\nReturn only JSON in this form: {\"target\": \"...\", \"behavior_or_belief\": \"...\", \"polarity\": 1}",
+  "full": "You compare two claims from definitions of antisemitism. Each claim is given as text.\nDecide whether the two claims state the same behavior or belief about the same target. Different wording is fine. A single word can change the behavior, the target or the scope, and then the claims do not match. A claim that says something is antisemitic and a claim that says the same thing is not antisemitic match, because polarity is recorded separately.\n\nReturn only JSON in this form: {\"match\": true, \"reason\": \"one short sentence\"}",
+  "slots": "You compare two claims from definitions of antisemitism. Each claim is given as its target, its behavior or belief, and its polarity.\nDecide whether the two claims state the same behavior or belief about the same target. Different wording is fine. A single word can change the behavior, the target or the scope, and then the claims do not match. A claim that says something is antisemitic and a claim that says the same thing is not antisemitic match, because polarity is recorded separately.\n\nReturn only JSON in this form: {\"match\": true, \"reason\": \"one short sentence\"}"
+ },
+ "users": {
+  "extract": {
+   "16-1": "Claim 16-1: Holding Jews collectively responsible for actions of the state of Israel.\nSource sentence: Holding Jews collectively responsible for actions of the state of Israel.",
+   "65-1": "Claim 65-1: Holding Jews collectively responsible for Israel's conduct.\nSource sentence: Holding Jews collectively responsible for Israel’s conduct or treating Jews, simply because they are Jewish, as agents of Israel.\nHeading: B. Israel and Palestine: examples that, on the face of it, are antisemitic",
+   "32-1": "Claim 32-1: It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\nSource sentence: It is antisemitic to use symbols and images that present all Jews as collectively guilty for the actions of the State of Israel.\nHeading: What is Antisemitic?",
+   "29-1": "Claim 29-1: Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\nSource sentence: Holding individuals or institutions, because they are Jewish and a priori culpable of real or imagined wrongdoing committed by Israel.\nHeading: What is Antisemitic?",
+   "38-2": "Claim 38-2: As a general rule, criticism of Israel should not, as such, be deemed antisemitic.\nSource sentence: As a general rule, criticism of Zionism and Israel, opposition to Israel’s policies, or nonviolent political action directed at the State of Israel and/or its policies should not, as such, be deemed antisemitic.\nHeading: What is Not Antisemitic?"
+  },
+  "full": {
+   "16-1__65-1": "Claim A: Holding Jews collectively responsible for actions of the state of Israel.\nClaim B: Holding Jews collectively responsible for Israel's conduct.",
+   "16-1__32-1": "Claim A: Holding Jews collectively responsible for actions of the state of Israel.\nClaim B: It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.",
+   "16-1__29-1": "Claim A: Holding Jews collectively responsible for actions of the state of Israel.\nClaim B: Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",
+   "16-1__38-2": "Claim A: Holding Jews collectively responsible for actions of the state of Israel.\nClaim B: As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",
+   "65-1__32-1": "Claim A: Holding Jews collectively responsible for Israel's conduct.\nClaim B: It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.",
+   "65-1__29-1": "Claim A: Holding Jews collectively responsible for Israel's conduct.\nClaim B: Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",
+   "65-1__38-2": "Claim A: Holding Jews collectively responsible for Israel's conduct.\nClaim B: As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",
+   "32-1__29-1": "Claim A: It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\nClaim B: Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",
+   "32-1__38-2": "Claim A: It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.\nClaim B: As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",
+   "29-1__38-2": "Claim A: Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.\nClaim B: As a general rule, criticism of Israel should not, as such, be deemed antisemitic."
+  }
+ },
+ "models": {
+  "opus": {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "max_tokens": 4096,
+   "output_config": {
+    "effort": "low"
+   },
+   "thinking": {
+    "type": "adaptive"
+   }
+  },
+  "sol": {
+   "provider": "openai",
+   "model": "gpt-6.2-sol",
+   "max_output_tokens": 4096,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "gemini": {
+   "provider": "google",
+   "model": "gemini-4-neon",
+   "max_output_tokens": 4096,
+   "thinking_level": "low"
+  }
+ },
+ "pilot": [
+  "16-1",
+  "65-1",
+  "32-1",
+  "29-1",
+  "38-2"
+ ],
+ "pairs": [
+  "16-1__65-1",
+  "16-1__32-1",
+  "16-1__29-1",
+  "16-1__38-2",
+  "65-1__32-1",
+  "65-1__29-1",
+  "65-1__38-2",
+  "32-1__29-1",
+  "32-1__38-2",
+  "29-1__38-2"
+ ],
+ "prompt_hash": "8f3208cc5f",
+ "created": "2026-12-06T00:05:56"
+}

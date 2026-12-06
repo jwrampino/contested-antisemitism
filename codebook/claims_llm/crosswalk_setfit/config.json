@@ -1,0 +1,30 @@
+{
+ "base": "sentence-transformers/all-mpnet-base-v2",
+ "folds": 3,
+ "epochs": 3,
+ "lr": 2e-05,
+ "batch": 16,
+ "margin": 0.5,
+ "max_len": 128,
+ "family_bins": [
+  0,
+  1,
+  2,
+  4,
+  8,
+  1000
+ ],
+ "precision": 0.8,
+ "min_pos": 20,
+ "ce_base": "BAAI/bge-reranker-base",
+ "ce_epochs": 3,
+ "ce_lr": 2e-05,
+ "ce_batch": 16,
+ "ce_max_len": 128,
+ "seed": 0,
+ "lam": 0.5,
+ "mu": 0.25,
+ "claims": "/tmp/t6/contested-antisemitism/codebook/claims_llm/final/claims_final.csv",
+ "labels": "/tmp/t6/contested-antisemitism/codebook/claims_llm/crosswalk_labels",
+ "created": "2026-12-06T12:19:41"
+}

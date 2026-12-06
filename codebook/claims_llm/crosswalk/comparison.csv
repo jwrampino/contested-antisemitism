@@ -1,0 +1,8 @@
+,raw,raw_words,adjusted,adjusted_words
+candidate pairs,1961.0,1951.0,1988.0,1976.0
+pairs also in raw,1961.0,1782.0,1401.0,1404.0
+"top partners that differ from raw, claim and definition",0.0,68.0,156.0,170.0
+sibling pairs in adjusted items,558.0,558.0,558.0,558.0
+sibling pairs with different top partners,0.315,0.404,0.539,0.574
+mean score between siblings,0.918,0.828,0.722,0.681
+candidate pairs with opposite polarity,345.0,345.0,390.0,396.0

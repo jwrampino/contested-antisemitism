@@ -1,0 +1,122 @@
+{
+ "opus|16-1__38-2": {
+  "match": false,
+  "reason": "Claim A is about blaming Jews collectively for Israel's actions, while Claim B is about criticizing the state of Israel itself, so the behavior and the target differ."
+ },
+ "opus|16-1__29-1": {
+  "match": true,
+  "reason": "Both describe blaming Jews, simply for being Jewish, for the actions or wrongdoing of the state of Israel."
+ },
+ "opus|65-1__38-2": {
+  "match": false,
+  "reason": "Claim A is about blaming Jews as a group for Israel's actions, while Claim B is about criticizing the state of Israel itself, which is a different behavior and target."
+ },
+ "opus|65-1__32-1": {
+  "match": false,
+  "reason": "Claim B is limited to using symbols that depict collective Jewish guilt, while Claim A covers holding Jews collectively responsible for Israel's conduct in any form, so the scope differs."
+ },
+ "opus|32-1__38-2": {
+  "match": false,
+  "reason": "Claim A concerns symbols holding all Jews collectively guilty for Israel's actions, while Claim B concerns general criticism of Israel, which is a different behavior and target."
+ },
+ "opus|16-1__65-1": {
+  "match": true,
+  "reason": "Both claims describe holding Jews collectively responsible for the actions or conduct of the state of Israel."
+ },
+ "opus|65-1__29-1": {
+  "match": true,
+  "reason": "Both describe blaming Jews, as Jews, for Israel's actions; B's focus on individuals and 'real wrongdoing' narrows the wording but not the core behavior or target."
+ },
+ "opus|29-1__38-2": {
+  "match": false,
+  "reason": "Claim A is about blaming Jews collectively for Israel's actions, while Claim B is about whether criticism of Israel itself counts as antisemitic, so the behavior and target differ."
+ },
+ "opus|16-1__32-1": {
+  "match": false,
+  "reason": "Both concern collective Jewish responsibility for Israel's actions, but Claim B is limited to using symbols that convey this, while Claim A covers holding the belief in any form."
+ },
+ "opus|32-1__29-1": {
+  "match": false,
+  "reason": "Claim A concerns using symbols that portray all Jews as collectively guilty for Israel's actions, while Claim B concerns holding individual Jews culpable for Israel's real wrongdoing, so they differ in both behavior (symbol use versus assigning blame) and scope (collective versus individual)."
+ },
+ "sol|16-1__65-1": {
+  "match": true,
+  "reason": "Both claims describe holding Jews collectively responsible for the actions of the state of Israel."
+ },
+ "sol|16-1__32-1": {
+  "match": false,
+  "reason": "Claim A covers holding Jews collectively responsible, while Claim B specifically covers using symbols to portray them as collectively guilty."
+ },
+ "sol|16-1__29-1": {
+  "match": false,
+  "reason": "Claim A assigns collective responsibility for Israel’s actions generally, while Claim B presumes individual guilt for actual wrongdoing based on Jewish identity."
+ },
+ "sol|16-1__38-2": {
+  "match": false,
+  "reason": "Claim A concerns blaming Jews collectively for Israel’s actions, while Claim B concerns criticism of Israel itself."
+ },
+ "sol|65-1__32-1": {
+  "match": false,
+  "reason": "Claim A concerns assigning collective blame generally, while Claim B specifically concerns expressing that blame through symbols."
+ },
+ "sol|65-1__29-1": {
+  "match": false,
+  "reason": "A assigns collective responsibility to Jews for Israel’s conduct, while B presumes individual Jews are guilty of actual Israeli wrongdoing."
+ },
+ "sol|65-1__38-2": {
+  "match": false,
+  "reason": "Claim A assigns collective responsibility to Jews, while Claim B concerns criticism of Israel itself."
+ },
+ "sol|32-1__29-1": {
+  "match": false,
+  "reason": "Claim A concerns using symbols to assign collective guilt to all Jews, while Claim B concerns holding individuals responsible because they are Jewish."
+ },
+ "sol|32-1__38-2": {
+  "match": false,
+  "reason": "Claim A concerns symbols that assign collective guilt to Jews, while Claim B concerns criticism of Israel in itself."
+ },
+ "sol|29-1__38-2": {
+  "match": false,
+  "reason": "Claim A concerns blaming Jewish individuals for Israel’s actions, while Claim B concerns criticizing Israel itself."
+ },
+ "gemini|16-1__65-1": {
+  "match": true,
+  "reason": "Both claims refer to holding Jews collectively responsible for the actions or conduct of Israel."
+ },
+ "gemini|16-1__32-1": {
+  "match": false,
+  "reason": "Claim B narrows the behavior specifically to using symbols, whereas Claim A covers holding Jews collectively responsible in general."
+ },
+ "gemini|16-1__29-1": {
+  "match": false,
+  "reason": "Claim A covers holding Jews collectively responsible for any actions of Israel, while Claim B narrows the scope to holding Jewish individuals a priori culpable specifically for real wrongdoing."
+ },
+ "gemini|16-1__38-2": {
+  "match": false,
+  "reason": "Claim A is about holding Jews collectively responsible for Israel's actions, while Claim B is about general criticism of Israel itself."
+ },
+ "gemini|65-1__32-1": {
+  "match": false,
+  "reason": "Claim B is limited to using symbols to present collective guilt, whereas Claim A covers holding Jews collectively responsible in general."
+ },
+ "gemini|65-1__29-1": {
+  "match": false,
+  "reason": "Claim A refers to holding Jews collectively responsible for all of Israel's conduct, whereas Claim B narrows the target to individuals and the scope to real wrongdoing."
+ },
+ "gemini|65-1__38-2": {
+  "match": false,
+  "reason": "Claim A is about holding Jews collectively responsible for Israel's conduct, whereas Claim B is about criticizing Israel in general."
+ },
+ "gemini|32-1__29-1": {
+  "match": false,
+  "reason": "Claim A specifically addresses using symbols to portray all Jews as collectively guilty for Israel's actions, while Claim B addresses holding Jewish individuals culpable for real wrongdoing by Israel."
+ },
+ "gemini|32-1__38-2": {
+  "match": false,
+  "reason": "Claim A addresses using symbols to assign collective guilt to all Jews for Israel's actions, whereas Claim B addresses general criticism of Israel."
+ },
+ "gemini|29-1__38-2": {
+  "match": false,
+  "reason": "Claim A addresses holding Jewish individuals collectively culpable for Israel's actions, whereas Claim B addresses general criticism of Israel itself."
+ }
+}
