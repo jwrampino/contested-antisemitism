@@ -1,0 +1,731 @@
+{
+ "groups": {
+  "G57": {
+   "name": "Hidden Jewish conspiracy allegations",
+   "hypothesis": "Alleging a hidden Jewish conspiracy is antisemitic.",
+   "ok": false,
+   "why": "Several claims identify specific conspiracy allegations as antisemitic, such as blaming worldwide suffering on a hidden Jewish conspiracy. They do not establish that every allegation of a hidden Jewish conspiracy is antisemitic.; Claims 4-1 and 7-9 do not mention a 'hidden' conspiracy (referring instead to conspiring to harm humanity and a world Jewish conspiracy), and claims 28-1 and 28-4 are narrower, referring specifically to indiscriminately blaming suffering or injustices on a hidden Jewish conspiracy rather than entailing the broader hypothesis.",
+   "claims": [
+    "4-1",
+    "52-1",
+    "28-4",
+    "28-1",
+    "7-9"
+   ],
+   "own": 0.0
+  },
+  "G58": {
+   "name": "Stereotyping Jews as wealthy",
+   "hypothesis": "Stereotyping Jews as wealthy is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "56-1",
+    "57-3"
+   ],
+   "own": 0.792
+  },
+  "G65": {
+   "name": "Disparaging Jewish identity over Israel views",
+   "hypothesis": "Disparaging a Jew's Jewish identity over their views on Israel is antisemitic.",
+   "ok": true,
+   "why": "Claims 31-3 and 31-4 are about denying a Jew's Jewish identity rather than disparaging it, so they do not strictly entail the hypothesis.",
+   "claims": [
+    "31-1",
+    "31-3",
+    "31-4",
+    "31-2"
+   ],
+   "own": 0.75
+  },
+  "G67": {
+   "name": "Supporting Palestinian rights",
+   "hypothesis": "Supporting Palestinian rights under international law is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "69-1",
+    "69-2"
+   ],
+   "own": 0.875
+  },
+  "G75": {
+   "name": "Holocaust denial and distortion",
+   "hypothesis": "Distorting the historical reality of the Holocaust is antisemitic.",
+   "ok": true,
+   "why": "The claims identify particular forms of denial, minimization, and accusation as antisemitic, but the hypothesis generalizes to any historical distortion, including errors that do not amount to denial or minimization.",
+   "claims": [
+    "9-1",
+    "9-2",
+    "9-3",
+    "9-4",
+    "63-1",
+    "63-2",
+    "63-3",
+    "63-4",
+    "63-5",
+    "63-6",
+    "63-7",
+    "63-8",
+    "10-2",
+    "10-3",
+    "10-4",
+    "10-1"
+   ],
+   "own": 0.729
+  },
+  "G89": {
+   "name": "Classic antisemitic tropes about Israelis",
+   "hypothesis": "Using classic antisemitic tropes to characterize Israelis is antisemitic.",
+   "ok": true,
+   "why": "Each claim covers a specific use of symbols or images, not every use of classic antisemitic tropes to characterize Israelis.",
+   "claims": [
+    "14-2",
+    "14-4",
+    "14-6",
+    "14-8"
+   ],
+   "own": 0.896
+  },
+  "G91": {
+   "name": "Israel in Jewish world conspiracy",
+   "hypothesis": "Portraying Israel as part of a global Jewish conspiracy is antisemitic.",
+   "ok": true,
+   "why": "The hypothesis is simple and natural, but it is broader than the claims. Each claim addresses a specific conspiracy trope about Jewish control of institutions, not every portrayal of Israel as part of a global Jewish conspiracy.",
+   "claims": [
+    "27-1",
+    "27-2",
+    "27-3",
+    "27-4"
+   ],
+   "own": 0.792
+  },
+  "G101": {
+   "name": "Anti-nationalist opposition to Israel",
+   "hypothesis": "Opposing Israel out of opposition to nationalism is inherently antisemitic.",
+   "ok": true,
+   "why": "Opposition to ethnonationalism does not necessarily amount to opposition to nationalism as a principle.",
+   "claims": [
+    "45-1",
+    "45-3"
+   ],
+   "own": 0.875
+  },
+  "G110": {
+   "name": "Adverse experience of Israel's creation shaping attitudes toward Israel",
+   "hypothesis": "Holding an attitude toward Israel shaped by adverse experience of Israel's creation is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "45-5",
+    "45-7"
+   ],
+   "own": 0.958
+  },
+  "G111": {
+   "name": "Adverse experience of Israel's creation shaping attitudes toward Zionism",
+   "hypothesis": "Holding an attitude toward Zionism shaped by adverse experience of Israel's creation is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "45-6",
+    "45-8"
+   ],
+   "own": 0.958
+  },
+  "G116": {
+   "name": "Ideological calls to harm Jews",
+   "hypothesis": "Calling for harm to Jews in the name of a radical ideology is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-1 is narrower than the hypothesis because calling for killing is a specific form of harm and does not entail that calling for any harm is antisemitic.",
+   "claims": [
+    "6-1",
+    "6-3"
+   ],
+   "own": 0.875
+  },
+  "G117": {
+   "name": "Religious extremist calls to harm Jews",
+   "hypothesis": "Calling for harm to Jews in the name of an extremist view of religion is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-2 is narrower than the hypothesis because calling for killing is a specific form of harm and does not entail that calling for any harm is antisemitic.",
+   "claims": [
+    "6-2",
+    "6-4"
+   ],
+   "own": 0.875
+  },
+  "G118": {
+   "name": "Ideological justification of harming Jews",
+   "hypothesis": "Justifying harm to Jews in the name of a radical ideology is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-9 is narrower than the hypothesis because justifying killing is a specific form of harm and does not entail that justifying any harm is antisemitic.",
+   "claims": [
+    "6-9",
+    "6-11"
+   ],
+   "own": 0.875
+  },
+  "G119": {
+   "name": "Religious extremist justification of harming Jews",
+   "hypothesis": "Justifying harm to Jews in the name of an extremist view of religion is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-10 is narrower than the hypothesis because justifying killing is a specific form of harm and does not entail that justifying any harm is antisemitic.",
+   "claims": [
+    "6-10",
+    "6-12"
+   ],
+   "own": 0.875
+  },
+  "G126": {
+   "name": "Applying classic antisemitic tropes to Israel",
+   "hypothesis": "Characterizing Israel using classic antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "14-1",
+    "14-3",
+    "14-5",
+    "14-7",
+    "64-1",
+    "64-2",
+    "64-3"
+   ],
+   "own": 0.869
+  },
+  "G134": {
+   "name": "Blaming Zionism for global harms",
+   "hypothesis": "Indiscriminately blaming harms around the world on Zionism is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "28-3",
+    "28-6"
+   ],
+   "own": 0.958
+  },
+  "G135": {
+   "name": "Blaming Israel for global harms",
+   "hypothesis": "Indiscriminately blaming harms around the world on Israel is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "28-5",
+    "28-2"
+   ],
+   "own": 0.958
+  },
+  "G145": {
+   "name": "Mendacious allegations about Jews",
+   "hypothesis": "Making mendacious allegations about Jews is antisemitic.",
+   "ok": true,
+   "why": "“About Jews” does not preserve the restriction to Jews as such or to claims about their collective power. It can also cover false allegations about individuals who happen to be Jewish.",
+   "claims": [
+    "7-1",
+    "7-2"
+   ],
+   "own": 0.875
+  },
+  "G148": {
+   "name": "Zionism views derived from antisemitic accusations",
+   "hypothesis": "Promoting views about Zionism derived from antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views derived from antisemitic accusations.",
+   "claims": [
+    "26-1",
+    "26-9",
+    "26-17"
+   ],
+   "own": 0.889
+  },
+  "G149": {
+   "name": "Zionism views derived from antisemitic tropes",
+   "hypothesis": "Promoting views about Zionism derived from antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views derived from antisemitic tropes.",
+   "claims": [
+    "26-2",
+    "26-10",
+    "26-18"
+   ],
+   "own": 0.889
+  },
+  "G150": {
+   "name": "Zionism views reinforcing antisemitic accusations",
+   "hypothesis": "Promoting views about Zionism that reinforce antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views that reinforce antisemitic accusations.",
+   "claims": [
+    "26-3",
+    "26-11",
+    "26-19"
+   ],
+   "own": 0.861
+  },
+  "G151": {
+   "name": "Zionism views reinforcing antisemitic tropes",
+   "hypothesis": "Promoting views about Zionism that reinforce antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views that reinforce antisemitic tropes.",
+   "claims": [
+    "26-4",
+    "26-12",
+    "26-20"
+   ],
+   "own": 0.861
+  },
+  "G152": {
+   "name": "Applying double standards to Israel",
+   "hypothesis": "Applying double standards to Israel is antisemitic.",
+   "ok": true,
+   "why": "The IHRA and Nexus claims impose conditions the hypothesis drops. The JDA claim concerns criticism perceived as a double standard, so it does not clearly contradict the claim about actually applying one.",
+   "claims": [
+    "13-1",
+    "13-2",
+    "81-3",
+    "37-1"
+   ],
+   "own": 0.75
+  },
+  "G153": {
+   "name": "Singling out Israel",
+   "hypothesis": "Singling out Israel is antisemitic.",
+   "ok": true,
+   "why": "The claims say that differential attention or treatment is not sufficient proof of antisemitism; they do not say whether singling out Israel is itself antisemitic.",
+   "claims": [
+    "46-1",
+    "46-2"
+   ],
+   "own": 0.833
+  },
+  "G158": {
+   "name": "Criticism of Israel",
+   "hypothesis": "Criticism of Israel is antisemitic.",
+   "ok": false,
+   "why": "Claim 75-1, about pointing out systematic racial discrimination, does not mention Israel. It is only related to the hypothesis and does not clearly reject it.; The claims about criticism not being per se illegitimate do not establish whether it is antisemitic.; Claim 75-1 (pointing out systematic racial discrimination) does not mention Israel and does not clearly reject the hypothesis.",
+   "claims": [
+    "73-1",
+    "74-1",
+    "74-2",
+    "74-3",
+    "74-5",
+    "74-6",
+    "73-2",
+    "41-3",
+    "81-2",
+    "41-1",
+    "74-7",
+    "38-2",
+    "81-1",
+    "75-1",
+    "74-4",
+    "72-1",
+    "41-2",
+    "41-4"
+   ],
+   "own": 0.0
+  },
+  "G168": {
+   "name": "Israel views derived from antisemitic tropes",
+   "hypothesis": "Promoting views about Israel derived from antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "26-6",
+    "26-14",
+    "26-22"
+   ],
+   "own": 0.861
+  },
+  "G169": {
+   "name": "Israel views reinforcing antisemitic tropes",
+   "hypothesis": "Promoting views about Israel that reinforce antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that reinforce' violates the single-clause requirement.",
+   "claims": [
+    "26-8",
+    "26-16",
+    "26-24"
+   ],
+   "own": 0.833
+  },
+  "G170": {
+   "name": "Israel tropes derived from antisemitic accusations",
+   "hypothesis": "Promoting views about Israel that derive from antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that derive' violates the single-clause requirement.",
+   "claims": [
+    "26-5",
+    "26-13",
+    "26-21"
+   ],
+   "own": 0.861
+  },
+  "G171": {
+   "name": "Israel tropes reinforcing antisemitic accusations",
+   "hypothesis": "Promoting views about Israel that reinforce antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that reinforce' violates the single-clause requirement.",
+   "claims": [
+    "26-7",
+    "26-15",
+    "26-23"
+   ],
+   "own": 0.861
+  },
+  "G172": {
+   "name": "Nonviolent political action against Israel",
+   "hypothesis": "Nonviolent political action against Israel is antisemitic.",
+   "ok": false,
+   "why": "Claims 78-1 to 78-3 only call boycott, divestment and sanctions commonplace, non-violent forms of protest. They do not say anything about antisemitism, so they neither clearly support nor clearly reject the hypothesis.; Calling boycotts, divestment, and sanctions commonplace nonviolent protests does not establish whether they are antisemitic when directed at Israel.; Claims 78-1, 78-2, and 78-3 are general statements about boycotts, divestment, and sanctions against states and do not mention Israel or reject the hypothesis.",
+   "claims": [
+    "38-4",
+    "38-5",
+    "79-1",
+    "78-2",
+    "78-3",
+    "78-1"
+   ],
+   "own": 0.0
+  },
+  "G174": {
+   "name": "Linking Jews to evil",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The group mixes distinct behaviors and targets: demonizing Jews or linking them to evil, dehumanizing Jews, and portraying Israel as the ultimate evil as a possible coded attack on Jews. One hypothesis cannot cover all of them without being double-barreled.",
+   "claims": [
+    "7-5",
+    "7-6",
+    "51-1",
+    "53-5",
+    "53-4",
+    "61-2",
+    "7-3"
+   ],
+   "own": 0.0
+  },
+  "G176": {
+   "name": "Hostility toward Jews",
+   "hypothesis": "Hostility toward Jews is antisemitic.",
+   "ok": false,
+   "why": "The claims concern hostility toward Jews as Jews or hostility that provokes antisemitic violence. They do not establish that all hostility toward Jews is antisemitic.; Claims 34-1 and 34-2 are about intense hostility toward Jews connected to Israel that provokes violence, which is too narrow to imply the general hypothesis.",
+   "claims": [
+    "0-1",
+    "21-3",
+    "48-5",
+    "34-2",
+    "34-1"
+   ],
+   "own": 0.0
+  },
+  "G180": {
+   "name": "Prejudice against Jews",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The group mixes internal beliefs, feelings and attitudes (prejudice) with external conduct (discrimination). These cannot be combined into one hypothesis that is not double-barreled.",
+   "claims": [
+    "20-1",
+    "20-2",
+    "21-1",
+    "21-2",
+    "48-3",
+    "48-1"
+   ],
+   "own": 0.0
+  },
+  "G184": {
+   "name": "Grossly exaggerating Israel's influence",
+   "hypothesis": "Grossly exaggerating Israel's actual influence is antisemitic.",
+   "ok": true,
+   "why": "The claims say gross exaggeration can serve as coded antisemitism, not that it is inherently antisemitic.",
+   "claims": [
+    "61-3",
+    "61-4"
+   ],
+   "own": 0.958
+  },
+  "G186": {
+   "name": "Opposition to Israel",
+   "hypothesis": "Opposition to Israel is antisemitic.",
+   "ok": false,
+   "why": "Not necessarily leading to antisemitic behavior or conditions does not establish whether opposition to Israel is itself antisemitic.; Claims 42-4, 42-5, and 42-6 are about whether opposition to Israel reflects anti-Jewish animus or leads to antisemitic behaviors/conditions, rather than directly rejecting that it is antisemitic.",
+   "claims": [
+    "42-5",
+    "42-6",
+    "42-4",
+    "38-3"
+   ],
+   "own": 0.0
+  },
+  "G187": {
+   "name": "Constitutional arrangements between the river and the sea",
+   "hypothesis": "Advocating constitutional arrangements for all inhabitants between the Jordan River and the Mediterranean Sea is antisemitic.",
+   "ok": true,
+   "why": "The equality claims reject the hypothesis for arrangements that guarantee full equality, but claim 70-3 only names the activity without stating whether it is antisemitic.",
+   "claims": [
+    "71-1",
+    "71-2",
+    "71-3",
+    "71-4",
+    "71-5",
+    "70-3"
+   ],
+   "own": 0.806
+  },
+  "G190": {
+   "name": "Opposing Zionism as nationalism",
+   "hypothesis": "Opposing Zionism as a form of nationalism is antisemitic.",
+   "ok": true,
+   "why": "The Nexus claims describe possible motivations or attitudes toward Zionism without clearly saying that opposing Zionism on those grounds is not antisemitic.",
+   "claims": [
+    "45-2",
+    "45-4",
+    "70-2"
+   ],
+   "own": 0.889
+  },
+  "G191": {
+   "name": "Opposition to Zionism",
+   "hypothesis": "Opposition to Zionism is antisemitic.",
+   "ok": false,
+   "why": "Criticism is not necessarily opposition, and claims about what opposition may cause do not establish whether opposition itself is antisemitic.; Claims 38-1 and 70-1 are about criticism of Zionism rather than opposition to Zionism, and claims 42-1 to 42-3 only indirectly address the hypothesis.",
+   "claims": [
+    "38-1",
+    "70-1",
+    "42-2",
+    "42-1",
+    "42-3"
+   ],
+   "own": 0.0
+  },
+  "G192": {
+   "name": "Collective blame of Jews",
+   "hypothesis": "Blaming Jews collectively for wrongdoing is antisemitic.",
+   "ok": true,
+   "why": "The claim that antisemitism is often used to blame Jews describes a recurring pattern; it does not establish that collective blame is itself antisemitic.",
+   "claims": [
+    "8-1",
+    "8-2",
+    "8-3",
+    "8-4",
+    "8-5",
+    "4-2"
+   ],
+   "own": 0.764
+  },
+  "G193": {
+   "name": "Collective responsibility for Israel",
+   "hypothesis": "Holding Jews collectively responsible for Israel's actions is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "16-1",
+    "32-1",
+    "32-2",
+    "65-1"
+   ],
+   "own": 0.875
+  },
+  "G194": {
+   "name": "Holding Jews answerable for Israel",
+   "hypothesis": "Treating Jews as answerable for Israel on account of their Jewishness is antisemitic.",
+   "ok": false,
+   "why": "Treating Jews as agents of Israel does not necessarily mean holding them answerable for Israel.; The wording 'answerable for Israel on account of their Jewishness' is awkward, and claim 65-2 (treating Jews as agents of Israel) does not clearly entail being answerable for Israel.",
+   "claims": [
+    "29-1",
+    "29-2",
+    "29-3",
+    "29-4",
+    "66-1",
+    "65-2"
+   ],
+   "own": 0.0
+  },
+  "G195": {
+   "name": "Denying Jewish collective rights",
+   "hypothesis": "Denying Jews their collective rights as a people is antisemitic.",
+   "ok": true,
+   "why": "The claims address specific rights under specific conditions. None establishes the broader proposition about collective rights generally.",
+   "claims": [
+    "12-1",
+    "35-1",
+    "35-2",
+    "36-1",
+    "68-1",
+    "68-3"
+   ],
+   "own": 0.75
+  },
+  "G196": {
+   "name": "Denying Jews individual rights",
+   "hypothesis": "Denying Jews equal individual rights is antisemitic.",
+   "ok": false,
+   "why": "Claim 36-2 concerns the right to physical safety, which is only related to 'equal individual rights'. Claims 68-2 and 68-4 are limited to Jews in Israel and their right to exist or flourish. Not every claim clearly entails the hypothesis.; The claims address specific rights or Jews in Israel, not the broader proposition about equal individual rights generally.; Claims 36-2, 68-2, and 68-4 address specific rights (physical safety, existing/flourishing in Israel) and do not entail the broader general hypothesis.",
+   "claims": [
+    "36-2",
+    "36-3",
+    "68-2",
+    "68-4"
+   ],
+   "own": 0.0
+  },
+  "G197": {
+   "name": "Targets of antisemitic rhetoric",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims list targets (individuals and property, community institutions, religious facilities) of rhetoric that is already called antisemitic. A shared hypothesis would be circular ('antisemitic rhetoric is antisemitic'). Naming a single target would not cover the others.",
+   "claims": [
+    "1-3",
+    "1-4",
+    "1-1"
+   ],
+   "own": 0.0
+  },
+  "G198": {
+   "name": "Bias against Jewish institutions",
+   "hypothesis": "Bias against Jewish institutions as Jewish is antisemitic.",
+   "ok": false,
+   "why": "Prejudice directly supports the bias wording, but hostility and discrimination do not each establish that bias itself is antisemitic.; Hostility (48-6) and discrimination (48-2) are distinct from bias and do not strictly entail that bias in general is antisemitic.",
+   "claims": [
+    "48-6",
+    "48-4",
+    "48-2"
+   ],
+   "own": 0.0
+  },
+  "G199": {
+   "name": "Negative stereotypes about Jews",
+   "hypothesis": "Negatively stereotyping Jews is antisemitic.",
+   "ok": false,
+   "why": "Claim 57-2 only describes how caricatures often depict Jews and does not state a rule about stereotyping. Claim 49-2 is about racism toward any population in general. These claims are related but do not clearly entail the hypothesis.; The claim about sweeping generalizations identifies them as racist without establishing the specific antisemitism conclusion; the caricature claim describes a recurring feature of already antisemitic depictions.; Claim 49-2 is about racism against any population rather than antisemitism, and specific examples (56-3, 11-2, 57-2) do not entail the general rule.",
+   "claims": [
+    "7-7",
+    "5-6",
+    "5-5",
+    "56-3",
+    "49-2",
+    "7-8",
+    "11-2",
+    "57-2"
+   ],
+   "own": 0.0
+  },
+  "G200": {
+   "name": "Essentializing Jews",
+   "hypothesis": "Attributing inherent character traits to Jews is antisemitic.",
+   "ok": false,
+   "why": "The general essentialism claim identifies it as racist, while the Jewish-specific claims address particular negative traits rather than any inherent character trait.; Claim 49-1 is about racism in general without mentioning Jews, and specific examples (56-2, 30-1) do not entail the broad hypothesis.",
+   "claims": [
+    "49-1",
+    "56-2",
+    "30-1"
+   ],
+   "own": 0.0
+  },
+  "G201": {
+   "name": "Myth of Jewish media control",
+   "hypothesis": "Claiming that Jews control the media is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "7-10",
+    "53-3"
+   ],
+   "own": 0.875
+  },
+  "G202": {
+   "name": "Myth of Jewish government control",
+   "hypothesis": "Claiming that Jews control governments is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "7-12",
+    "53-1"
+   ],
+   "own": 0.875
+  },
+  "G203": {
+   "name": "Myth of Jewish economic control",
+   "hypothesis": "Claiming that Jews control the economy is antisemitic.",
+   "ok": false,
+   "why": "Claim 53-2 is about the fantasy that Jews own the banks, which is narrower than controlling the economy. It does not clearly entail the broader hypothesis.; The bank-ownership conspiracy is related to the broader economy-control allegation but does not itself imply it.; Claim 53-2 is specifically about owning the banks, which is only related to and does not entail the broader claim about controlling the economy.",
+   "claims": [
+    "7-11",
+    "53-2"
+   ],
+   "own": 0.0
+  },
+  "G204": {
+   "name": "Rothschilds control the world as coded antisemitism",
+   "hypothesis": "Claiming that the Rothschilds control the world is antisemitic.",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "60-1",
+    "60-2"
+   ],
+   "own": 1.0
+  },
+  "G205": {
+   "name": "Dual loyalty accusations against Jews",
+   "hypothesis": "Accusing Jews of being more loyal to Israel than to their own countries is antisemitic.",
+   "ok": false,
+   "why": "Being presumed incapable of setting aside loyalty to Israel does not necessarily imply being more loyal to Israel than to one's own country.; Claim 30-2 is about being incapable of setting aside loyalty to Israel and does not mention comparing loyalty to one's own country.",
+   "claims": [
+    "11-1",
+    "30-2",
+    "67-1"
+   ],
+   "own": 0.0
+  },
+  "G206": {
+   "name": "Allegations of collective Jewish power",
+   "hypothesis": "Making allegations about the collective power of Jews is antisemitic.",
+   "ok": false,
+   "why": "Claim 7-4 covers only dehumanizing allegations. It does not imply that any allegation about collective Jewish power is antisemitic, so the hypothesis overgeneralizes it.; The hypothesis covers any allegation about collective Jewish power, while the claims address dehumanizing allegations or conspiratorial claims about institutional control.; Claim 7-4 is specifically about dehumanizing allegations and does not entail the broader hypothesis about all allegations regarding collective power.",
+   "claims": [
+    "7-4",
+    "7-13"
+   ],
+   "own": 0.0
+  },
+  "G207": {
+   "name": "Criticism and historical comparison of Israel",
+   "hypothesis": "",
+   "ok": false,
+   "why": "Claim 3-1 is about criticism of Israel like the criticism made of any other country. Claims 77-1 and 77-2 are about comparing Israel with historical cases such as settler-colonialism and apartheid. These are different behaviors. One hypothesis would have to be vague or double-barreled to cover both.",
+   "claims": [
+    "3-1",
+    "77-1",
+    "77-2"
+   ],
+   "own": 0.0
+  },
+  "G208": {
+   "name": "Targeting Israel as a Jewish collectivity",
+   "hypothesis": "Targeting Israel as a Jewish collectivity is antisemitic.",
+   "ok": false,
+   "why": "The Nexus claims say Israel attracts or is targeted by antisemitic behavior; they do not establish that targeting Israel as a Jewish collectivity is itself antisemitic.; Claims 22-1 through 22-4 state that Israel is a magnet for or target of antisemitic behavior as an embodiment of collective Jewish organization or action, which is related to the hypothesis but does not strictly entail that targeting Israel as a Jewish collectivity is antisemitic.",
+   "claims": [
+    "2-1",
+    "22-1",
+    "22-2",
+    "22-3",
+    "22-4"
+   ],
+   "own": 0.0
+  }
+ },
+ "orphans": [
+  "1-2",
+  "66-2",
+  "57-1",
+  "15-1",
+  "61-1",
+  "39-1",
+  "40-1",
+  "40-2",
+  "40-3",
+  "40-4"
+ ]
+}

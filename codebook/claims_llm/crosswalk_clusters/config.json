@@ -2,8 +2,8 @@
  "lam": 0.5,
  "mu": 0.25,
  "min_score": 0.0,
- "claims": "/sessions/laughing-wonderful-lovelace/mnt/contested-antisemitism/codebook/claims_llm/final/claims_final.csv",
- "src": "/sessions/laughing-wonderful-lovelace/mnt/contested-antisemitism/codebook/claims_llm/crosswalk",
+ "claims": "c:\\Users\\jwram\\.ipython\\contested-antisemitism\\codebook\\claims_llm\\final\\claims_final.csv",
+ "src": "c:\\Users\\jwram\\.ipython\\contested-antisemitism\\codebook\\claims_llm\\crosswalk",
  "n_claims": 230,
- "created": "2026-12-06T00:45:19"
+ "created": "2026-12-06T14:31:40"
 }

@@ -1,0 +1,618 @@
+{
+ "row": {
+  "round": 2,
+  "groups": 34,
+  "orphans": 5,
+  "mean_own": 0.79,
+  "below_low": 179,
+  "failed": 21,
+  "moved": 181,
+  "new_groups": 5,
+  "merges": 2,
+  "splits": 0
+ },
+ "groups": {
+  "G46": [
+   "1-3",
+   "1-4",
+   "29-4",
+   "48-6"
+  ],
+  "G50": [
+   "7-8",
+   "7-9",
+   "7-4",
+   "7-6",
+   "53-4",
+   "7-12",
+   "7-2",
+   "7-13",
+   "7-11"
+  ],
+  "G51": [
+   "7-10",
+   "27-4",
+   "53-2",
+   "53-3",
+   "53-1",
+   "60-2",
+   "60-1"
+  ],
+  "G57": [
+   "4-1",
+   "52-1",
+   "28-4",
+   "28-1"
+  ],
+  "G58": [
+   "56-1",
+   "57-3"
+  ],
+  "G60": [
+   "13-1",
+   "13-2",
+   "46-2",
+   "81-3"
+  ],
+  "G61": [
+   "46-1",
+   "81-1"
+  ],
+  "G62": [
+   "3-1",
+   "41-4",
+   "72-1",
+   "73-1",
+   "81-2",
+   "77-2",
+   "77-1",
+   "38-2",
+   "41-1",
+   "41-2",
+   "41-3",
+   "74-1",
+   "74-2",
+   "74-3",
+   "74-4",
+   "74-5",
+   "74-6",
+   "74-7",
+   "73-2"
+  ],
+  "G65": [
+   "31-1",
+   "31-3",
+   "31-4",
+   "31-2"
+  ],
+  "G67": [
+   "69-1",
+   "69-2"
+  ],
+  "G72": [
+   "35-1",
+   "35-2"
+  ],
+  "G73": [
+   "20-1",
+   "20-2",
+   "21-1",
+   "48-4",
+   "48-3"
+  ],
+  "G74": [
+   "11-1",
+   "11-2",
+   "67-1",
+   "65-2"
+  ],
+  "G75": [
+   "9-1",
+   "9-2",
+   "9-3",
+   "9-4",
+   "63-1",
+   "63-2",
+   "63-3",
+   "63-4",
+   "63-5",
+   "63-6",
+   "63-7",
+   "63-8"
+  ],
+  "G76": [
+   "10-1",
+   "10-2"
+  ],
+  "G77": [
+   "10-3",
+   "10-4"
+  ],
+  "G78": [
+   "6-1",
+   "6-2",
+   "6-3",
+   "6-4"
+  ],
+  "G79": [
+   "6-9",
+   "6-10",
+   "6-11",
+   "6-12"
+  ],
+  "G80": [
+   "34-1",
+   "34-2"
+  ],
+  "G81": [
+   "68-1",
+   "68-2",
+   "68-3",
+   "68-4"
+  ],
+  "G82": [
+   "12-1",
+   "36-1",
+   "71-3"
+  ],
+  "G83": [
+   "36-3",
+   "48-1",
+   "48-2",
+   "36-2"
+  ],
+  "G84": [
+   "66-1",
+   "66-2"
+  ],
+  "G85": [
+   "21-3",
+   "48-5",
+   "1-1"
+  ],
+  "G86": [
+   "7-1",
+   "7-3",
+   "7-5",
+   "8-4",
+   "8-1",
+   "53-5"
+  ],
+  "G87": [
+   "0-1",
+   "21-2"
+  ],
+  "G88": [
+   "14-1",
+   "14-3",
+   "14-5",
+   "14-7",
+   "64-1",
+   "64-2",
+   "64-3",
+   "61-2",
+   "61-1"
+  ],
+  "G89": [
+   "14-2",
+   "14-4",
+   "14-6",
+   "14-8"
+  ],
+  "G90": [
+   "26-5",
+   "26-6",
+   "26-7",
+   "26-8",
+   "26-13",
+   "26-14",
+   "26-15",
+   "26-16",
+   "26-21",
+   "26-22",
+   "26-23",
+   "26-24"
+  ],
+  "G91": [
+   "27-1",
+   "27-2",
+   "27-3"
+  ],
+  "G92": [
+   "61-3",
+   "61-4"
+  ],
+  "G93": [
+   "26-1",
+   "26-2",
+   "26-3",
+   "26-4",
+   "26-9",
+   "26-10",
+   "26-11",
+   "26-12",
+   "26-17",
+   "26-18",
+   "26-19",
+   "26-20"
+  ],
+  "G94": [
+   "28-3",
+   "28-6",
+   "28-5",
+   "28-2"
+  ],
+  "G96": [
+   "38-3",
+   "38-4",
+   "38-5",
+   "78-2",
+   "78-3",
+   "78-1",
+   "79-1"
+  ],
+  "G97": [
+   "7-7",
+   "5-5",
+   "5-6",
+   "56-2",
+   "56-3",
+   "57-2",
+   "49-2",
+   "57-1",
+   "49-1"
+  ],
+  "G98": [
+   "30-1",
+   "30-2"
+  ],
+  "G99": [
+   "42-4",
+   "42-5",
+   "42-6"
+  ],
+  "G100": [
+   "42-2",
+   "42-3",
+   "42-1",
+   "45-2",
+   "45-4",
+   "70-2"
+  ],
+  "G101": [
+   "45-1",
+   "45-3"
+  ],
+  "G102": [
+   "45-5",
+   "45-7",
+   "45-8",
+   "45-6"
+  ],
+  "G104": [
+   "38-1",
+   "70-1"
+  ],
+  "G105": [
+   "16-1",
+   "32-1",
+   "32-2",
+   "29-1",
+   "29-2",
+   "29-3",
+   "65-1"
+  ],
+  "G106": [
+   "8-2",
+   "8-3",
+   "8-5"
+  ],
+  "G107": [
+   "39-1",
+   "40-1",
+   "40-2",
+   "40-3",
+   "40-4"
+  ],
+  "G108": [
+   "71-1",
+   "71-2",
+   "71-4",
+   "71-5",
+   "70-3"
+  ],
+  "G109": [
+   "2-1",
+   "22-1",
+   "22-2",
+   "22-3",
+   "22-4"
+  ]
+ },
+ "orphans": [
+  "1-2",
+  "37-1",
+  "51-1",
+  "15-1",
+  "75-1",
+  "4-2"
+ ],
+ "hyp": {
+  "G46": {
+   "name": "Rhetoric targeting Jewish institutions",
+   "hypothesis": "Directing hostile rhetoric at Jewish institutions is antisemitic.",
+   "ok": true,
+   "why": "The claims identify institutions as possible targets of antisemitic rhetoric; they do not say that all hostile rhetoric directed at those institutions is antisemitic."
+  },
+  "G50": {
+   "name": "Allegations of collective Jewish power",
+   "hypothesis": "Making allegations about collective Jewish power is antisemitic.",
+   "ok": true,
+   "why": "The claims concern stereotypes, conspiracy myths, or other qualified allegations, not allegations about collective Jewish power without qualification."
+  },
+  "G51": {
+   "name": "Myths of Jewish institutional control",
+   "hypothesis": "Claiming that Jews collectively control major institutions is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G57": {
+   "name": "Accusing Jews of harmful conspiracies",
+   "hypothesis": "Accusing Jews of conspiring to harm others is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G58": {
+   "name": "Stereotyping Jews as wealthy",
+   "hypothesis": "Stereotyping Jews as wealthy is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G60": {
+   "name": "Double standards toward Israel",
+   "hypothesis": "Holding Israel to double standards is antisemitic.",
+   "ok": true,
+   "why": "Saying that differential treatment is not proof of antisemitism does not clearly reject the narrower claim about actual double standards."
+  },
+  "G61": {
+   "name": "Disproportionate criticism of Israel",
+   "hypothesis": "Focusing disproportionate criticism on Israel is antisemitic.",
+   "ok": true,
+   "why": "The claims concern disproportionate attention or criticism perceived as excessive; neither clearly addresses criticism that is actually disproportionate."
+  },
+  "G62": {
+   "name": "Criticism of Israel",
+   "hypothesis": "Criticism of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G65": {
+   "name": "Delegitimizing Jewish identity over Israel views",
+   "hypothesis": "Delegitimizing the Jewish identity of Jews over their views on Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G67": {
+   "name": "Supporting Palestinian rights under international law",
+   "hypothesis": "Supporting Palestinian rights under international law is antisemitic.",
+   "ok": true,
+   "why": "The claim about justice under international law does not explicitly address supporting Palestinian rights; it is related but does not clearly reject the hypothesis."
+  },
+  "G72": {
+   "name": "Singling out Jewish national rights",
+   "hypothesis": "Treating Israel negatively on the premise that Jews alone lack national rights is antisemitic.",
+   "ok": true,
+   "why": "The claims concern two specific denials, while 'lack national rights' is broader and does not clearly capture the right to define oneself as a people."
+  },
+  "G73": {
+   "name": "Anti-Jewish beliefs and attitudes",
+   "hypothesis": "Prejudice against Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G74": {
+   "name": "Accusing Jews of dual loyalty",
+   "hypothesis": "Treating Jewish citizens as less loyal to their own countries than to external Jewish interests is antisemitic.",
+   "ok": true,
+   "why": "The hypothesis omits the identity-based assumption and could also cover an assessment based on an individual's conduct."
+  },
+  "G75": {
+   "name": "Holocaust denial and minimization",
+   "hypothesis": "Disputing the historical reality of the Holocaust is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G76": {
+   "name": "Accusing Jews of falsifying the Holocaust",
+   "hypothesis": "Accusing the Jews as a people of falsifying the Holocaust is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G77": {
+   "name": "Accusing Israel of falsifying the Holocaust",
+   "hypothesis": "Accusing Israel as a state of falsifying the Holocaust is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G78": {
+   "name": "Calling for violence against Jews",
+   "hypothesis": "Calling for the killing or harming of Jews in the name of a radical ideology or extremist religious view is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G79": {
+   "name": "Justifying violence against Jews",
+   "hypothesis": "Justifying the killing or harming of Jews in the name of a radical ideology or extremist religious view is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G80": {
+   "name": "Provoking antisemitic violence through hostility toward Israel-connected Jews",
+   "hypothesis": "Conveying intense hostility toward Jews connected to Israel in a way that provokes antisemitic violence is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G81": {
+   "name": "Denying Jews in Israel equal rights to exist and flourish",
+   "hypothesis": "Denying Jews in the State of Israel the equal right to exist and flourish as Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G82": {
+   "name": "Denying Jewish self-determination",
+   "hypothesis": "Denying the Jewish people the right to self-determination is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G83": {
+   "name": "Discriminatory treatment of Jews",
+   "hypothesis": "Discriminatory treatment of Jews as Jews, including denial of their rights, is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G84": {
+   "name": "Requiring Jews to publicly condemn Israel or Zionism",
+   "hypothesis": "Requiring Jews, because they are Jewish, to publicly repudiate Israel-related political positions is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G85": {
+   "name": "Hostility toward Jews as Jews",
+   "hypothesis": "Hostile behavior directed against Jews because they are Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G86": {
+   "name": "Defamatory allegations about Jews as such",
+   "hypothesis": "Making defamatory allegations about Jews as such is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G87": {
+   "name": "Negative feelings or hatred toward Jews",
+   "hypothesis": "Harboring negative feelings toward Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G88": {
+   "name": "Applying classical antisemitic symbols and images to Israel",
+   "hypothesis": "Applying the symbols, images and stereotypes of classical antisemitism to Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G89": {
+   "name": "Applying classical antisemitic symbols and images to Israelis",
+   "hypothesis": "Using classical antisemitic symbols to characterize Israelis is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G90": {
+   "name": "Promoting trope-derived myths, stereotypes and attitudes about Israel",
+   "hypothesis": "Promoting myths about Israel rooted in antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G91": {
+   "name": "Israel as part of a Jewish world conspiracy",
+   "hypothesis": "Characterizing Israel as part of a sinister Jewish world conspiracy is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G92": {
+   "name": "Grossly exaggerating Israel's influence",
+   "hypothesis": "Grossly exaggerating Israel's actual influence is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G93": {
+   "name": "Promoting myths, stereotypes or attitudes about Zionism rooted in antisemitic tropes",
+   "hypothesis": "Promoting myths, stereotypes or attitudes about Zionism that derive from or reinforce antisemitic tropes or accusations is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G94": {
+   "name": "Blaming world suffering or injustice on Zionism",
+   "hypothesis": "Indiscriminately blaming suffering or injustice around the world on Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G96": {
+   "name": "Nonviolent political action and opposition to Israel",
+   "hypothesis": "Nonviolent political opposition to Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G97": {
+   "name": "Negative stereotypes about Jews",
+   "hypothesis": "Attributing negative stereotypical traits to Jews as a group is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G98": {
+   "name": "Presumed inescapable Jewish loyalty",
+   "hypothesis": "Presuming that Jews are inherently unable to set aside their Jewish loyalties is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G99": {
+   "name": "Opposition to Israel",
+   "hypothesis": "Opposition to Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G100": {
+   "name": "Opposition to Zionism",
+   "hypothesis": "Opposition to Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G101": {
+   "name": "Anti-nationalist motivation toward Israel",
+   "hypothesis": "Opposing Israel out of principled opposition to nationalism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G102": {
+   "name": "Adverse experience of Israel's creation as motivation",
+   "hypothesis": "Hostility toward Israel rooted in adverse experience of its creation is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G104": {
+   "name": "Criticizing Zionism",
+   "hypothesis": "Criticizing Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G105": {
+   "name": "Collective Jewish responsibility for Israel",
+   "hypothesis": "Holding Jews collectively responsible for the actions of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G106": {
+   "name": "Jews blamed for wrongdoing of individual Jews or groups",
+   "hypothesis": "Blaming Jews as a people for wrongdoing by a single Jewish person or group is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G107": {
+   "name": "Weaponizing antisemitism accusations",
+   "hypothesis": "Using accusations of antisemitism to suppress criticism of Israel is harmful.",
+   "ok": true,
+   "why": ""
+  },
+  "G108": {
+   "name": "Equality arrangements between river and sea",
+   "hypothesis": "Supporting equal constitutional arrangements for all inhabitants between the river and the sea is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G109": {
+   "name": "Israel as target of antisemitism",
+   "hypothesis": "Targeting Israel as a Jewish collectivity is antisemitic.",
+   "ok": true,
+   "why": ""
+  }
+ }
+}

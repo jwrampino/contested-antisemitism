@@ -1,0 +1,821 @@
+{
+ "groups": {
+  "G21": {
+   "name": "Targeting Israel as the Jewish collective",
+   "hypothesis": "attacking Israel as the embodiment of the Jewish people",
+   "ok": true,
+   "why": "Rule 6: Several claims describe Israel as attracting or receiving antisemitic behavior without specifying an attack on it as the embodiment of the Jewish people.",
+   "claims": [
+    "2-1",
+    "22-1",
+    "22-2",
+    "22-3",
+    "22-4"
+   ],
+   "own": 0.8
+  },
+  "G47": {
+   "name": "Jews controlling finance",
+   "hypothesis": "Jews controlling the financial system",
+   "ok": true,
+   "why": "Rule 6: Control of the economy as a whole is broader than control of the financial system.",
+   "claims": [
+    "7-11",
+    "60-2",
+    "53-2",
+    "60-1"
+   ],
+   "own": 0.771
+  },
+  "G53": {
+   "name": "Israel in Jewish world conspiracy",
+   "hypothesis": "Israel being part of a world conspiracy of Jewish control",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "27-1",
+    "27-2",
+    "27-4",
+    "27-3"
+   ],
+   "own": 0.75
+  },
+  "G58": {
+   "name": "Jews associated with wealth",
+   "hypothesis": "Jews being wealthy",
+   "ok": true,
+   "why": "Rule 6: Associating Jews with wealth in caricatures is not the same as asserting that all Jews are wealthy.",
+   "claims": [
+    "56-1",
+    "57-3"
+   ],
+   "own": 0.833
+  },
+  "G60": {
+   "name": "Jews' loyalty to Israel",
+   "hypothesis": "Jews being more loyal to Israel than to their own countries",
+   "ok": true,
+   "why": "Rule 6: Claiming Jews cannot set aside loyalty to Israel does not necessarily claim that this loyalty outweighs loyalty to their own countries.",
+   "claims": [
+    "11-1",
+    "67-1",
+    "30-2"
+   ],
+   "own": 0.861
+  },
+  "G61": {
+   "name": "Jews' loyalty to world Jewry",
+   "hypothesis": "Jews being more loyal to the Jewish people than to their own countries",
+   "ok": true,
+   "why": "Rule 6: Claiming Jews cannot set aside loyalty to the Jewish people does not necessarily claim that this loyalty outweighs loyalty to their own countries.",
+   "claims": [
+    "11-2",
+    "30-1"
+   ],
+   "own": 0.875
+  },
+  "G62": {
+   "name": "Holding Israel to different standards",
+   "hypothesis": "holding Israel to standards not applied to other countries",
+   "ok": true,
+   "why": "Rule 6: Criticism perceived as applying a different standard does not necessarily involve actually holding Israel to a standard not applied to other countries.",
+   "claims": [
+    "13-1",
+    "13-2",
+    "37-1",
+    "81-3"
+   ],
+   "own": 0.771
+  },
+  "G64": {
+   "name": "Blaming Jews for Israel's actions",
+   "hypothesis": "blaming Jews for the actions of the State of Israel",
+   "ok": true,
+   "why": "Rule 6: Some claims concern assigning guilt to Jewish institutions for imagined wrongdoing by Israel, not blaming Jews for actions Israel took.",
+   "claims": [
+    "16-1",
+    "29-1",
+    "29-3",
+    "32-2",
+    "65-1",
+    "29-2",
+    "32-1",
+    "29-4"
+   ],
+   "own": 0.823
+  },
+  "G65": {
+   "name": "Blaming all Jews for others' acts",
+   "hypothesis": "blaming all Jews for wrongdoing committed by other people",
+   "ok": true,
+   "why": "Rule 6: The hypothesis describes wrongdoing that occurred, but some claims concern imagined wrongdoing.",
+   "claims": [
+    "8-1",
+    "8-2",
+    "8-4",
+    "8-3",
+    "8-5"
+   ],
+   "own": 0.75
+  },
+  "G70": {
+   "name": "Antisemitism accusations to silence Israel critics",
+   "hypothesis": "using accusations of antisemitism to suppress criticism of Israel",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "39-1",
+    "40-1",
+    "40-2",
+    "40-3",
+    "40-4"
+   ],
+   "own": 0.967
+  },
+  "G73": {
+   "name": "Equality between river and sea",
+   "hypothesis": "supporting full equality for everyone living between the river and the sea",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "71-1",
+    "71-2",
+    "71-3",
+    "71-4",
+    "71-5"
+   ],
+   "own": 0.8
+  },
+  "G75": {
+   "name": "Jews controlling the media",
+   "hypothesis": "Jews controlling the media",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "7-10",
+    "53-3"
+   ],
+   "own": 0.875
+  },
+  "G77": {
+   "name": "Justifying violence against Jews on extremist grounds",
+   "hypothesis": "justifying violence against Jews in the name of extremist beliefs",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "6-9",
+    "6-10",
+    "6-11",
+    "6-12"
+   ],
+   "own": 0.792
+  },
+  "G84": {
+   "name": "Grotesque caricatures of Jews",
+   "hypothesis": "caricaturing Jews with grotesque physical features",
+   "ok": true,
+   "why": "Rule 6: The big-nose claim names a specific feature without saying it is grotesque.",
+   "claims": [
+    "57-1",
+    "57-2"
+   ],
+   "own": 0.792
+  },
+  "G87": {
+   "name": "Understating the Holocaust death toll",
+   "hypothesis": "claiming the Holocaust killed far fewer Jews than it did",
+   "ok": true,
+   "why": "Rule 6: Claim 9-2 covers denial of the Holocaust's scope generally, not just understating the Jewish death toll.",
+   "claims": [
+    "9-2",
+    "63-4",
+    "63-8"
+   ],
+   "own": 0.917
+  },
+  "G88": {
+   "name": "Calling for violence against Jews",
+   "hypothesis": "calling for violence against Jews in the name of an extremist belief",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "6-1",
+    "6-2",
+    "6-3",
+    "6-4"
+   ],
+   "own": 0.792
+  },
+  "G91": {
+   "name": "Denying Israeli Jews' right to flourish",
+   "hypothesis": "denying the right of Jews in Israel to flourish as Jews",
+   "ok": true,
+   "why": "Rule 6: The hypothesis omits the qualification that the right is grounded in the principle of equality.",
+   "claims": [
+    "68-3",
+    "68-4"
+   ],
+   "own": 0.75
+  },
+  "G98": {
+   "name": "Israel views shaped by harm from its creation",
+   "hypothesis": "an attitude toward Israel shaped by harm suffered from Israel's creation",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "45-5",
+    "45-7"
+   ],
+   "own": 0.958
+  },
+  "G99": {
+   "name": "Zionism views shaped by harm from Israel's creation",
+   "hypothesis": "an attitude toward Zionism shaped by harm suffered from Israel's creation",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "45-6",
+    "45-8"
+   ],
+   "own": 0.75
+  },
+  "G118": {
+   "name": "Criticism of Zionism",
+   "hypothesis": "criticizing Zionism",
+   "ok": true,
+   "why": "Rule 6: Claim 70-1 specifically addresses criticism of Zionism as a form of nationalism, not criticism of Zionism generally.",
+   "claims": [
+    "38-1",
+    "70-1"
+   ],
+   "own": 0.875
+  },
+  "G122": {
+   "name": "Anti-Jewish imagery applied to Israelis",
+   "hypothesis": "portraying Israelis with imagery from traditional accusations against Jews",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "14-2",
+    "14-4",
+    "14-6",
+    "14-8"
+   ],
+   "own": 0.958
+  },
+  "G127": {
+   "name": "Denigrating Jewish identity over Israel views",
+   "hypothesis": "denigrating the Jewish identity of Jews over their views on Israel",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "31-1",
+    "31-2"
+   ],
+   "own": 0.75
+  },
+  "G128": {
+   "name": "Denying Jewish identity over Israel views",
+   "hypothesis": "denying the Jewish identity of Jews over their views on Israel",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "31-3",
+    "31-4"
+   ],
+   "own": 0.833
+  },
+  "G135": {
+   "name": "Jews falsifying the Holocaust",
+   "hypothesis": "Jews as a people falsifying the history of the Holocaust",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "10-1",
+    "10-2"
+   ],
+   "own": 0.75
+  },
+  "G136": {
+   "name": "Israel falsifying the Holocaust",
+   "hypothesis": "Israel falsifying the history of the Holocaust",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "10-3",
+    "10-4"
+   ],
+   "own": 0.75
+  },
+  "G141": {
+   "name": "Supporting Palestinian rights",
+   "hypothesis": "support for Palestinian rights under international law",
+   "ok": true,
+   "why": "Rule 6: Supporting the Palestinian demand for justice under international law does not necessarily express support for the specific rights named in the other claim.",
+   "claims": [
+    "69-1",
+    "69-2"
+   ],
+   "own": 0.917
+  },
+  "G146": {
+   "name": "Denying Jews basic rights",
+   "hypothesis": "denying Jews their basic rights",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "36-2",
+    "36-3"
+   ],
+   "own": 0.792
+  },
+  "G150": {
+   "name": "Opposition to Zionism",
+   "hypothesis": "opposition to Zionism",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "42-1",
+    "42-2",
+    "42-3"
+   ],
+   "own": 0.972
+  },
+  "G151": {
+   "name": "Opposing Zionism as nationalism",
+   "hypothesis": "opposing Zionism as a form of nationalism",
+   "ok": true,
+   "why": "Rule 6: Claims 45-2 and 45-4 describe opposition to nationalism or ethnonationalism as a motivation for an attitude toward Zionism, without specifying opposition to Zionism itself.",
+   "claims": [
+    "45-2",
+    "45-4",
+    "70-2"
+   ],
+   "own": 0.944
+  },
+  "G152": {
+   "name": "Opposing Israel out of anti-nationalism",
+   "hypothesis": "opposing Israel out of opposition to nationalism",
+   "ok": true,
+   "why": "Rule 6: Both claims describe opposition to nationalist ideas as a motivation for an attitude toward Israel, without specifying opposition to Israel itself.",
+   "claims": [
+    "45-1",
+    "45-3"
+   ],
+   "own": 0.875
+  },
+  "G153": {
+   "name": "Opposition to Israel",
+   "hypothesis": "opposition to the State of Israel",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "42-4",
+    "42-5",
+    "42-6"
+   ],
+   "own": 0.944
+  },
+  "G156": {
+   "name": "Old anti-Jewish myths applied to Israel",
+   "hypothesis": "portraying Israel using old myths told about Jews",
+   "ok": true,
+   "why": "Rule 6: The hypothesis covers using old myths to portray Israel, but some claims concern symbols, stereotypes, or attitudes that need not invoke an old myth.",
+   "claims": [
+    "64-1",
+    "64-2",
+    "64-3",
+    "26-8",
+    "26-21",
+    "14-7",
+    "26-7",
+    "26-13",
+    "14-5",
+    "26-23",
+    "26-22",
+    "14-3",
+    "26-24",
+    "26-14",
+    "26-16",
+    "26-5",
+    "26-15",
+    "14-1",
+    "26-6"
+   ],
+   "own": 0.855
+  },
+  "G162": {
+   "name": "Denying the Holocaust happened",
+   "hypothesis": "the Nazi genocide of the Jews never having happened",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "9-1",
+    "63-1",
+    "63-5"
+   ],
+   "own": 1.0
+  },
+  "G173": {
+   "name": "Exaggerating Israel's influence",
+   "hypothesis": "grossly exaggerating Israel's influence",
+   "ok": true,
+   "why": "Rule 6: Both claims concern exaggeration used as a coded way to target Jews, not gross exaggeration alone.",
+   "claims": [
+    "61-3",
+    "61-4"
+   ],
+   "own": 0.958
+  },
+  "G177": {
+   "name": "Economic pressure against states",
+   "hypothesis": "using economic pressure to protest a state",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "78-1",
+    "78-2",
+    "78-3"
+   ],
+   "own": 0.75
+  },
+  "G178": {
+   "name": "Nonviolent political action against Israel",
+   "hypothesis": "taking nonviolent political action against Israel",
+   "ok": true,
+   "why": "Rule 6: One claim targets Israel's policies specifically, which is not the same as directing political action against Israel itself.",
+   "claims": [
+    "38-4",
+    "79-1",
+    "38-5"
+   ],
+   "own": 0.861
+  },
+  "G181": {
+   "name": "Denying Israeli Jews' equal existence",
+   "hypothesis": "denying Jews in Israel the equal right to exist as Jews",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "68-1",
+    "68-2"
+   ],
+   "own": 0.875
+  },
+  "G182": {
+   "name": "Denying Jewish self-determination",
+   "hypothesis": "Jews having no right to self-determination as a people",
+   "ok": true,
+   "why": "Rule 6: Some claims concern denying Jews the right to define themselves as a people, which is not identical to denying them the right to self-determination.",
+   "claims": [
+    "12-1",
+    "36-1",
+    "35-1",
+    "35-2"
+   ],
+   "own": 0.792
+  },
+  "G183": {
+   "name": "Portraying Israel as ultimate evil",
+   "hypothesis": "Israel being the ultimate evil",
+   "ok": true,
+   "why": "Rule 6: Both claims concern the act of portraying Israel as the ultimate evil, not necessarily expressing the belief that it is.",
+   "claims": [
+    "61-1",
+    "61-2"
+   ],
+   "own": 0.958
+  },
+  "G184": {
+   "name": "Blaming Israel for global ills",
+   "hypothesis": "blaming Israel for the wrongs happening around the world",
+   "ok": true,
+   "why": "Rule 6: The hypothesis omits indiscriminate blame, which distinguishes the claims from criticism of Israel for specific wrongs.",
+   "claims": [
+    "28-2",
+    "28-5"
+   ],
+   "own": 1.0
+  },
+  "G185": {
+   "name": "Allegations of collective Jewish power",
+   "hypothesis": "Jews as a collective wielding power over society",
+   "ok": true,
+   "why": "Rule 6: Allegations about Jews’ collective power need not assert that Jews wield power over society.",
+   "claims": [
+    "7-2",
+    "7-6",
+    "7-4",
+    "7-8",
+    "7-13",
+    "7-9"
+   ],
+   "own": 0.819
+  },
+  "G186": {
+   "name": "Jews controlling governments",
+   "hypothesis": "Jews controlling governments",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "7-12",
+    "53-1"
+   ],
+   "own": 0.833
+  },
+  "G194": {
+   "name": "Blaming world problems on Zionism",
+   "hypothesis": "blaming the world's problems on Zionism",
+   "ok": true,
+   "why": "Rule 6: The hypothesis does not specify the indiscriminate nature of the blame in both claims.",
+   "claims": [
+    "28-3",
+    "28-6"
+   ],
+   "own": 1.0
+  },
+  "G195": {
+   "name": "Provoking violence against Israel-connected Jews",
+   "hypothesis": "provoking violence against Jews connected to Israel",
+   "ok": true,
+   "why": "Rule 6: The hypothesis omits the expression of intense hostility that provokes violence in both claims.",
+   "claims": [
+    "34-1",
+    "34-2"
+   ],
+   "own": 0.75
+  },
+  "G216": {
+   "name": "Denying Holocaust killing methods",
+   "hypothesis": "denying the methods used to murder Jews in the Holocaust",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "63-2",
+    "63-6",
+    "9-3",
+    "63-7",
+    "63-3"
+   ],
+   "own": 0.817
+  },
+  "G237": {
+   "name": "Jewish conspiracy to harm humanity",
+   "hypothesis": "Jews secretly conspiring to harm the rest of humanity",
+   "ok": true,
+   "why": "Rule 6: Blaming suffering or injustice on a supposed Jewish conspiracy does not necessarily claim that the conspiracy aims to harm the rest of humanity.",
+   "claims": [
+    "4-1",
+    "28-1",
+    "28-4",
+    "52-1"
+   ],
+   "own": 0.854
+  },
+  "G243": {
+   "name": "Hatred toward Jews",
+   "hypothesis": "hatred toward Jews",
+   "ok": true,
+   "why": "Rule 6: Hostility against Jews as Jews does not necessarily amount to hatred, so the hypothesis is narrower than the hostility claim.",
+   "claims": [
+    "0-1",
+    "48-5"
+   ],
+   "own": 0.792
+  },
+  "G244": {
+   "name": "Prejudice against Jews",
+   "hypothesis": "prejudice against Jews for being Jewish",
+   "ok": true,
+   "why": "",
+   "claims": [
+    "21-2",
+    "20-2",
+    "48-3",
+    "20-1",
+    "21-1"
+   ],
+   "own": 0.817
+  },
+  "G245": {
+   "name": "Speech targeting Jewish institutions",
+   "hypothesis": "verbally attacking Jewish institutions",
+   "ok": true,
+   "why": "Rule 6: The claims identify targets of rhetorical manifestations without specifying verbal attacks, and one names religious facilities rather than institutions.",
+   "claims": [
+    "1-3",
+    "1-4"
+   ],
+   "own": 0.792
+  },
+  "G263": {
+   "name": "False stereotypes about Jews",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims mix false allegations of any kind, stereotypical allegations and one specific stereotype that Jews are stingy. Lying and stereotyping are different behaviors, so one hypothesis would need 'or' or would not fit some claims.",
+   "claims": [
+    "7-1",
+    "7-7",
+    "56-2"
+   ],
+   "own": 0.0
+  },
+  "G264": {
+   "name": "Dehumanizing or demonizing allegations about Jews",
+   "hypothesis": "",
+   "ok": false,
+   "why": "Portraying Jews as subhuman is a different behavior from portraying them as evil. Covering both would need 'or', and 'demonizing' is an abstract label.",
+   "claims": [
+    "7-3",
+    "7-5"
+   ],
+   "own": 0.0
+  },
+  "G265": {
+   "name": "Anti-Jewish tropes applied to Zionism",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The behavior is defined by where the myths come from, namely antisemitic tropes or accusations. Describing that needs a verdict word, and the claims also split myths from stereotypes and 'derive from' from 'reinforce'.",
+   "claims": [
+    "26-1",
+    "26-2",
+    "26-3",
+    "26-4",
+    "26-9",
+    "26-10",
+    "26-11",
+    "26-12"
+   ],
+   "own": 0.0
+  },
+  "G267": {
+   "name": "Anti-Jewish attitudes applied to Zionism",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The behavior is defined by attitudes coming from antisemitic tropes. It cannot be described without a verdict word, removing that word makes it too vague, and the group overlaps G265.",
+   "claims": [
+    "26-17",
+    "26-18",
+    "26-19",
+    "26-20"
+   ],
+   "own": 0.0
+  },
+  "G268": {
+   "name": "Criticism of Israeli policies and actions",
+   "hypothesis": "criticizing Israel's government policies and actions",
+   "ok": false,
+   "why": "Rule 3: 'policies and actions' joins two behaviors with 'and'.; Rule 3: The phrase joins policies and actions. Rule 6: The IHRA claim concerns comparable criticism of Israel generally, not specifically criticism of government policies or actions.; Breaks Rule 3 by joining 'policies and actions' with 'and', and breaks Rule 6 because claim 3-1 is about general criticism of Israel rather than specifically government policies and actions.",
+   "claims": [
+    "3-1",
+    "41-1",
+    "41-2",
+    "38-3",
+    "74-1",
+    "74-2",
+    "41-3",
+    "41-4",
+    "74-3",
+    "74-4",
+    "74-5"
+   ],
+   "own": 0.0
+  },
+  "G270": {
+   "name": "Criticism of Israel",
+   "hypothesis": "criticizing the State of Israel",
+   "ok": true,
+   "why": "Rule 6: The JDA claim specifically concerns evidence-based criticism, whereas the hypothesis covers criticism generally.",
+   "claims": [
+    "38-2",
+    "72-1"
+   ],
+   "own": 0.875
+  },
+  "G271": {
+   "name": "Comparing Israel to historical regimes",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The IHRA claim is about comparisons to the Nazis. The JDA claims are about comparisons to settler-colonialism and apartheid. These are distinct behaviors, and one hypothesis would be vague or would need 'or'.",
+   "claims": [
+    "15-1",
+    "77-1",
+    "77-2"
+   ],
+   "own": 0.0
+  },
+  "G272": {
+   "name": "Hostility toward Jewish institutions",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims combine discrimination, which is an act, with prejudice and hostility, which are attitudes. One hypothesis would need 'or'.",
+   "claims": [
+    "48-2",
+    "48-4",
+    "48-6"
+   ],
+   "own": 0.0
+  },
+  "G273": {
+   "name": "Demanding Jews condemn Israel or Zionism",
+   "hypothesis": "",
+   "ok": false,
+   "why": "Demanding that Jews condemn Israel and demanding that they condemn Zionism have different objects. Covering both would need 'or'.",
+   "claims": [
+    "66-1",
+    "66-2"
+   ],
+   "own": 0.0
+  },
+  "G274": {
+   "name": "Antisemitic rhetoric toward Jews and non-Jews",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims name two different targets, Jewish individuals and non-Jewish individuals along with their property. They define the behavior only through the verdict 'antisemitism'. One hypothesis would need to join the targets or leave them vague.",
+   "claims": [
+    "1-1",
+    "1-2"
+   ],
+   "own": 0.0
+  },
+  "G275": {
+   "name": "Essentializing and generalizing about a population",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims describe two different behaviors: treating a trait as inherent, and making sweeping negative generalizations. Both concern 'a given population' rather than a concrete target.",
+   "claims": [
+    "49-1",
+    "49-2"
+   ],
+   "own": 0.0
+  },
+  "G276": {
+   "name": "Excessive or contentious criticism",
+   "hypothesis": "",
+   "ok": false,
+   "why": "Neither claim names a concrete target. Criticism seen as excessive and criticism seen as contentious are different qualities, so one hypothesis would be vague or double-barreled.",
+   "claims": [
+    "81-1",
+    "81-2"
+   ],
+   "own": 0.0
+  },
+  "G277": {
+   "name": "Singling out Israel",
+   "hypothesis": "singling out Israel for different treatment than other countries",
+   "ok": false,
+   "why": "Rule 6: Giving Israel more attention is not the same behavior as treating it differently.; Breaks Rule 6 because claim 46-1 is about paying disproportionate attention to Israel rather than different treatment.",
+   "claims": [
+    "46-1",
+    "46-2"
+   ],
+   "own": 0.0
+  },
+  "G278": {
+   "name": "Linking Jews to evil",
+   "hypothesis": "",
+   "ok": false,
+   "why": "The claims state three distinct beliefs: Jews linked to evil in general, Jews as a state within a state, and Jews spreading disease. A single hypothesis would be too vague or double-barreled.",
+   "claims": [
+    "51-1",
+    "53-4",
+    "53-5"
+   ],
+   "own": 0.0
+  },
+  "G279": {
+   "name": "Negative stereotypes about Jews",
+   "hypothesis": "attributing negative character traits to Jews as a group",
+   "ok": false,
+   "why": "Rule 6: claim 5-5 is about employing sinister stereotypes in general, not only about attributing negative character traits, so not every claim fits this behavior.; Rule 6: A sinister stereotype need not attribute a negative character trait.",
+   "claims": [
+    "5-5",
+    "5-6"
+   ],
+   "own": 0.0
+  },
+  "G280": {
+   "name": "Criticizing Israel's influence on events",
+   "hypothesis": "criticizing how Israel as a state influences world events",
+   "ok": true,
+   "why": "Rule 6: Both claims specify evidence-based criticism, but the hypothesis covers criticism without that restriction.",
+   "claims": [
+    "74-6",
+    "74-7"
+   ],
+   "own": 0.75
+  }
+ },
+ "orphans": [
+  "75-1",
+  "70-3",
+  "65-2",
+  "9-4",
+  "4-2",
+  "73-1",
+  "73-2",
+  "21-3",
+  "48-1",
+  "56-3"
+ ]
+}

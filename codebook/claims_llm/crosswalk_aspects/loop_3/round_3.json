@@ -1,0 +1,736 @@
+{
+ "row": {
+  "round": 3,
+  "groups": 50,
+  "orphans": 11,
+  "mean_own": 0.812,
+  "below_low": 139,
+  "failed": 25,
+  "moved": 140,
+  "new_groups": 12,
+  "merges": 1,
+  "splits": 0,
+  "calls": 74,
+  "reused": 0,
+  "invalid": 1,
+  "tokens": {
+   "opus": [
+    87731,
+    21317
+   ],
+   "sol": [
+    21818,
+    5403
+   ],
+   "gemini": [
+    23433,
+    6881
+   ]
+  }
+ },
+ "groups": {
+  "G21": [
+   "2-1",
+   "22-1",
+   "22-2",
+   "22-3",
+   "22-4"
+  ],
+  "G47": [
+   "7-11",
+   "60-2",
+   "53-2",
+   "60-1"
+  ],
+  "G53": [
+   "27-1",
+   "27-2",
+   "27-4",
+   "27-3"
+  ],
+  "G56": [
+   "5-6",
+   "56-2",
+   "56-3"
+  ],
+  "G58": [
+   "56-1",
+   "57-3"
+  ],
+  "G60": [
+   "11-1",
+   "67-1",
+   "30-2"
+  ],
+  "G61": [
+   "11-2",
+   "30-1"
+  ],
+  "G62": [
+   "13-1",
+   "13-2",
+   "37-1",
+   "81-3"
+  ],
+  "G64": [
+   "16-1",
+   "29-1",
+   "29-3",
+   "32-2",
+   "65-1",
+   "29-2",
+   "32-1",
+   "29-4"
+  ],
+  "G65": [
+   "8-1",
+   "8-2",
+   "8-4",
+   "8-3",
+   "8-5"
+  ],
+  "G70": [
+   "39-1",
+   "40-1",
+   "40-2",
+   "40-3",
+   "40-4"
+  ],
+  "G73": [
+   "71-1",
+   "71-2",
+   "71-3",
+   "71-4",
+   "71-5"
+  ],
+  "G75": [
+   "7-10",
+   "53-3"
+  ],
+  "G77": [
+   "6-9",
+   "6-10",
+   "6-11",
+   "6-12"
+  ],
+  "G81": [
+   "61-3",
+   "61-4",
+   "28-2"
+  ],
+  "G84": [
+   "57-1",
+   "57-2"
+  ],
+  "G87": [
+   "9-2",
+   "63-4",
+   "63-8"
+  ],
+  "G88": [
+   "6-1",
+   "6-2",
+   "6-3",
+   "6-4"
+  ],
+  "G90": [
+   "68-1",
+   "68-2"
+  ],
+  "G91": [
+   "68-3",
+   "68-4"
+  ],
+  "G92": [
+   "61-1",
+   "61-2"
+  ],
+  "G94": [
+   "7-2",
+   "7-6",
+   "7-4",
+   "7-12",
+   "7-13",
+   "7-8"
+  ],
+  "G98": [
+   "45-5",
+   "45-7"
+  ],
+  "G99": [
+   "45-6",
+   "45-8"
+  ],
+  "G107": [
+   "21-1",
+   "20-1",
+   "7-7",
+   "5-5",
+   "51-1",
+   "7-3",
+   "7-5"
+  ],
+  "G117": [
+   "42-1",
+   "42-2",
+   "42-3",
+   "70-2",
+   "45-2",
+   "45-4"
+  ],
+  "G118": [
+   "38-1",
+   "70-1"
+  ],
+  "G119": [
+   "45-1",
+   "45-3",
+   "42-4",
+   "42-5",
+   "42-6"
+  ],
+  "G121": [
+   "14-1",
+   "14-3",
+   "14-5",
+   "14-7",
+   "26-5",
+   "26-6",
+   "26-7",
+   "26-8",
+   "26-13",
+   "26-14",
+   "26-15",
+   "26-16",
+   "26-21",
+   "26-22",
+   "26-23",
+   "26-24",
+   "64-1",
+   "64-2",
+   "64-3"
+  ],
+  "G122": [
+   "14-2",
+   "14-4",
+   "14-6",
+   "14-8"
+  ],
+  "G123": [
+   "12-1",
+   "35-2"
+  ],
+  "G124": [
+   "35-1",
+   "36-1"
+  ],
+  "G125": [
+   "0-1",
+   "21-3",
+   "48-5",
+   "34-1"
+  ],
+  "G126": [
+   "21-2",
+   "20-2",
+   "48-3"
+  ],
+  "G127": [
+   "31-1",
+   "31-2"
+  ],
+  "G128": [
+   "31-3",
+   "31-4"
+  ],
+  "G129": [
+   "38-4",
+   "38-5",
+   "79-1"
+  ],
+  "G130": [
+   "78-1",
+   "78-2",
+   "78-3"
+  ],
+  "G131": [
+   "4-1",
+   "28-1",
+   "28-4",
+   "52-1"
+  ],
+  "G132": [
+   "7-9",
+   "53-1"
+  ],
+  "G133": [
+   "9-1",
+   "9-4",
+   "63-1",
+   "63-5"
+  ],
+  "G134": [
+   "9-3",
+   "63-2",
+   "63-3",
+   "63-6",
+   "63-7"
+  ],
+  "G135": [
+   "10-1",
+   "10-2"
+  ],
+  "G136": [
+   "10-3",
+   "10-4"
+  ],
+  "G137": [
+   "26-1",
+   "26-2",
+   "26-3",
+   "26-4",
+   "26-9",
+   "26-10",
+   "26-11",
+   "26-12",
+   "26-17",
+   "26-18",
+   "26-19",
+   "26-20"
+  ],
+  "G138": [
+   "1-3",
+   "1-4",
+   "48-2",
+   "48-4",
+   "48-6"
+  ],
+  "G139": [
+   "66-1",
+   "66-2"
+  ],
+  "G140": [
+   "28-3",
+   "28-6",
+   "28-5"
+  ],
+  "G141": [
+   "69-1",
+   "69-2"
+  ],
+  "G142": [
+   "15-1",
+   "77-1",
+   "77-2"
+  ],
+  "G143": [
+   "3-1",
+   "38-2",
+   "38-3",
+   "41-1",
+   "41-2",
+   "41-3",
+   "41-4",
+   "72-1",
+   "73-1",
+   "73-2",
+   "74-1",
+   "74-2",
+   "74-3",
+   "74-4",
+   "74-5",
+   "74-6",
+   "74-7",
+   "81-1",
+   "81-2"
+  ],
+  "G144": [
+   "46-1",
+   "46-2"
+  ],
+  "G145": [
+   "49-1",
+   "49-2"
+  ],
+  "G146": [
+   "36-2",
+   "36-3"
+  ]
+ },
+ "orphans": [
+  "1-2",
+  "1-1",
+  "75-1",
+  "4-2",
+  "70-3",
+  "65-2",
+  "48-1",
+  "7-1",
+  "34-2",
+  "53-5",
+  "53-4"
+ ],
+ "hyp": {
+  "G21": {
+   "name": "Targeting Israel as the Jewish collective",
+   "hypothesis": "attacking Israel as the embodiment of the Jewish people",
+   "ok": true,
+   "why": "Rule 6: Several claims describe Israel as attracting or receiving antisemitic behavior without specifying an attack on it as the embodiment of the Jewish people."
+  },
+  "G47": {
+   "name": "Jews controlling finance",
+   "hypothesis": "Jews controlling the financial system",
+   "ok": true,
+   "why": "Rule 6: Control of the economy as a whole is broader than control of the financial system."
+  },
+  "G53": {
+   "name": "Israel in Jewish world conspiracy",
+   "hypothesis": "Israel being part of a world conspiracy of Jewish control",
+   "ok": true,
+   "why": ""
+  },
+  "G56": {
+   "name": "Negative character traits of Jews",
+   "hypothesis": "Jews having inherently negative character traits",
+   "ok": true,
+   "why": "Rule 6: The general claim about using negative character traits does not specify that Jews inherently have those traits."
+  },
+  "G58": {
+   "name": "Jews associated with wealth",
+   "hypothesis": "Jews being wealthy",
+   "ok": true,
+   "why": "Rule 6: Associating Jews with wealth in caricatures is not the same as asserting that all Jews are wealthy."
+  },
+  "G60": {
+   "name": "Jews' loyalty to Israel",
+   "hypothesis": "Jews being more loyal to Israel than to their own countries",
+   "ok": true,
+   "why": "Rule 6: Claiming Jews cannot set aside loyalty to Israel does not necessarily claim that this loyalty outweighs loyalty to their own countries."
+  },
+  "G61": {
+   "name": "Jews' loyalty to world Jewry",
+   "hypothesis": "Jews being more loyal to the Jewish people than to their own countries",
+   "ok": true,
+   "why": "Rule 6: Claiming Jews cannot set aside loyalty to the Jewish people does not necessarily claim that this loyalty outweighs loyalty to their own countries."
+  },
+  "G62": {
+   "name": "Different standards for Israel",
+   "hypothesis": "holding Israel to standards not applied to other countries",
+   "ok": true,
+   "why": "Rule 6: The Nexus claim requires that Israel be singled out solely because it is a Jewish state; the hypothesis does not capture that condition."
+  },
+  "G64": {
+   "name": "Blaming Jews for Israel's actions",
+   "hypothesis": "blaming Jews for the actions of the State of Israel",
+   "ok": true,
+   "why": "Rule 6: Some claims concern assigning guilt to Jewish institutions for imagined wrongdoing by Israel, not blaming Jews for actions Israel took."
+  },
+  "G65": {
+   "name": "Blaming all Jews for others' acts",
+   "hypothesis": "blaming all Jews for wrongdoing committed by other people",
+   "ok": true,
+   "why": "Rule 6: The hypothesis describes wrongdoing that occurred, but some claims concern imagined wrongdoing."
+  },
+  "G70": {
+   "name": "Antisemitism accusations to silence Israel critics",
+   "hypothesis": "using accusations of antisemitism to suppress criticism of Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G73": {
+   "name": "Equality between river and sea",
+   "hypothesis": "supporting full equality for everyone living between the river and the sea",
+   "ok": true,
+   "why": ""
+  },
+  "G75": {
+   "name": "Jews controlling the media",
+   "hypothesis": "Jews controlling the media",
+   "ok": true,
+   "why": ""
+  },
+  "G77": {
+   "name": "Justifying violence against Jews on extremist grounds",
+   "hypothesis": "justifying violence against Jews in the name of extremist beliefs",
+   "ok": true,
+   "why": ""
+  },
+  "G81": {
+   "name": "Exaggerating Israel's influence",
+   "hypothesis": "grossly exaggerating Israel's influence",
+   "ok": true,
+   "why": ""
+  },
+  "G84": {
+   "name": "Grotesque caricatures of Jews",
+   "hypothesis": "caricaturing Jews with grotesque physical features",
+   "ok": true,
+   "why": "Rule 6: The big-nose claim names a specific feature without saying it is grotesque."
+  },
+  "G87": {
+   "name": "Understating the Holocaust death toll",
+   "hypothesis": "claiming the Holocaust killed far fewer Jews than it did",
+   "ok": true,
+   "why": "Rule 6: Claim 9-2 covers denial of the Holocaust's scope generally, not just understating the Jewish death toll."
+  },
+  "G88": {
+   "name": "Calling for violence against Jews",
+   "hypothesis": "calling for violence against Jews in the name of an extremist belief",
+   "ok": true,
+   "why": ""
+  },
+  "G90": {
+   "name": "Denying Israeli Jews' right to exist",
+   "hypothesis": "denying the right of Jews in Israel to exist as Jews",
+   "ok": true,
+   "why": "Rule 6: The hypothesis omits the qualification that the right is grounded in the principle of equality."
+  },
+  "G91": {
+   "name": "Denying Israeli Jews' right to flourish",
+   "hypothesis": "denying the right of Jews in Israel to flourish as Jews",
+   "ok": true,
+   "why": "Rule 6: The hypothesis omits the qualification that the right is grounded in the principle of equality."
+  },
+  "G92": {
+   "name": "Portraying Israel as ultimate evil",
+   "hypothesis": "Israel being the ultimate evil",
+   "ok": true,
+   "why": "Rule 6: The claims concern portraying Israel as the ultimate evil as a way of targeting Jews indirectly, not merely expressing that Israel is the ultimate evil."
+  },
+  "G94": {
+   "name": "Claims of Jewish collective power",
+   "hypothesis": "Jews collectively holding power over society",
+   "ok": true,
+   "why": "Rule 6: The claims concern making specific kinds of allegations about Jewish collective power, not simply expressing a belief that Jews hold power over society."
+  },
+  "G98": {
+   "name": "Israel views shaped by harm from its creation",
+   "hypothesis": "an attitude toward Israel shaped by harm suffered from Israel's creation",
+   "ok": true,
+   "why": ""
+  },
+  "G99": {
+   "name": "Zionism views shaped by harm from Israel's creation",
+   "hypothesis": "an attitude toward Zionism shaped by harm suffered from Israel's creation",
+   "ok": true,
+   "why": ""
+  },
+  "G107": {
+   "name": "Negative beliefs about Jews",
+   "hypothesis": "negative beliefs about Jews",
+   "ok": true,
+   "why": ""
+  },
+  "G117": {
+   "name": "Opposing Zionism",
+   "hypothesis": "opposing Zionism",
+   "ok": true,
+   "why": ""
+  },
+  "G118": {
+   "name": "Criticizing Zionism",
+   "hypothesis": "criticizing Zionism",
+   "ok": true,
+   "why": ""
+  },
+  "G119": {
+   "name": "Opposing Israel",
+   "hypothesis": "opposing the State of Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G121": {
+   "name": "Classic accusations against Jews applied to Israel",
+   "hypothesis": "applying old accusations against Jews to the State of Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G122": {
+   "name": "Classic accusations against Jews applied to Israelis",
+   "hypothesis": "applying old accusations against Jews to Israelis",
+   "ok": true,
+   "why": ""
+  },
+  "G123": {
+   "name": "Denying Jewish self-determination",
+   "hypothesis": "denying Jews the right to self-determination",
+   "ok": true,
+   "why": ""
+  },
+  "G124": {
+   "name": "Denying Jewish peoplehood",
+   "hypothesis": "denying Jews the right to define themselves as a people",
+   "ok": true,
+   "why": ""
+  },
+  "G125": {
+   "name": "hostility toward Jews",
+   "hypothesis": "hostility toward Jews",
+   "ok": true,
+   "why": ""
+  },
+  "G126": {
+   "name": "negative attitudes toward Jews",
+   "hypothesis": "negative attitudes toward Jews",
+   "ok": true,
+   "why": ""
+  },
+  "G127": {
+   "name": "Denigrating Jewish identity over Israel views",
+   "hypothesis": "denigrating the Jewish identity of Jews over their views on Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G128": {
+   "name": "Denying Jewish identity over Israel views",
+   "hypothesis": "denying the Jewish identity of Jews over their views on Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G129": {
+   "name": "Nonviolent action against Israel",
+   "hypothesis": "taking nonviolent political action against Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G130": {
+   "name": "Economic protest against states",
+   "hypothesis": "using nonviolent economic pressure against a state as political protest",
+   "ok": true,
+   "why": ""
+  },
+  "G131": {
+   "name": "hidden Jewish conspiracy harming others",
+   "hypothesis": "a hidden Jewish conspiracy causing harm to the rest of humanity",
+   "ok": true,
+   "why": ""
+  },
+  "G132": {
+   "name": "collective Jewish secret control",
+   "hypothesis": "Jews as a collective secretly controlling world affairs",
+   "ok": true,
+   "why": ""
+  },
+  "G133": {
+   "name": "Denying the deliberate Nazi genocide",
+   "hypothesis": "denying that the Nazis deliberately murdered the Jews during World War II",
+   "ok": true,
+   "why": ""
+  },
+  "G134": {
+   "name": "Denying the killing facilities",
+   "hypothesis": "denying that Nazi death camps with gas chambers existed",
+   "ok": true,
+   "why": ""
+  },
+  "G135": {
+   "name": "Holocaust invention/exaggeration accusation",
+   "hypothesis": "accusing Jews of inventing or exaggerating the Holocaust",
+   "ok": true,
+   "why": ""
+  },
+  "G136": {
+   "name": "Israel Holocaust accusation",
+   "hypothesis": "accusing Israel of inventing the Holocaust",
+   "ok": true,
+   "why": ""
+  },
+  "G137": {
+   "name": "Zionism myths from antisemitic tropes",
+   "hypothesis": "portraying Zionism with traditional antisemitic tropes",
+   "ok": true,
+   "why": ""
+  },
+  "G138": {
+   "name": "Hostility to Jewish institutions",
+   "hypothesis": "targeting Jewish institutions for being Jewish",
+   "ok": true,
+   "why": ""
+  },
+  "G139": {
+   "name": "Demanding Jews condemn Israel",
+   "hypothesis": "requiring Jews to publicly condemn Israel",
+   "ok": true,
+   "why": ""
+  },
+  "G140": {
+   "name": "Blaming Zionism/Israel for world ills",
+   "hypothesis": "blaming Zionism for suffering around the world",
+   "ok": true,
+   "why": ""
+  },
+  "G141": {
+   "name": "Supporting Palestinian rights",
+   "hypothesis": "supporting Palestinian demands for rights under international law",
+   "ok": true,
+   "why": ""
+  },
+  "G142": {
+   "name": "Comparing Israel to historical cases",
+   "hypothesis": "comparing Israel to other historical regimes",
+   "ok": true,
+   "why": ""
+  },
+  "G143": {
+   "name": "Criticism of Israel",
+   "hypothesis": "criticizing Israel's policies",
+   "ok": true,
+   "why": ""
+  },
+  "G144": {
+   "name": "Singling out Israel",
+   "hypothesis": "treating Israel differently than other countries",
+   "ok": true,
+   "why": ""
+  },
+  "G145": {
+   "name": "Racist generalizations",
+   "hypothesis": "making negative generalizations about a population",
+   "ok": true,
+   "why": ""
+  },
+  "G146": {
+   "name": "Denying Jews rights",
+   "hypothesis": "denying Jews their rights",
+   "ok": true,
+   "why": ""
+  }
+ },
+ "stale": [
+  "G107",
+  "G117",
+  "G118",
+  "G119",
+  "G121",
+  "G122",
+  "G123",
+  "G124",
+  "G125",
+  "G126",
+  "G127",
+  "G128",
+  "G129",
+  "G130",
+  "G131",
+  "G132",
+  "G133",
+  "G134",
+  "G135",
+  "G136",
+  "G137",
+  "G138",
+  "G139",
+  "G140",
+  "G141",
+  "G142",
+  "G143",
+  "G144",
+  "G145",
+  "G146",
+  "G62",
+  "G81"
+ ],
+ "failed": [],
+ "next_id": 147,
+ "done": false
+}

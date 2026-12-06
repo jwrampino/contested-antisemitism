@@ -35,9 +35,9 @@ claim_id,sid,doc,claim,polarity,size,n_defs,cluster
 64-2,64,jda,Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,1,2,2,C12
 81-2,81,jda,"Criticism that some may see as contentious is not, in and of itself, antisemitic.",-1,2,2,C13
 38-1,38,nexus,"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.",-1,2,2,C13
-72-1,72,jda,Evidence-based criticism of Israel as a state.,1,2,2,C14
-40-3,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel militates against constructive dialogue among people with differing opinions.,1,2,2,C14
-70-2,70,jda,Opposing Zionism as a form of nationalism.,1,2,2,C15
+72-1,72,jda,Evidence-based criticism of Israel as a state.,-1,2,2,C14
+40-3,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel militates against constructive dialogue among people with differing opinions.,-1,2,2,C14
+70-2,70,jda,Opposing Zionism as a form of nationalism.,-1,2,2,C15
 45-2,45,nexus,"Opposing the principle of nationalism, as a motivation or attitude toward Zionism, does not necessarily constitute antisemitic behavior.",-1,2,2,C15
 1-1,1,ihra,Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.,1,1,1,unlinked
 1-2,1,ihra,Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.,1,1,1,unlinked
@@ -110,11 +110,11 @@ claim_id,sid,doc,claim,polarity,size,n_defs,cluster
 61-2,61,jda,"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.",1,1,1,unlinked
 61-3,61,jda,"Similarly, grossly exaggerating Israel's actual influence can be a coded way of racializing Jews.",1,1,1,unlinked
 61-4,61,jda,"Similarly, grossly exaggerating Israel's actual influence can be a coded way of stigmatizing Jews.",1,1,1,unlinked
-63-1,63,jda,Denying the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,-1,1,1,unlinked
+63-1,63,jda,Denying the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,1,1,1,unlinked
 63-2,63,jda,Denying the Holocaust by claiming that there were no extermination camps is antisemitic.,1,1,1,unlinked
 63-3,63,jda,Denying the Holocaust by claiming that there were no gas chambers is antisemitic.,1,1,1,unlinked
 63-4,63,jda,Denying the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.,1,1,1,unlinked
-63-5,63,jda,Minimizing the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,-1,1,1,unlinked
+63-5,63,jda,Minimizing the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,1,1,1,unlinked
 63-6,63,jda,Minimizing the Holocaust by claiming that there were no extermination camps is antisemitic.,1,1,1,unlinked
 63-7,63,jda,Minimizing the Holocaust by claiming that there were no gas chambers is antisemitic.,1,1,1,unlinked
 63-8,63,jda,Minimizing the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.,1,1,1,unlinked
@@ -125,30 +125,30 @@ claim_id,sid,doc,claim,polarity,size,n_defs,cluster
 68-2,68,jda,"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.",1,1,1,unlinked
 68-3,68,jda,"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.",1,1,1,unlinked
 68-4,68,jda,"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.",1,1,1,unlinked
-69-1,69,jda,"Supporting the Palestinian demand for justice, as encapsulated in international law.",1,1,1,unlinked
-69-2,69,jda,"Supporting the Palestinian demand for the full grant of the Palestinians' political, national, civil, and human rights, as encapsulated in international law.",1,1,1,unlinked
-70-1,70,jda,Criticizing Zionism as a form of nationalism.,1,1,1,unlinked
-70-3,70,jda,Arguing for a variety of constitutional arrangements for Jews and Palestinians in the area between the Jordan River and the Mediterranean.,1,1,1,unlinked
+69-1,69,jda,"Supporting the Palestinian demand for justice, as encapsulated in international law.",-1,1,1,unlinked
+69-2,69,jda,"Supporting the Palestinian demand for the full grant of the Palestinians' political, national, civil, and human rights, as encapsulated in international law.",-1,1,1,unlinked
+70-1,70,jda,Criticizing Zionism as a form of nationalism.,-1,1,1,unlinked
+70-3,70,jda,Arguing for a variety of constitutional arrangements for Jews and Palestinians in the area between the Jordan River and the Mediterranean.,-1,1,1,unlinked
 71-1,71,jda,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in two states.",-1,1,1,unlinked
 71-2,71,jda,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a binational state.",-1,1,1,unlinked
 71-3,71,jda,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a unitary democratic state.",-1,1,1,unlinked
 71-4,71,jda,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a federal state.",-1,1,1,unlinked
 71-5,71,jda,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in whatever form.",-1,1,1,unlinked
-73-1,73,jda,Evidence-based criticism of Israel as a state includes Israel's institutions.,1,1,1,unlinked
-73-2,73,jda,Evidence-based criticism of Israel as a state includes Israel's founding principles.,1,1,1,unlinked
-74-1,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's policies, domestic.",1,1,1,unlinked
-74-2,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's policies, abroad.",1,1,1,unlinked
-74-3,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's practices, domestic.",1,1,1,unlinked
-74-4,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's practices, abroad.",1,1,1,unlinked
-74-5,74,jda,Evidence-based criticism of Israel as a state also includes the conduct of Israel in the West Bank and Gaza.,1,1,1,unlinked
-74-6,74,jda,Evidence-based criticism of Israel as a state also includes the role Israel plays in the region.,1,1,1,unlinked
-74-7,74,jda,"Evidence-based criticism of Israel as a state also includes any other way in which, as a state, Israel influences events in the world.",1,1,1,unlinked
+73-1,73,jda,Evidence-based criticism of Israel as a state includes Israel's institutions.,-1,1,1,unlinked
+73-2,73,jda,Evidence-based criticism of Israel as a state includes Israel's founding principles.,-1,1,1,unlinked
+74-1,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's policies, domestic.",-1,1,1,unlinked
+74-2,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's policies, abroad.",-1,1,1,unlinked
+74-3,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's practices, domestic.",-1,1,1,unlinked
+74-4,74,jda,"Evidence-based criticism of Israel as a state also includes Israel's practices, abroad.",-1,1,1,unlinked
+74-5,74,jda,Evidence-based criticism of Israel as a state also includes the conduct of Israel in the West Bank and Gaza.,-1,1,1,unlinked
+74-6,74,jda,Evidence-based criticism of Israel as a state also includes the role Israel plays in the region.,-1,1,1,unlinked
+74-7,74,jda,"Evidence-based criticism of Israel as a state also includes any other way in which, as a state, Israel influences events in the world.",-1,1,1,unlinked
 75-1,75,jda,It is not antisemitic to point out systematic racial discrimination.,-1,1,1,unlinked
 77-1,77,jda,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.",-1,1,1,unlinked
 77-2,77,jda,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.",-1,1,1,unlinked
-78-1,78,jda,"Boycott are commonplace, non-violent forms of political protest against states.",1,1,1,unlinked
-78-2,78,jda,"Divestment are commonplace, non-violent forms of political protest against states.",1,1,1,unlinked
-78-3,78,jda,"Sanctions are commonplace, non-violent forms of political protest against states.",1,1,1,unlinked
+78-1,78,jda,"Boycott are commonplace, non-violent forms of political protest against states.",-1,1,1,unlinked
+78-2,78,jda,"Divestment are commonplace, non-violent forms of political protest against states.",-1,1,1,unlinked
+78-3,78,jda,"Sanctions are commonplace, non-violent forms of political protest against states.",-1,1,1,unlinked
 81-1,81,jda,"Criticism that some may see as excessive is not, in and of itself, antisemitic.",-1,1,1,unlinked
 20-1,20,nexus,Antisemitism consists of anti-Jewish beliefs.,1,1,1,unlinked
 20-2,20,nexus,Antisemitism consists of anti-Jewish attitudes.,1,1,1,unlinked
@@ -207,10 +207,10 @@ claim_id,sid,doc,claim,polarity,size,n_defs,cluster
 38-3,38,nexus,"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.",-1,1,1,unlinked
 38-4,38,nexus,"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.",-1,1,1,unlinked
 38-5,38,nexus,"As a general rule, nonviolent political action directed at Israel's policies should not, as such, be deemed antisemitic.",-1,1,1,unlinked
-39-1,39,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.,1,1,1,unlinked
-40-1,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel distracts attention from bona fide antisemitism.,1,1,1,unlinked
-40-2,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel infringes on the principle of freedom of expression.,1,1,1,unlinked
-40-4,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel militates against constructive debate among people with differing opinions.,1,1,1,unlinked
+39-1,39,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.,-1,1,1,unlinked
+40-1,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel distracts attention from bona fide antisemitism.,-1,1,1,unlinked
+40-2,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel infringes on the principle of freedom of expression.,-1,1,1,unlinked
+40-4,40,nexus,Using accusations of antisemitism as a tool to suppress criticism of Israel militates against constructive debate among people with differing opinions.,-1,1,1,unlinked
 41-1,41,nexus,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.",-1,1,1,unlinked
 41-2,41,nexus,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.",-1,1,1,unlinked
 41-3,41,nexus,"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.",-1,1,1,unlinked

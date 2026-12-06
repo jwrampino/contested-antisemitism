@@ -1,0 +1,738 @@
+{
+ "row": {
+  "round": 6,
+  "groups": 53,
+  "orphans": 5,
+  "mean_own": 0.836,
+  "below_low": 98,
+  "failed": 17,
+  "moved": 101,
+  "new_groups": 4,
+  "merges": 0,
+  "splits": 0,
+  "calls": 79,
+  "reused": 0,
+  "invalid": 0,
+  "tokens": {
+   "opus": [
+    75564,
+    20304
+   ],
+   "sol": [
+    27072,
+    5491
+   ],
+   "gemini": [
+    29064,
+    6494
+   ]
+  }
+ },
+ "groups": {
+  "G57": [
+   "4-1",
+   "52-1",
+   "28-4",
+   "28-1",
+   "7-9"
+  ],
+  "G58": [
+   "56-1",
+   "57-3"
+  ],
+  "G65": [
+   "31-1",
+   "31-3",
+   "31-4",
+   "31-2"
+  ],
+  "G67": [
+   "69-1",
+   "69-2"
+  ],
+  "G75": [
+   "9-1",
+   "9-2",
+   "9-3",
+   "9-4",
+   "63-1",
+   "63-2",
+   "63-3",
+   "63-4",
+   "63-5",
+   "63-6",
+   "63-7",
+   "63-8",
+   "10-2",
+   "10-3",
+   "10-4",
+   "10-1"
+  ],
+  "G89": [
+   "14-2",
+   "14-4",
+   "14-6",
+   "14-8"
+  ],
+  "G91": [
+   "27-1",
+   "27-2",
+   "27-3",
+   "27-4"
+  ],
+  "G101": [
+   "45-1",
+   "45-3"
+  ],
+  "G110": [
+   "45-5",
+   "45-7"
+  ],
+  "G111": [
+   "45-6",
+   "45-8"
+  ],
+  "G116": [
+   "6-1",
+   "6-3"
+  ],
+  "G117": [
+   "6-2",
+   "6-4"
+  ],
+  "G118": [
+   "6-9",
+   "6-11"
+  ],
+  "G119": [
+   "6-10",
+   "6-12"
+  ],
+  "G126": [
+   "14-1",
+   "14-3",
+   "14-5",
+   "14-7",
+   "64-1",
+   "64-2",
+   "64-3"
+  ],
+  "G134": [
+   "28-3",
+   "28-6"
+  ],
+  "G135": [
+   "28-5",
+   "28-2"
+  ],
+  "G145": [
+   "7-1",
+   "7-2"
+  ],
+  "G148": [
+   "26-1",
+   "26-9",
+   "26-17"
+  ],
+  "G149": [
+   "26-2",
+   "26-10",
+   "26-18"
+  ],
+  "G150": [
+   "26-3",
+   "26-11",
+   "26-19"
+  ],
+  "G151": [
+   "26-4",
+   "26-12",
+   "26-20"
+  ],
+  "G152": [
+   "13-1",
+   "13-2",
+   "81-3",
+   "37-1"
+  ],
+  "G153": [
+   "46-1",
+   "46-2"
+  ],
+  "G158": [
+   "73-1",
+   "74-1",
+   "74-2",
+   "74-3",
+   "74-5",
+   "74-6",
+   "73-2",
+   "41-3",
+   "81-2",
+   "41-1",
+   "74-7",
+   "38-2",
+   "81-1",
+   "75-1",
+   "74-4",
+   "72-1",
+   "41-2",
+   "41-4"
+  ],
+  "G168": [
+   "26-6",
+   "26-14",
+   "26-22"
+  ],
+  "G169": [
+   "26-8",
+   "26-16",
+   "26-24"
+  ],
+  "G170": [
+   "26-5",
+   "26-13",
+   "26-21"
+  ],
+  "G171": [
+   "26-7",
+   "26-15",
+   "26-23"
+  ],
+  "G172": [
+   "38-4",
+   "38-5",
+   "79-1",
+   "78-2",
+   "78-3",
+   "78-1"
+  ],
+  "G174": [
+   "7-5",
+   "7-6",
+   "51-1",
+   "53-5",
+   "53-4",
+   "61-2",
+   "7-3"
+  ],
+  "G176": [
+   "0-1",
+   "21-3",
+   "48-5",
+   "34-2",
+   "34-1"
+  ],
+  "G180": [
+   "20-1",
+   "20-2",
+   "21-1",
+   "21-2",
+   "48-3",
+   "48-1"
+  ],
+  "G184": [
+   "61-3",
+   "61-4"
+  ],
+  "G186": [
+   "42-5",
+   "42-6",
+   "42-4",
+   "38-3"
+  ],
+  "G187": [
+   "71-1",
+   "71-2",
+   "71-3",
+   "71-4",
+   "71-5",
+   "70-3"
+  ],
+  "G190": [
+   "45-2",
+   "45-4",
+   "70-2"
+  ],
+  "G191": [
+   "38-1",
+   "70-1",
+   "42-2",
+   "42-1",
+   "42-3"
+  ],
+  "G192": [
+   "8-1",
+   "8-2",
+   "8-3",
+   "8-4",
+   "8-5",
+   "4-2"
+  ],
+  "G193": [
+   "16-1",
+   "32-1",
+   "32-2",
+   "65-1"
+  ],
+  "G194": [
+   "29-1",
+   "29-2",
+   "29-3",
+   "29-4",
+   "66-1",
+   "65-2"
+  ],
+  "G195": [
+   "12-1",
+   "35-1",
+   "35-2",
+   "36-1",
+   "68-1",
+   "68-3"
+  ],
+  "G196": [
+   "36-2",
+   "36-3",
+   "68-2",
+   "68-4"
+  ],
+  "G197": [
+   "1-3",
+   "1-4",
+   "1-1"
+  ],
+  "G198": [
+   "48-6",
+   "48-4",
+   "48-2"
+  ],
+  "G199": [
+   "7-7",
+   "5-6",
+   "5-5",
+   "56-3",
+   "49-2",
+   "7-8",
+   "11-2",
+   "57-2"
+  ],
+  "G200": [
+   "49-1",
+   "56-2",
+   "30-1"
+  ],
+  "G201": [
+   "7-10",
+   "53-3"
+  ],
+  "G202": [
+   "7-12",
+   "53-1"
+  ],
+  "G203": [
+   "7-11",
+   "53-2"
+  ],
+  "G204": [
+   "60-1",
+   "60-2"
+  ],
+  "G205": [
+   "11-1",
+   "30-2",
+   "67-1"
+  ],
+  "G206": [
+   "7-4",
+   "7-13"
+  ],
+  "G207": [
+   "3-1",
+   "77-1",
+   "77-2"
+  ],
+  "G208": [
+   "2-1",
+   "22-1",
+   "22-2",
+   "22-3",
+   "22-4"
+  ]
+ },
+ "orphans": [
+  "1-2",
+  "66-2",
+  "57-1",
+  "15-1",
+  "61-1",
+  "39-1",
+  "40-1",
+  "40-2",
+  "40-3",
+  "40-4"
+ ],
+ "hyp": {
+  "G57": {
+   "name": "Jewish conspiracy to cause harm",
+   "hypothesis": "Portraying Jews as secretly conspiring to harm others is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G58": {
+   "name": "Stereotyping Jews as wealthy",
+   "hypothesis": "Stereotyping Jews as wealthy is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G65": {
+   "name": "Disparaging Jewish identity over Israel views",
+   "hypothesis": "Disparaging a Jew's Jewish identity over their views on Israel is antisemitic.",
+   "ok": true,
+   "why": "Claims 31-3 and 31-4 are about denying a Jew's Jewish identity rather than disparaging it, so they do not strictly entail the hypothesis."
+  },
+  "G67": {
+   "name": "Supporting Palestinian rights",
+   "hypothesis": "Supporting Palestinian rights under international law is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G75": {
+   "name": "Holocaust denial and distortion",
+   "hypothesis": "Distorting the historical reality of the Holocaust is antisemitic.",
+   "ok": true,
+   "why": "The claims identify particular forms of denial, minimization, and accusation as antisemitic, but the hypothesis generalizes to any historical distortion, including errors that do not amount to denial or minimization."
+  },
+  "G89": {
+   "name": "Classic antisemitic tropes about Israelis",
+   "hypothesis": "Using classic antisemitic tropes to characterize Israelis is antisemitic.",
+   "ok": true,
+   "why": "Each claim covers a specific use of symbols or images, not every use of classic antisemitic tropes to characterize Israelis."
+  },
+  "G91": {
+   "name": "Israel in Jewish world conspiracy",
+   "hypothesis": "Portraying Israel as part of a global Jewish conspiracy is antisemitic.",
+   "ok": true,
+   "why": "The hypothesis is simple and natural, but it is broader than the claims. Each claim addresses a specific conspiracy trope about Jewish control of institutions, not every portrayal of Israel as part of a global Jewish conspiracy."
+  },
+  "G101": {
+   "name": "Anti-nationalist opposition to Israel",
+   "hypothesis": "Opposing Israel out of opposition to nationalism is inherently antisemitic.",
+   "ok": true,
+   "why": "Opposition to ethnonationalism does not necessarily amount to opposition to nationalism as a principle."
+  },
+  "G110": {
+   "name": "Adverse experience of Israel's creation shaping attitudes toward Israel",
+   "hypothesis": "Holding an attitude toward Israel shaped by adverse experience of Israel's creation is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G111": {
+   "name": "Adverse experience of Israel's creation shaping attitudes toward Zionism",
+   "hypothesis": "Holding an attitude toward Zionism shaped by adverse experience of Israel's creation is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G116": {
+   "name": "Ideological calls to harm Jews",
+   "hypothesis": "Calling for harm to Jews in the name of a radical ideology is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-1 is narrower than the hypothesis because calling for killing is a specific form of harm and does not entail that calling for any harm is antisemitic."
+  },
+  "G117": {
+   "name": "Religious extremist calls to harm Jews",
+   "hypothesis": "Calling for harm to Jews in the name of an extremist view of religion is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-2 is narrower than the hypothesis because calling for killing is a specific form of harm and does not entail that calling for any harm is antisemitic."
+  },
+  "G118": {
+   "name": "Ideological justification of harming Jews",
+   "hypothesis": "Justifying harm to Jews in the name of a radical ideology is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-9 is narrower than the hypothesis because justifying killing is a specific form of harm and does not entail that justifying any harm is antisemitic."
+  },
+  "G119": {
+   "name": "Religious extremist justification of harming Jews",
+   "hypothesis": "Justifying harm to Jews in the name of an extremist view of religion is antisemitic.",
+   "ok": true,
+   "why": "Claim 6-10 is narrower than the hypothesis because justifying killing is a specific form of harm and does not entail that justifying any harm is antisemitic."
+  },
+  "G126": {
+   "name": "Applying classic antisemitic tropes to Israel",
+   "hypothesis": "Characterizing Israel using classic antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G134": {
+   "name": "Blaming Zionism for global harms",
+   "hypothesis": "Indiscriminately blaming harms around the world on Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G135": {
+   "name": "Blaming Israel for global harms",
+   "hypothesis": "Indiscriminately blaming harms around the world on Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G145": {
+   "name": "Mendacious allegations about Jews",
+   "hypothesis": "Making mendacious allegations about Jews is antisemitic.",
+   "ok": true,
+   "why": "“About Jews” does not preserve the restriction to Jews as such or to claims about their collective power. It can also cover false allegations about individuals who happen to be Jewish."
+  },
+  "G148": {
+   "name": "Zionism views derived from antisemitic accusations",
+   "hypothesis": "Promoting views about Zionism derived from antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views derived from antisemitic accusations."
+  },
+  "G149": {
+   "name": "Zionism views derived from antisemitic tropes",
+   "hypothesis": "Promoting views about Zionism derived from antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views derived from antisemitic tropes."
+  },
+  "G150": {
+   "name": "Zionism views reinforcing antisemitic accusations",
+   "hypothesis": "Promoting views about Zionism that reinforce antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views that reinforce antisemitic accusations."
+  },
+  "G151": {
+   "name": "Zionism views reinforcing antisemitic tropes",
+   "hypothesis": "Promoting views about Zionism that reinforce antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "Each claim concerns a specific kind of content. No individual claim implies the broader rule for all views that reinforce antisemitic tropes."
+  },
+  "G152": {
+   "name": "Applying double standards to Israel",
+   "hypothesis": "Applying double standards to Israel is antisemitic.",
+   "ok": true,
+   "why": "The IHRA and Nexus claims impose conditions the hypothesis drops. The JDA claim concerns criticism perceived as a double standard, so it does not clearly contradict the claim about actually applying one."
+  },
+  "G153": {
+   "name": "Singling out Israel",
+   "hypothesis": "Singling out Israel is antisemitic.",
+   "ok": true,
+   "why": "The claims say that differential attention or treatment is not sufficient proof of antisemitism; they do not say whether singling out Israel is itself antisemitic."
+  },
+  "G158": {
+   "name": "Evidence-based criticism of Israel",
+   "hypothesis": "Evidence-based criticism of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G168": {
+   "name": "Israel views derived from antisemitic tropes",
+   "hypothesis": "Promoting views about Israel derived from antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G169": {
+   "name": "Israel views reinforcing antisemitic tropes",
+   "hypothesis": "Promoting views about Israel that reinforce antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that reinforce' violates the single-clause requirement."
+  },
+  "G170": {
+   "name": "Israel tropes derived from antisemitic accusations",
+   "hypothesis": "Promoting views about Israel that derive from antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that derive' violates the single-clause requirement."
+  },
+  "G171": {
+   "name": "Israel tropes reinforcing antisemitic accusations",
+   "hypothesis": "Promoting views about Israel that reinforce antisemitic accusations is antisemitic.",
+   "ok": true,
+   "why": "The restrictive relative clause beginning with 'that reinforce' violates the single-clause requirement."
+  },
+  "G172": {
+   "name": "Nonviolent political action against Israel",
+   "hypothesis": "Nonviolent political action against Israel is antisemitic.",
+   "ok": true,
+   "why": "The Nexus claims reject the general rule, but the JDA claim addresses only boycott, divestment, and sanctions in themselves, not the broader category."
+  },
+  "G174": {
+   "name": "Demonizing Jews as evil",
+   "hypothesis": "Demonizing Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G176": {
+   "name": "Hostility toward Jews as Jews",
+   "hypothesis": "Hostility toward Jews as Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G180": {
+   "name": "Prejudice against Jews",
+   "hypothesis": "Holding prejudice against Jews as Jews is antisemitic.",
+   "ok": true,
+   "why": "Claims 20-1, 20-2, 21-1, and 21-2 address narrower components such as negative beliefs, attitudes, or feelings, which do not strictly entail the broader hypothesis about holding prejudice against Jews as Jews."
+  },
+  "G184": {
+   "name": "Grossly exaggerating Israel's influence",
+   "hypothesis": "Grossly exaggerating Israel's actual influence is antisemitic.",
+   "ok": true,
+   "why": "The claims say gross exaggeration can serve as coded antisemitism, not that it is inherently antisemitic."
+  },
+  "G186": {
+   "name": "Opposition to Israel",
+   "hypothesis": "Opposing Israel is antisemitic.",
+   "ok": true,
+   "why": "The claims about what opposition does not necessarily lead to do not establish whether opposition itself is antisemitic."
+  },
+  "G187": {
+   "name": "Constitutional arrangements between the river and the sea",
+   "hypothesis": "Advocating constitutional arrangements for all inhabitants between the Jordan River and the Mediterranean Sea is antisemitic.",
+   "ok": true,
+   "why": "The equality claims reject the hypothesis for arrangements that guarantee full equality, but claim 70-3 only names the activity without stating whether it is antisemitic."
+  },
+  "G190": {
+   "name": "Opposing Zionism as nationalism",
+   "hypothesis": "Opposing Zionism as a form of nationalism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G191": {
+   "name": "Criticizing Zionism",
+   "hypothesis": "Criticizing Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G192": {
+   "name": "Collective responsibility for acts of individual Jews, Jewish groups or non-Jews",
+   "hypothesis": "Accusing Jews as a people of being responsible for wrongdoing committed by a single Jewish person, a single Jewish group or non-Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G193": {
+   "name": "Collective guilt of Jews for Israel's actions",
+   "hypothesis": "Holding Jews collectively responsible for the actions of the State of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G194": {
+   "name": "Jewish individuals and institutions held culpable for Israel's wrongdoing",
+   "hypothesis": "Holding Jewish individuals or institutions a priori culpable for Israel's wrongdoing because they are Jewish is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G195": {
+   "name": "Collective self-determination and peoplehood",
+   "hypothesis": "Denying Jews the right to exist collectively as a self-determining people is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G196": {
+   "name": "Individual safety and equal rights",
+   "hypothesis": "Denying individual Jews equal rights to safety and flourishing is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G197": {
+   "name": "Rhetoric targeting Jewish community and religious institutions",
+   "hypothesis": "Antisemitic rhetoric directed at Jewish community or religious institutions is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G198": {
+   "name": "Animus against Jewish institutions as Jewish",
+   "hypothesis": "Animus against Jewish institutions as Jewish is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G199": {
+   "name": "Negative stereotypes and generalizations about Jews",
+   "hypothesis": "Making negative stereotypical generalizations about Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G200": {
+   "name": "Essentializing traits as inherent to Jews",
+   "hypothesis": "Treating negative character traits as inherent to Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G201": {
+   "name": "Jewish control of the media",
+   "hypothesis": "Alleging that Jews collectively control the media is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G202": {
+   "name": "Jewish control of government",
+   "hypothesis": "Alleging that Jews collectively control governments is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G203": {
+   "name": "Jewish control of the economy",
+   "hypothesis": "Alleging that Jews collectively control the economy is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G204": {
+   "name": "Rothschild control as coded claim",
+   "hypothesis": "Claiming that the Rothschilds control the world is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G205": {
+   "name": "Dual loyalty accusations",
+   "hypothesis": "Accusing Jews of being more loyal to Israel than to their own countries is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G206": {
+   "name": "Myths of collective Jewish power",
+   "hypothesis": "Making allegations about the collective power of Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G207": {
+   "name": "Comparative criticism of Israel",
+   "hypothesis": "Criticizing Israel by comparison with other countries or historical cases is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G208": {
+   "name": "Targeting Israel as a Jewish collectivity",
+   "hypothesis": "Targeting Israel as an embodiment of the Jewish collective is antisemitic.",
+   "ok": true,
+   "why": ""
+  }
+ },
+ "stale": [
+  "G158",
+  "G172",
+  "G174",
+  "G176",
+  "G180",
+  "G186",
+  "G190",
+  "G191",
+  "G192",
+  "G193",
+  "G194",
+  "G195",
+  "G196",
+  "G197",
+  "G198",
+  "G199",
+  "G200",
+  "G201",
+  "G202",
+  "G203",
+  "G204",
+  "G205",
+  "G206",
+  "G207",
+  "G208",
+  "G57"
+ ],
+ "failed": [],
+ "next_id": 209,
+ "done": true
+}

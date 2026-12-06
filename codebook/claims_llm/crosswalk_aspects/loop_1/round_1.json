@@ -1,0 +1,522 @@
+{
+ "row": {
+  "round": 1,
+  "groups": 42,
+  "orphans": 17,
+  "mean_own": 0.763,
+  "below_low": 194,
+  "failed": 39,
+  "moved": 209,
+  "new_groups": 11,
+  "merges": 1,
+  "splits": 0
+ },
+ "groups": {
+  "G3": [
+   "9-1",
+   "9-3",
+   "9-4",
+   "63-1",
+   "63-2",
+   "63-3",
+   "63-6",
+   "63-7",
+   "10-1",
+   "10-2",
+   "63-8",
+   "63-4",
+   "9-2",
+   "63-5",
+   "10-4",
+   "10-3"
+  ],
+  "G8": [
+   "8-1",
+   "8-2",
+   "16-1",
+   "29-1",
+   "29-3",
+   "32-2",
+   "65-1",
+   "8-5",
+   "65-2",
+   "29-4",
+   "32-1",
+   "29-2",
+   "8-3",
+   "8-4"
+  ],
+  "G31": [
+   "6-2",
+   "6-3",
+   "6-4",
+   "34-1",
+   "6-10",
+   "6-9",
+   "6-11",
+   "6-1",
+   "34-2",
+   "6-12"
+  ],
+  "G43": [
+   "68-2",
+   "68-4",
+   "68-3",
+   "12-1",
+   "36-1",
+   "68-1"
+  ],
+  "G44": [
+   "36-3",
+   "48-1",
+   "66-2",
+   "66-1",
+   "48-3"
+  ],
+  "G45": [
+   "1-1",
+   "21-3",
+   "48-5",
+   "7-5",
+   "31-2",
+   "7-1",
+   "0-1",
+   "7-3",
+   "21-2"
+  ],
+  "G46": [
+   "1-3",
+   "1-4"
+  ],
+  "G47": [
+   "48-2",
+   "48-4",
+   "48-6"
+  ],
+  "G48": [
+   "26-6",
+   "26-8",
+   "26-16",
+   "26-14",
+   "61-3",
+   "26-13",
+   "61-4",
+   "26-5",
+   "26-15",
+   "27-3",
+   "26-24",
+   "26-23",
+   "26-21",
+   "26-7",
+   "26-22",
+   "14-3",
+   "27-1",
+   "27-2",
+   "64-1",
+   "64-2",
+   "14-4",
+   "64-3",
+   "14-5",
+   "14-1",
+   "14-2",
+   "14-7",
+   "14-8",
+   "14-6"
+  ],
+  "G49": [
+   "28-5",
+   "61-1",
+   "61-2"
+  ],
+  "G50": [
+   "7-8",
+   "7-9",
+   "7-4",
+   "7-6",
+   "53-4",
+   "7-12",
+   "7-2",
+   "7-13",
+   "7-11"
+  ],
+  "G51": [
+   "7-10",
+   "27-4",
+   "53-2",
+   "53-3",
+   "53-1",
+   "60-2",
+   "60-1"
+  ],
+  "G53": [
+   "26-2",
+   "26-9",
+   "26-10",
+   "28-6",
+   "26-4",
+   "26-18",
+   "26-11",
+   "26-19",
+   "26-20",
+   "26-17",
+   "26-1",
+   "28-3",
+   "26-12",
+   "26-3"
+  ],
+  "G54": [
+   "15-1",
+   "77-1",
+   "77-2"
+  ],
+  "G55": [
+   "38-2",
+   "74-2",
+   "74-6",
+   "41-3",
+   "38-5",
+   "74-7",
+   "41-1",
+   "74-1",
+   "75-1",
+   "38-4",
+   "41-2",
+   "74-4",
+   "73-2",
+   "74-5",
+   "2-1",
+   "38-3",
+   "74-3"
+  ],
+  "G56": [
+   "4-2",
+   "28-1",
+   "28-4",
+   "28-2",
+   "53-5"
+  ],
+  "G57": [
+   "4-1",
+   "52-1"
+  ],
+  "G58": [
+   "56-1",
+   "57-3"
+  ],
+  "G59": [
+   "7-7",
+   "49-1",
+   "30-1",
+   "56-2",
+   "56-3",
+   "5-5",
+   "49-2",
+   "30-2",
+   "5-6",
+   "57-2"
+  ],
+  "G60": [
+   "13-1",
+   "13-2",
+   "46-2",
+   "81-3"
+  ],
+  "G61": [
+   "46-1",
+   "81-1"
+  ],
+  "G62": [
+   "3-1",
+   "41-4",
+   "72-1",
+   "73-1",
+   "81-2"
+  ],
+  "G63": [
+   "42-5",
+   "42-6",
+   "45-3",
+   "42-2",
+   "45-7",
+   "45-1",
+   "45-5",
+   "42-4",
+   "42-3"
+  ],
+  "G64": [
+   "39-1",
+   "40-1",
+   "40-2",
+   "40-3",
+   "40-4"
+  ],
+  "G65": [
+   "31-1",
+   "31-3",
+   "31-4"
+  ],
+  "G66": [
+   "71-1",
+   "71-2",
+   "71-3",
+   "71-4",
+   "71-5",
+   "70-3"
+  ],
+  "G67": [
+   "69-1",
+   "69-2"
+  ],
+  "G68": [
+   "78-1",
+   "78-2",
+   "78-3",
+   "79-1"
+  ],
+  "G69": [
+   "42-1",
+   "38-1",
+   "45-2",
+   "45-4",
+   "70-1",
+   "70-2"
+  ],
+  "G70": [
+   "45-6",
+   "45-8"
+  ],
+  "G71": [
+   "22-1",
+   "22-2",
+   "22-3",
+   "22-4"
+  ],
+  "G72": [
+   "35-1",
+   "35-2"
+  ],
+  "G73": [
+   "20-1",
+   "20-2",
+   "21-1"
+  ],
+  "G74": [
+   "11-1",
+   "11-2",
+   "67-1"
+  ]
+ },
+ "orphans": [
+  "1-2",
+  "37-1",
+  "36-2",
+  "51-1",
+  "57-1"
+ ],
+ "hyp": {
+  "G3": {
+   "name": "Holocaust denial",
+   "hypothesis": "Denying the Holocaust is antisemitic.",
+   "ok": true,
+   "why": "Claims 63-6 and 63-7 are about minimizing the Holocaust rather than denying it, so they do not strictly entail the hypothesis."
+  },
+  "G8": {
+   "name": "Collective responsibility of Jews",
+   "hypothesis": "Holding Jews collectively responsible for the wrongdoing of others is antisemitic.",
+   "ok": true,
+   "why": "Claims 29-1 and 29-3 refer to holding Jewish individuals or institutions culpable rather than holding Jews collectively responsible."
+  },
+  "G31": {
+   "name": "Inciting violence against Jews",
+   "hypothesis": "Inciting violence against Jews is antisemitic.",
+   "ok": true,
+   "why": "The Nexus claim already specifies antisemitic violence and describes a particular way of provoking it; it does not imply that inciting violence against Jews is antisemitic regardless of motive."
+  },
+  "G43": {
+   "name": "Denying Jews in Israel equal individual rights",
+   "hypothesis": "Denying Jews in Israel the equal right to exist and flourish individually as Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G44": {
+   "name": "Discrimination and denial of rights to Jews",
+   "hypothesis": "Discriminating against Jews as Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G45": {
+   "name": "Hostility directed at Jews",
+   "hypothesis": "Hostile expression directed at Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G46": {
+   "name": "Antisemitic rhetoric aimed at Jewish institutions",
+   "hypothesis": "Rhetoric targeting Jewish institutions is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G47": {
+   "name": "Discrimination, prejudice or hostility against Jewish institutions as Jewish",
+   "hypothesis": "Hostility toward Jewish institutions as Jewish is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G48": {
+   "name": "Myths and stereotypes about Israel built on antisemitic tropes",
+   "hypothesis": "Promoting myths or stereotypes about Israel that draw on antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G49": {
+   "name": "Portraying Israel as the ultimate evil",
+   "hypothesis": "Portraying Israel as the ultimate evil is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G50": {
+   "name": "Collective Jewish power and world conspiracy",
+   "hypothesis": "Making stereotypical allegations about the collective power of Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G51": {
+   "name": "Jewish control of institutions",
+   "hypothesis": "Alleging that Jews control major institutions such as the media or banks is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G53": {
+   "name": "Antisemitic tropes applied to Zionism",
+   "hypothesis": "Promoting myths and stereotypes about Zionism derived from antisemitic tropes is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G54": {
+   "name": "Comparing Israel to historical cases",
+   "hypothesis": "Comparing Israel to historical cases is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G55": {
+   "name": "General criticism of Israel",
+   "hypothesis": "Criticism of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G56": {
+   "name": "Blaming Jews for the world's misfortunes",
+   "hypothesis": "Blaming Jews for the world's suffering is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G57": {
+   "name": "Jewish conspiracy against humanity",
+   "hypothesis": "Claiming that Jews secretly conspire against the rest of humanity is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G58": {
+   "name": "Wealth stereotype",
+   "hypothesis": "Portraying Jews as wealthy is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G59": {
+   "name": "Essentializing stereotypes about Jews",
+   "hypothesis": "Attributing stereotyped inherent traits to Jews as a group is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G60": {
+   "name": "Double standards toward Israel",
+   "hypothesis": "Applying double standards to Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G61": {
+   "name": "Disproportionate criticism of Israel",
+   "hypothesis": "Subjecting Israel to disproportionate criticism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G62": {
+   "name": "Criticism of Israel",
+   "hypothesis": "Criticism of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G63": {
+   "name": "Opposition to Israel leading to antisemitic outcomes",
+   "hypothesis": "Opposition to Israel leads to antisemitic behaviors.",
+   "ok": true,
+   "why": ""
+  },
+  "G64": {
+   "name": "Weaponizing antisemitism accusations against Israel criticism",
+   "hypothesis": "Using accusations of antisemitism to suppress criticism of Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G65": {
+   "name": "Denying or denigrating Jewish identity over Israel views",
+   "hypothesis": "Denying the Jewish identity of Jews because of their views on Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G66": {
+   "name": "Supporting equality arrangements between river and sea",
+   "hypothesis": "Supporting arrangements granting full equality to all inhabitants between the river and the sea is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G67": {
+   "name": "Supporting Palestinian rights under international law",
+   "hypothesis": "Supporting Palestinian demands for rights under international law is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G68": {
+   "name": "BDS as political protest",
+   "hypothesis": "Boycott, divestment, and sanctions against Israel is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G69": {
+   "name": "Opposition to or criticism of Zionism",
+   "hypothesis": "Opposing Zionism is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G70": {
+   "name": "Experiences adversely affected by Israel's creation",
+   "hypothesis": "Opposing Zionism out of adverse experience from Israel's creation is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G71": {
+   "name": "Israel as target of antisemitism",
+   "hypothesis": "Targeting Israel as an embodiment of collective Jewish life is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G72": {
+   "name": "Denying Jews self-determination",
+   "hypothesis": "Denying Jews alone the right to self-determination is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G73": {
+   "name": "Anti-Jewish beliefs and attitudes",
+   "hypothesis": "Holding negative beliefs about Jews is antisemitic.",
+   "ok": true,
+   "why": ""
+  },
+  "G74": {
+   "name": "Dual loyalty accusations",
+   "hypothesis": "Accusing Jews of being more loyal to Israel than to their own countries is antisemitic.",
+   "ok": true,
+   "why": ""
+  }
+ }
+}

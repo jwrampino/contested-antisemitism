@@ -1,0 +1,56 @@
+group,name,hypothesis,hypothesis_ok,claims,own_score,ihra,ihra_claims,nexus,nexus_claims,jda,jda_claims,definitions
+G195,Denying Jewish collective rights,Denying Jews their collective rights as a people is antisemitic.,True,6,0.75,1,12-1,1,35-1 35-2 36-1,1,68-1 68-3,3
+G57,Hidden Jewish conspiracy allegations,Alleging a hidden Jewish conspiracy is antisemitic.,False,5,0.0,1,4-1 7-9,1,28-4 28-1,1,52-1,3
+G176,Hostility toward Jews,Hostility toward Jews is antisemitic.,False,5,0.0,1,0-1,1,21-3 34-2 34-1,1,48-5,3
+G152,Applying double standards to Israel,Applying double standards to Israel is antisemitic.,True,4,0.75,1,13-1 13-2,1,37-1,-1,81-3,3
+G193,Collective responsibility for Israel,Holding Jews collectively responsible for Israel's actions is antisemitic.,True,4,0.875,1,16-1,1,32-1 32-2,1,65-1,3
+G205,Dual loyalty accusations against Jews,Accusing Jews of being more loyal to Israel than to their own countries is antisemitic.,False,3,0.0,1,11-1,1,30-2,1,67-1,3
+G158,Criticism of Israel,Criticism of Israel is antisemitic.,False,18,0.0,0,,-1,41-3 41-1 38-2 41-2 41-4,-1,73-1 74-1 74-2 74-3 74-5 74-6 73-2 81-2 74-7 81-1 75-1 74-4 72-1,2
+G75,Holocaust denial and distortion,Distorting the historical reality of the Holocaust is antisemitic.,True,16,0.729,1,9-1 9-2 9-3 9-4 10-2 10-3 10-4 10-1,0,,1,63-1 63-2 63-3 63-4 63-5 63-6 63-7 63-8,2
+G199,Negative stereotypes about Jews,Negatively stereotyping Jews is antisemitic.,False,8,0.0,1,7-7 5-6 5-5 7-8 11-2,0,,1,56-3 49-2 57-2,2
+G126,Applying classic antisemitic tropes to Israel,Characterizing Israel using classic antisemitic tropes is antisemitic.,True,7,0.869,1,14-1 14-3 14-5 14-7,0,,1,64-1 64-2 64-3,2
+G174,Linking Jews to evil,,False,7,0.0,1,7-5 7-6 7-3,0,,1,51-1 53-5 53-4 61-2,2
+G172,Nonviolent political action against Israel,Nonviolent political action against Israel is antisemitic.,False,6,0.0,0,,-1,38-4 38-5,-1,79-1 78-2 78-3 78-1,2
+G180,Prejudice against Jews,,False,6,0.0,0,,1,20-1 20-2 21-1 21-2,1,48-3 48-1,2
+G194,Holding Jews answerable for Israel,Treating Jews as answerable for Israel on account of their Jewishness is antisemitic.,False,6,0.0,0,,1,29-1 29-2 29-3 29-4,1,66-1 65-2,2
+G191,Opposition to Zionism,Opposition to Zionism is antisemitic.,False,5,0.0,0,,-1,38-1 42-2 42-1 42-3,-1,70-1,2
+G208,Targeting Israel as a Jewish collectivity,Targeting Israel as a Jewish collectivity is antisemitic.,False,5,0.0,1,2-1,1,22-1 22-2 22-3 22-4,0,,2
+G196,Denying Jews individual rights,Denying Jews equal individual rights is antisemitic.,False,4,0.0,0,,1,36-2 36-3,1,68-2 68-4,2
+G190,Opposing Zionism as nationalism,Opposing Zionism as a form of nationalism is antisemitic.,True,3,0.889,0,,-1,45-2 45-4,-1,70-2,2
+G200,Essentializing Jews,Attributing inherent character traits to Jews is antisemitic.,False,3,0.0,0,,1,30-1,1,49-1 56-2,2
+G207,Criticism and historical comparison of Israel,,False,3,0.0,-1,3-1,0,,-1,77-1 77-2,2
+G201,Myth of Jewish media control,Claiming that Jews control the media is antisemitic.,True,2,0.875,1,7-10,0,,1,53-3,2
+G202,Myth of Jewish government control,Claiming that Jews control governments is antisemitic.,True,2,0.875,1,7-12,0,,1,53-1,2
+G203,Myth of Jewish economic control,Claiming that Jews control the economy is antisemitic.,False,2,0.0,1,7-11,0,,1,53-2,2
+G187,Constitutional arrangements between the river and the sea,Advocating constitutional arrangements for all inhabitants between the Jordan River and the Mediterranean Sea is antisemitic.,True,6,0.806,0,,0,,-1,71-1 71-2 71-3 71-4 71-5 70-3,1
+G192,Collective blame of Jews,Blaming Jews collectively for wrongdoing is antisemitic.,True,6,0.764,1,8-1 8-2 8-3 8-4 8-5 4-2,0,,0,,1
+G65,Disparaging Jewish identity over Israel views,Disparaging a Jew's Jewish identity over their views on Israel is antisemitic.,True,4,0.75,0,,1,31-1 31-3 31-4 31-2,0,,1
+G89,Classic antisemitic tropes about Israelis,Using classic antisemitic tropes to characterize Israelis is antisemitic.,True,4,0.896,1,14-2 14-4 14-6 14-8,0,,0,,1
+G91,Israel in Jewish world conspiracy,Portraying Israel as part of a global Jewish conspiracy is antisemitic.,True,4,0.792,0,,1,27-1 27-2 27-3 27-4,0,,1
+G186,Opposition to Israel,Opposition to Israel is antisemitic.,False,4,0.0,0,,-1,42-5 42-6 42-4 38-3,0,,1
+G148,Zionism views derived from antisemitic accusations,Promoting views about Zionism derived from antisemitic accusations is antisemitic.,True,3,0.889,0,,1,26-1 26-9 26-17,0,,1
+G149,Zionism views derived from antisemitic tropes,Promoting views about Zionism derived from antisemitic tropes is antisemitic.,True,3,0.889,0,,1,26-2 26-10 26-18,0,,1
+G150,Zionism views reinforcing antisemitic accusations,Promoting views about Zionism that reinforce antisemitic accusations is antisemitic.,True,3,0.861,0,,1,26-3 26-11 26-19,0,,1
+G151,Zionism views reinforcing antisemitic tropes,Promoting views about Zionism that reinforce antisemitic tropes is antisemitic.,True,3,0.861,0,,1,26-4 26-12 26-20,0,,1
+G168,Israel views derived from antisemitic tropes,Promoting views about Israel derived from antisemitic tropes is antisemitic.,True,3,0.861,0,,1,26-6 26-14 26-22,0,,1
+G169,Israel views reinforcing antisemitic tropes,Promoting views about Israel that reinforce antisemitic tropes is antisemitic.,True,3,0.833,0,,1,26-8 26-16 26-24,0,,1
+G170,Israel tropes derived from antisemitic accusations,Promoting views about Israel that derive from antisemitic accusations is antisemitic.,True,3,0.861,0,,1,26-5 26-13 26-21,0,,1
+G171,Israel tropes reinforcing antisemitic accusations,Promoting views about Israel that reinforce antisemitic accusations is antisemitic.,True,3,0.861,0,,1,26-7 26-15 26-23,0,,1
+G197,Targets of antisemitic rhetoric,,False,3,0.0,1,1-3 1-4 1-1,0,,0,,1
+G198,Bias against Jewish institutions,Bias against Jewish institutions as Jewish is antisemitic.,False,3,0.0,0,,0,,1,48-6 48-4 48-2,1
+G58,Stereotyping Jews as wealthy,Stereotyping Jews as wealthy is antisemitic.,True,2,0.792,0,,0,,1,56-1 57-3,1
+G67,Supporting Palestinian rights,Supporting Palestinian rights under international law is antisemitic.,True,2,0.875,0,,0,,-1,69-1 69-2,1
+G101,Anti-nationalist opposition to Israel,Opposing Israel out of opposition to nationalism is inherently antisemitic.,True,2,0.875,0,,-1,45-1 45-3,0,,1
+G110,Adverse experience of Israel's creation shaping attitudes toward Israel,Holding an attitude toward Israel shaped by adverse experience of Israel's creation is antisemitic.,True,2,0.958,0,,-1,45-5 45-7,0,,1
+G111,Adverse experience of Israel's creation shaping attitudes toward Zionism,Holding an attitude toward Zionism shaped by adverse experience of Israel's creation is antisemitic.,True,2,0.958,0,,-1,45-6 45-8,0,,1
+G116,Ideological calls to harm Jews,Calling for harm to Jews in the name of a radical ideology is antisemitic.,True,2,0.875,1,6-1 6-3,0,,0,,1
+G117,Religious extremist calls to harm Jews,Calling for harm to Jews in the name of an extremist view of religion is antisemitic.,True,2,0.875,1,6-2 6-4,0,,0,,1
+G118,Ideological justification of harming Jews,Justifying harm to Jews in the name of a radical ideology is antisemitic.,True,2,0.875,1,6-9 6-11,0,,0,,1
+G119,Religious extremist justification of harming Jews,Justifying harm to Jews in the name of an extremist view of religion is antisemitic.,True,2,0.875,1,6-10 6-12,0,,0,,1
+G134,Blaming Zionism for global harms,Indiscriminately blaming harms around the world on Zionism is antisemitic.,True,2,0.958,0,,1,28-3 28-6,0,,1
+G135,Blaming Israel for global harms,Indiscriminately blaming harms around the world on Israel is antisemitic.,True,2,0.958,0,,1,28-5 28-2,0,,1
+G145,Mendacious allegations about Jews,Making mendacious allegations about Jews is antisemitic.,True,2,0.875,1,7-1 7-2,0,,0,,1
+G153,Singling out Israel,Singling out Israel is antisemitic.,True,2,0.833,0,,-1,46-1 46-2,0,,1
+G184,Grossly exaggerating Israel's influence,Grossly exaggerating Israel's actual influence is antisemitic.,True,2,0.958,0,,0,,1,61-3 61-4,1
+G204,Rothschilds control the world as coded antisemitism,Claiming that the Rothschilds control the world is antisemitic.,True,2,1.0,0,,0,,1,60-1 60-2,1
+G206,Allegations of collective Jewish power,Making allegations about the collective power of Jews is antisemitic.,False,2,0.0,1,7-4 7-13,0,,0,,1
