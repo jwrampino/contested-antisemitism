@@ -1,0 +1,1890 @@
+{
+ "0": {
+  "sentence": "Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism is a certain perception of Jews.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism may be expressed as hatred toward Jews.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews."
+  ]
+ },
+ "1": {
+  "sentence": "Rhetorical and physical manifestations of antisemitism are directed toward Jewish or non-Jewish individuals and/or their property, toward Jewish community institutions and religious facilities.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward Jewish religious facilities.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward Jewish individuals and/or their property.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward Jewish community institutions.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward Jewish religious facilities.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward Jewish individuals.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward their property.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Rhetorical manifestations of antisemitism are directed toward religious facilities.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward Jewish individuals.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward non-Jewish individuals.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward their property.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Physical manifestations of antisemitism are directed toward religious facilities.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.",
+   "Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.",
+   "Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.",
+   "Rhetorical manifestations of antisemitism are directed toward Jewish religious facilities.",
+   "Physical manifestations of antisemitism are directed toward Jewish individuals and/or their property.",
+   "Physical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.",
+   "Physical manifestations of antisemitism are directed toward Jewish community institutions.",
+   "Physical manifestations of antisemitism are directed toward Jewish religious facilities."
+  ]
+ },
+ "5": {
+  "sentence": "It is expressed in speech, writing, visual forms and action, and employs sinister stereotypes and negative character traits.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Antisemitism is expressed in speech.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism is expressed in writing.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism is expressed in visual forms.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism is expressed in action.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism employs sinister stereotypes.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Antisemitism employs negative character traits.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is expressed in speech.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is expressed in writing.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is expressed in visual forms.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is expressed in action.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It employs sinister stereotypes.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It employs negative character traits.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Antisemitism is expressed in speech.",
+   "Antisemitism is expressed in writing.",
+   "Antisemitism is expressed in visual forms.",
+   "Antisemitism is expressed in action.",
+   "Antisemitism employs sinister stereotypes.",
+   "Antisemitism employs negative character traits."
+  ]
+ },
+ "7": {
+  "sentence": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such or the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy or of Jews controlling the media, economy, government or other societal institutions.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Making mendacious allegations about Jews as such.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious allegations about the power of Jews as collective.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making dehumanizing allegations about Jews as such.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making dehumanizing allegations about the power of Jews as collective.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making demonizing allegations about Jews as such.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making demonizing allegations about the power of Jews as collective.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making stereotypical allegations about Jews as such.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making stereotypical allegations about the power of Jews as collective.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about Jews as such.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making mendacious, dehumanizing, demonizing, or stereotypical allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling economy.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling government.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Making mendacious allegations about Jews as such.",
+   "Making mendacious allegations about the power of Jews as collective.",
+   "Making dehumanizing allegations about Jews as such.",
+   "Making dehumanizing allegations about the power of Jews as collective.",
+   "Making demonizing allegations about Jews as such.",
+   "Making demonizing allegations about the power of Jews as collective.",
+   "Making stereotypical allegations about Jews as such.",
+   "Making stereotypical allegations about the power of Jews as collective.",
+   "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.",
+   "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.",
+   "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.",
+   "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.",
+   "Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions."
+  ]
+ },
+ "8": {
+  "sentence": "Accusing Jews as a people of being responsible for real or imagined wrongdoing committed by a single Jewish person or group, or even for acts committed by non-Jews.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Accusing Jews as a people of being responsible for real or imagined wrongdoing committed by a single Jewish person.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for real or imagined wrongdoing committed by a single Jewish group.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible even for acts committed by non-Jews.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish person.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish group.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish person.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish group.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Accusing Jews as a people of being responsible for acts committed by non-Jews.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Accusing Jews as a people of being responsible even for acts committed by non-Jews.",
+   "Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish person.",
+   "Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish group.",
+   "Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish person.",
+   "Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish group."
+  ]
+ },
+ "22": {
+  "sentence": "As an embodiment of collective Jewish organization and action, Israel is a magnet for and a target of antisemitic behavior.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "As an embodiment of collective Jewish organization and action, Israel is a magnet for antisemitic behavior.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "As an embodiment of collective Jewish organization and action, Israel is a target of antisemitic behavior.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "As an embodiment of collective Jewish organization, Israel is a magnet for antisemitic behavior.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "As an embodiment of collective Jewish organization, Israel is a target of antisemitic behavior.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "As an embodiment of collective Jewish action, Israel is a magnet for antisemitic behavior.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "As an embodiment of collective Jewish action, Israel is a target of antisemitic behavior.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "As an embodiment of collective Jewish organization, Israel is a magnet for antisemitic behavior.",
+   "As an embodiment of collective Jewish organization, Israel is a target of antisemitic behavior.",
+   "As an embodiment of collective Jewish action, Israel is a magnet for antisemitic behavior.",
+   "As an embodiment of collective Jewish action, Israel is a target of antisemitic behavior."
+  ]
+ },
+ "23": {
+  "sentence": "Thus, it is important for Jews and their allies to understand what is and what is not antisemitic in relation to Israel.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Thus, it is important for Jews and their allies to understand what is and what is not antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for Jews to understand what is antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for Jews to understand what is not antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for their allies to understand what is antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for their allies to understand what is not antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for Jews and their allies to understand what is antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Thus, it is important for Jews and their allies to understand what is not antisemitic in relation to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": []
+ },
+ "24": {
+  "sentence": "All claims of antisemitism made by Jews, like all claims of discrimination and oppression in general, should be given serious attention.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "All claims of antisemitism made by Jews, like all claims of discrimination in general, should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "All claims of antisemitism made by Jews, like all claims of oppression in general, should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "All claims of antisemitism made by Jews should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "All claims of discrimination in general should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "All claims of oppression in general should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "All claims of antisemitism made by Jews, like all claims of discrimination and oppression in general, should be given serious attention.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": []
+ },
+ "27": {
+  "sentence": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media, economy, government or other financial, cultural or societal institutions.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the other financial, cultural or societal institutions.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the other financial institutions.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the other cultural institutions.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the other societal institutions.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.",
+   "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.",
+   "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.",
+   "Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions."
+  ]
+ },
+ "31": {
+  "sentence": "Denigrating or denying the Jewish identity of certain Jews because they are perceived as holding the “wrong” position (whether too critical or too favorable) on Israel.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too critical) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too favorable) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too critical) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too favorable) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too critical) on Israel.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too favorable) on Israel.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too critical) on Israel.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too favorable) on Israel.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too critical or too favorable) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4"
+    ]
+   },
+   {
+    "claim": "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (whether too critical or too favorable) on Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4"
+    ]
+   }
+  ],
+  "final": [
+   "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too critical) on Israel.",
+   "Denigrating the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too favorable) on Israel.",
+   "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too critical) on Israel.",
+   "Denying the Jewish identity of certain Jews because they are perceived as holding the \"wrong\" position (too favorable) on Israel."
+  ]
+ },
+ "36": {
+  "sentence": "It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination and/or to deny them the right to physical safety and full human, civil, and religious rights.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny Jews the right to physical safety.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny Jews full human, civil, and religious rights.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny them the right to physical safety.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny them the right to full human rights.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny them the right to full civil rights.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny them the right to full religious rights.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It is antisemitic to deny them full human, civil, and religious rights.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.",
+   "It is antisemitic to deny Jews the right to physical safety.",
+   "It is antisemitic to deny Jews full human, civil, and religious rights."
+  ]
+ },
+ "42": {
+  "sentence": "Opposition to Zionism and/or Israel does not necessarily reflect specific anti-Jewish animus nor purposefully lead to antisemitic behaviors and conditions.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Zionism does not necessarily purposefully lead to antisemitic behaviors.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Zionism does not necessarily purposefully lead to antisemitic conditions.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Israel does not necessarily reflect specific anti-Jewish animus.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Israel does not necessarily purposefully lead to antisemitic behaviors.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Israel does not necessarily purposefully lead to antisemitic conditions.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Zionism does not purposefully lead to antisemitic behaviors.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Zionism does not purposefully lead to antisemitic conditions.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Israel does not purposefully lead to antisemitic behaviors.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Opposition to Israel does not purposefully lead to antisemitic conditions.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.",
+   "Opposition to Zionism does not necessarily purposefully lead to antisemitic behaviors.",
+   "Opposition to Zionism does not necessarily purposefully lead to antisemitic conditions.",
+   "Opposition to Israel does not necessarily reflect specific anti-Jewish animus.",
+   "Opposition to Israel does not necessarily purposefully lead to antisemitic behaviors.",
+   "Opposition to Israel does not necessarily purposefully lead to antisemitic conditions."
+  ]
+ },
+ "44": {
+  "sentence": "Similarly, someone’s personal or national experience may have been adversely affected by the creation of the State of Israel.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Similarly, someone's personal experience may have been adversely affected by the creation of the State of Israel.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Similarly, someone's national experience may have been adversely affected by the creation of the State of Israel.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Similarly, someone's personal or national experience may have been adversely affected by the creation of the State of Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Similarly, someone's personal experience may have been adversely affected by the creation of the State of Israel.",
+   "Similarly, someone's national experience may have been adversely affected by the creation of the State of Israel."
+  ]
+ },
+ "47": {
+  "sentence": "(There are numerous reasons for devoting special attention to Israel and treating Israel differently, e.g., some people care about Israel more; others may pay more attention because Israel has a special relationship with the United States and receives $4 billion in American aid).",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "There are numerous reasons for devoting special attention to Israel, e.g., some people care about Israel more.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel has a special relationship with the United States.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for devoting special attention to Israel, e.g., others may pay more attention because Israel receives $4 billion in American aid.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for treating Israel differently, e.g., some people care about Israel more.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel has a special relationship with the United States.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for treating Israel differently, e.g., others may pay more attention because Israel receives $4 billion in American aid.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for devoting special attention to Israel.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "There are numerous reasons for treating Israel differently.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Some people care about Israel more.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Others may pay more attention because Israel has a special relationship with the United States.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Others may pay more attention because Israel receives $4 billion in American aid.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   }
+  ],
+  "final": []
+ },
+ "49": {
+  "sentence": "It is racist to essentialize (treat a character trait as inherent) or to make sweeping negative generalizations about a given population.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "It is racist to essentialize (treat a character trait as inherent) about a given population.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It is racist to make sweeping negative generalizations about a given population.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is racist to essentialize (treat a character trait as inherent).",
+    "decision": "exclude",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "It is racist to essentialize (treat a character trait as inherent) about a given population.",
+   "It is racist to make sweeping negative generalizations about a given population."
+  ]
+ },
+ "69": {
+  "sentence": "Supporting the Palestinian demand for justice and the full grant of their political, national, civil, and human rights, as encapsulated in international law.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Supporting the Palestinian demand for justice, as encapsulated in international law.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "opus run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "opus run_5",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Supporting the Palestinian demand for justice.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "sol run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Supporting the Palestinian demand for justice, as encapsulated in international law.",
+   "Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law."
+  ]
+ },
+ "71": {
+  "sentence": "It is not antisemitic to support arrangements that accord full equality to all inhabitants “between the river and the sea”, whether in two states, a binational state, unitary democratic state, federal state, or in whatever form.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\", whether in two states.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\", whether in a binational state.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\", whether in unitary democratic state.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\", whether in federal state.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\", whether in whatever form.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in two states.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a binational state.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a unitary democratic state.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a federal state.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in whatever form.",
+    "decision": "include",
+    "found_by": [
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in two states.",
+   "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a binational state.",
+   "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a unitary democratic state.",
+   "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in a federal state.",
+   "It is not antisemitic to support arrangements that accord full equality to all inhabitants \"between the river and the sea\" in whatever form."
+  ]
+ },
+ "74": {
+  "sentence": "It also includes its policies and practices, domestic and abroad, such as the conduct of Israel in the West Bank and Gaza, the role Israel plays in the region, or any other way in which, as a state, it influences events in the world.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "It also includes its policies, domestic.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, abroad.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, domestic.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "gemini run_4",
+     "sol run_5",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, abroad.",
+    "decision": "include",
+    "found_by": [
+     "opus run_4",
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4"
+    ]
+   },
+   {
+    "claim": "It also includes its policies abroad, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies abroad, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies abroad, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices abroad, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices abroad, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices abroad, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes the conduct of Israel in the West Bank and Gaza.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes the role Israel plays in the region.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes any other way in which, as a state, it influences events in the world.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, domestic, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, domestic, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies, domestic, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, domestic, such as the conduct of Israel in the West Bank and Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, domestic, such as the role Israel plays in the region.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices, domestic, such as any other way in which, as a state, it influences events in the world.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies abroad, such as the conduct of Israel in the West Bank.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its policies abroad, such as the conduct of Israel in Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices abroad, such as the conduct of Israel in the West Bank.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "It also includes its practices abroad, such as the conduct of Israel in Gaza.",
+    "decision": "exclude",
+    "found_by": [
+     "sol run_5"
+    ]
+   }
+  ],
+  "final": [
+   "It also includes its policies, domestic.",
+   "It also includes its policies, abroad.",
+   "It also includes its practices, domestic.",
+   "It also includes its practices, abroad.",
+   "It also includes the conduct of Israel in the West Bank and Gaza.",
+   "It also includes the role Israel plays in the region.",
+   "It also includes any other way in which, as a state, it influences events in the world."
+  ]
+ },
+ "80": {
+  "sentence": "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 19 of the Universal Declaration of Human Rights or article 10 of the European Convention on Human Rights and other human rights instruments.",
+  "resolved": true,
+  "claims": [
+   {
+    "claim": "Political speech does not have to be measured to be protected under article 19 of the Universal Declaration of Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be measured to be protected under article 10 of the European Convention on Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be measured to be protected under other human rights instruments.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be proportional to be protected under article 19 of the Universal Declaration of Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be proportional to be protected under article 10 of the European Convention on Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be proportional to be protected under other human rights instruments.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be tempered to be protected under article 19 of the Universal Declaration of Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be tempered to be protected under article 10 of the European Convention on Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be tempered to be protected under other human rights instruments.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be reasonable to be protected under article 19 of the Universal Declaration of Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be reasonable to be protected under article 10 of the European Convention on Human Rights.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be reasonable to be protected under other human rights instruments.",
+    "decision": "exclude",
+    "found_by": [
+     "opus run_4",
+     "sol run_4",
+     "opus run_5",
+     "sol run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 19 of the Universal Declaration of Human Rights.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 10 of the European Convention on Human Rights.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   },
+   {
+    "claim": "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under other human rights instruments.",
+    "decision": "include",
+    "found_by": [
+     "gemini run_4",
+     "gemini run_5"
+    ]
+   }
+  ],
+  "final": [
+   "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 19 of the Universal Declaration of Human Rights.",
+   "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 10 of the European Convention on Human Rights.",
+   "Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under other human rights instruments."
+  ]
+ }
+}

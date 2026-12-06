@@ -1,0 +1,302 @@
+claim_id,sid,doc,claim_no,claim,source
+0-1,0,ihra,1,"Antisemitism is a certain perception of Jews, which may be expressed as hatred toward Jews.",resolved
+1-1,1,ihra,1,Rhetorical manifestations of antisemitism are directed toward Jewish individuals and/or their property.,resolved
+1-2,1,ihra,2,Rhetorical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.,resolved
+1-3,1,ihra,3,Rhetorical manifestations of antisemitism are directed toward Jewish community institutions.,resolved
+1-4,1,ihra,4,Rhetorical manifestations of antisemitism are directed toward Jewish religious facilities.,resolved
+1-5,1,ihra,5,Physical manifestations of antisemitism are directed toward Jewish individuals and/or their property.,resolved
+1-6,1,ihra,6,Physical manifestations of antisemitism are directed toward non-Jewish individuals and/or their property.,resolved
+1-7,1,ihra,7,Physical manifestations of antisemitism are directed toward Jewish community institutions.,resolved
+1-8,1,ihra,8,Physical manifestations of antisemitism are directed toward Jewish religious facilities.,resolved
+2-1,2,ihra,1,"Manifestations might include the targeting of the state of Israel, conceived as a Jewish collectivity.",canonical
+3-1,3,ihra,1,"However, criticism of Israel similar to that leveled against any other country cannot be regarded as antisemitic.",canonical
+4-1,4,ihra,1,Antisemitism frequently charges Jews with conspiring to harm humanity.,canonical
+4-2,4,ihra,2,"Antisemitism is often used to blame Jews for ""why things go wrong.""",canonical
+5-1,5,ihra,1,Antisemitism is expressed in speech.,resolved
+5-2,5,ihra,2,Antisemitism is expressed in writing.,resolved
+5-3,5,ihra,3,Antisemitism is expressed in visual forms.,resolved
+5-4,5,ihra,4,Antisemitism is expressed in action.,resolved
+5-5,5,ihra,5,Antisemitism employs sinister stereotypes.,resolved
+5-6,5,ihra,6,Antisemitism employs negative character traits.,resolved
+6-1,6,ihra,1,Calling for the killing of Jews in the name of a radical ideology.,canonical
+6-2,6,ihra,2,Calling for the killing of Jews in the name of an extremist view of religion.,canonical
+6-3,6,ihra,3,Calling for the harming of Jews in the name of a radical ideology.,canonical
+6-4,6,ihra,4,Calling for the harming of Jews in the name of an extremist view of religion.,canonical
+6-5,6,ihra,5,aiding the killing of Jews in the name of a radical ideology.,canonical
+6-6,6,ihra,6,aiding the killing of Jews in the name of an extremist view of religion.,canonical
+6-7,6,ihra,7,aiding the harming of Jews in the name of a radical ideology.,canonical
+6-8,6,ihra,8,aiding the harming of Jews in the name of an extremist view of religion.,canonical
+6-9,6,ihra,9,justifying the killing of Jews in the name of a radical ideology.,canonical
+6-10,6,ihra,10,justifying the killing of Jews in the name of an extremist view of religion.,canonical
+6-11,6,ihra,11,justifying the harming of Jews in the name of a radical ideology.,canonical
+6-12,6,ihra,12,justifying the harming of Jews in the name of an extremist view of religion.,canonical
+7-1,7,ihra,1,Making mendacious allegations about Jews as such.,resolved
+7-2,7,ihra,2,Making mendacious allegations about the power of Jews as collective.,resolved
+7-3,7,ihra,3,Making dehumanizing allegations about Jews as such.,resolved
+7-4,7,ihra,4,Making dehumanizing allegations about the power of Jews as collective.,resolved
+7-5,7,ihra,5,Making demonizing allegations about Jews as such.,resolved
+7-6,7,ihra,6,Making demonizing allegations about the power of Jews as collective.,resolved
+7-7,7,ihra,7,Making stereotypical allegations about Jews as such.,resolved
+7-8,7,ihra,8,Making stereotypical allegations about the power of Jews as collective.,resolved
+7-9,7,ihra,9,"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth about a world Jewish conspiracy.",resolved
+7-10,7,ihra,10,"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the media.",resolved
+7-11,7,ihra,11,"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the economy.",resolved
+7-12,7,ihra,12,"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling the government.",resolved
+7-13,7,ihra,13,"Making allegations about the power of Jews as collective — such as, especially but not exclusively, the myth of Jews controlling other societal institutions.",resolved
+8-1,8,ihra,1,Accusing Jews as a people of being responsible even for acts committed by non-Jews.,resolved
+8-2,8,ihra,2,Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish person.,resolved
+8-3,8,ihra,3,Accusing Jews as a people of being responsible for real wrongdoing committed by a single Jewish group.,resolved
+8-4,8,ihra,4,Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish person.,resolved
+8-5,8,ihra,5,Accusing Jews as a people of being responsible for imagined wrongdoing committed by a single Jewish group.,resolved
+9-1,9,ihra,1,Denying the fact of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,canonical
+9-2,9,ihra,2,Denying the scope of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,canonical
+9-3,9,ihra,3,Denying the mechanisms (e.g. gas chambers) of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,canonical
+9-4,9,ihra,4,Denying the intentionality of the genocide of the Jewish people at the hands of National Socialist Germany and its supporters and accomplices during World War II (the Holocaust).,canonical
+10-1,10,ihra,1,Accusing the Jews as a people of inventing the Holocaust.,canonical
+10-2,10,ihra,2,Accusing the Jews as a people of exaggerating the Holocaust.,canonical
+10-3,10,ihra,3,Accusing Israel as a state of inventing the Holocaust.,canonical
+10-4,10,ihra,4,Accusing Israel as a state of exaggerating the Holocaust.,canonical
+11-1,11,ihra,1,Accusing Jewish citizens of being more loyal to Israel than to the interests of their own nations.,canonical
+11-2,11,ihra,2,Accusing Jewish citizens of being more loyal to the alleged priorities of Jews worldwide than to the interests of their own nations.,canonical
+12-1,12,ihra,1,"Denying the Jewish people their right to self-determination, e.g., by claiming that the existence of a State of Israel is a racist endeavor.",canonical
+13-1,13,ihra,1,Applying double standards by requiring of it a behavior not expected of any other democratic nation.,canonical
+13-2,13,ihra,2,Applying double standards by requiring of it a behavior not demanded of any other democratic nation.,canonical
+14-1,14,ihra,1,"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",canonical
+14-2,14,ihra,2,"Using the symbols associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",canonical
+14-3,14,ihra,3,"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israel.",canonical
+14-4,14,ihra,4,"Using the symbols associated with classic antisemitism (e.g., blood libel) to characterize Israelis.",canonical
+14-5,14,ihra,5,"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israel.",canonical
+14-6,14,ihra,6,"Using the images associated with classic antisemitism (e.g., claims of Jews killing Jesus) to characterize Israelis.",canonical
+14-7,14,ihra,7,"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israel.",canonical
+14-8,14,ihra,8,"Using the images associated with classic antisemitism (e.g., blood libel) to characterize Israelis.",canonical
+15-1,15,ihra,1,Drawing comparisons of contemporary Israeli policy to that of the Nazis.,canonical
+16-1,16,ihra,1,Holding Jews collectively responsible for actions of the state of Israel.,canonical
+17-1,17,ihra,1,"Antisemitic acts are criminal when they are so defined by law (for example, denial of the Holocaust in some countries).",canonical
+17-2,17,ihra,2,"Antisemitic acts are criminal when they are so defined by law (for example, distribution of antisemitic materials in some countries).",canonical
+18-1,18,ihra,1,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are Jewish.",canonical
+18-2,18,ihra,2,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are linked to Jews.",canonical
+18-3,18,ihra,3,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be Jewish.",canonical
+18-4,18,ihra,4,"Criminal acts are antisemitic when the targets of attacks, whether they are people are selected because they are perceived to be linked to Jews.",canonical
+18-5,18,ihra,5,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are Jewish.",canonical
+18-6,18,ihra,6,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are linked to Jews.",canonical
+18-7,18,ihra,7,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be Jewish.",canonical
+18-8,18,ihra,8,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as buildings – are selected because they are perceived to be linked to Jews.",canonical
+18-9,18,ihra,9,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are Jewish.",canonical
+18-10,18,ihra,10,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are linked to Jews.",canonical
+18-11,18,ihra,11,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be Jewish.",canonical
+18-12,18,ihra,12,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as schools – are selected because they are perceived to be linked to Jews.",canonical
+18-13,18,ihra,13,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are Jewish.",canonical
+18-14,18,ihra,14,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are linked to Jews.",canonical
+18-15,18,ihra,15,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be Jewish.",canonical
+18-16,18,ihra,16,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as places of worship – are selected because they are perceived to be linked to Jews.",canonical
+18-17,18,ihra,17,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are Jewish.",canonical
+18-18,18,ihra,18,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are linked to Jews.",canonical
+18-19,18,ihra,19,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be Jewish.",canonical
+18-20,18,ihra,20,"Criminal acts are antisemitic when the targets of attacks, whether they are property – such as cemeteries – are selected because they are perceived to be linked to Jews.",canonical
+19-1,19,ihra,1,Antisemitic discrimination is the denial to Jews of opportunities available to others.,canonical
+19-2,19,ihra,2,Antisemitic discrimination is the denial to Jews of services available to others.,canonical
+19-3,19,ihra,3,Antisemitic discrimination is illegal in many countries.,canonical
+20-1,20,nexus,1,Antisemitism consists of anti-Jewish beliefs.,canonical
+20-2,20,nexus,2,Antisemitism consists of anti-Jewish attitudes.,canonical
+20-3,20,nexus,3,Antisemitism consists of anti-Jewish actions.,canonical
+20-4,20,nexus,4,Antisemitism consists of anti-Jewish systemic conditions.,canonical
+21-1,21,nexus,1,It includes negative beliefs about Jews.,canonical
+21-2,21,nexus,2,It includes negative feelings about Jews.,canonical
+21-3,21,nexus,3,It includes hostile behavior directed against Jews (because they are Jews).,canonical
+21-4,21,nexus,4,It includes conditions that discriminate against Jews.,canonical
+21-5,21,nexus,5,"It includes conditions that significantly impede their ability to participate as equals in political, religious, cultural, economic, or social life.",canonical
+22-1,22,nexus,1,"As an embodiment of collective Jewish organization, Israel is a magnet for antisemitic behavior.",resolved
+22-2,22,nexus,2,"As an embodiment of collective Jewish organization, Israel is a target of antisemitic behavior.",resolved
+22-3,22,nexus,3,"As an embodiment of collective Jewish action, Israel is a magnet for antisemitic behavior.",resolved
+22-4,22,nexus,4,"As an embodiment of collective Jewish action, Israel is a target of antisemitic behavior.",resolved
+25-1,25,nexus,1,Whether speech about Zionism is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.,canonical
+25-2,25,nexus,2,Whether speech about Israel is antisemitic should be based on the standards for speech that apply to antisemitic behavior in general.,canonical
+25-3,25,nexus,3,Whether conduct about Zionism is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.,canonical
+25-4,25,nexus,4,Whether conduct about Israel is antisemitic should be based on the standards for conduct that apply to antisemitic behavior in general.,canonical
+26-1,26,nexus,1,It is antisemitic to promote myths about Zionism that derive from antisemitic accusations.,canonical
+26-2,26,nexus,2,It is antisemitic to promote myths about Zionism that derive from antisemitic tropes.,canonical
+26-3,26,nexus,3,It is antisemitic to promote myths about Zionism that reinforce antisemitic accusations.,canonical
+26-4,26,nexus,4,It is antisemitic to promote myths about Zionism that reinforce antisemitic tropes.,canonical
+26-5,26,nexus,5,It is antisemitic to promote myths about Israel that derive from antisemitic accusations.,canonical
+26-6,26,nexus,6,It is antisemitic to promote myths about Israel that derive from antisemitic tropes.,canonical
+26-7,26,nexus,7,It is antisemitic to promote myths about Israel that reinforce antisemitic accusations.,canonical
+26-8,26,nexus,8,It is antisemitic to promote myths about Israel that reinforce antisemitic tropes.,canonical
+26-9,26,nexus,9,It is antisemitic to promote stereotypes about Zionism that derive from antisemitic accusations.,canonical
+26-10,26,nexus,10,It is antisemitic to promote stereotypes about Zionism that derive from antisemitic tropes.,canonical
+26-11,26,nexus,11,It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic accusations.,canonical
+26-12,26,nexus,12,It is antisemitic to promote stereotypes about Zionism that reinforce antisemitic tropes.,canonical
+26-13,26,nexus,13,It is antisemitic to promote stereotypes about Israel that derive from antisemitic accusations.,canonical
+26-14,26,nexus,14,It is antisemitic to promote stereotypes about Israel that derive from antisemitic tropes.,canonical
+26-15,26,nexus,15,It is antisemitic to promote stereotypes about Israel that reinforce antisemitic accusations.,canonical
+26-16,26,nexus,16,It is antisemitic to promote stereotypes about Israel that reinforce antisemitic tropes.,canonical
+26-17,26,nexus,17,It is antisemitic to promote attitudes about Zionism that derive from antisemitic accusations.,canonical
+26-18,26,nexus,18,It is antisemitic to promote attitudes about Zionism that derive from antisemitic tropes.,canonical
+26-19,26,nexus,19,It is antisemitic to promote attitudes about Zionism that reinforce antisemitic accusations.,canonical
+26-20,26,nexus,20,It is antisemitic to promote attitudes about Zionism that reinforce antisemitic tropes.,canonical
+26-21,26,nexus,21,It is antisemitic to promote attitudes about Israel that derive from antisemitic accusations.,canonical
+26-22,26,nexus,22,It is antisemitic to promote attitudes about Israel that derive from antisemitic tropes.,canonical
+26-23,26,nexus,23,It is antisemitic to promote attitudes about Israel that reinforce antisemitic accusations.,canonical
+26-24,26,nexus,24,It is antisemitic to promote attitudes about Israel that reinforce antisemitic tropes.,canonical
+27-1,27,nexus,1,Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the media.,resolved
+27-2,27,nexus,2,Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the economy.,resolved
+27-3,27,nexus,3,Characterizing Israel as being part of a sinister world conspiracy of Jewish control of the government.,resolved
+27-4,27,nexus,4,"Characterizing Israel as being part of a sinister world conspiracy of Jewish control of other financial, cultural or societal institutions.",resolved
+28-1,28,nexus,1,Indiscriminately blaming suffering around the world on a hidden Jewish conspiracy.,canonical
+28-2,28,nexus,2,Indiscriminately blaming suffering around the world of being the maligning hand of Israel.,canonical
+28-3,28,nexus,3,Indiscriminately blaming suffering around the world of being the maligning hand of Zionism.,canonical
+28-4,28,nexus,4,Indiscriminately blaming injustices around the world on a hidden Jewish conspiracy.,canonical
+28-5,28,nexus,5,Indiscriminately blaming injustices around the world of being the maligning hand of Israel.,canonical
+28-6,28,nexus,6,Indiscriminately blaming injustices around the world of being the maligning hand of Zionism.,canonical
+29-1,29,nexus,1,"Holding individuals, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",canonical
+29-2,29,nexus,2,"Holding individuals, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.",canonical
+29-3,29,nexus,3,"Holding institutions, because they are Jewish and a priori culpable of real wrongdoing committed by Israel.",canonical
+29-4,29,nexus,4,"Holding institutions, because they are Jewish and a priori culpable of imagined wrongdoing committed by Israel.",canonical
+30-1,30,nexus,1,Considering Jews to be a priori incapable of setting aside their loyalty to the Jewish people.,canonical
+30-2,30,nexus,2,Considering Jews to be a priori incapable of setting aside their loyalty to Israel.,canonical
+31-1,31,nexus,1,"Denigrating the Jewish identity of certain Jews because they are perceived as holding the ""wrong"" position (too critical) on Israel.",resolved
+31-2,31,nexus,2,"Denigrating the Jewish identity of certain Jews because they are perceived as holding the ""wrong"" position (too favorable) on Israel.",resolved
+31-3,31,nexus,3,"Denying the Jewish identity of certain Jews because they are perceived as holding the ""wrong"" position (too critical) on Israel.",resolved
+31-4,31,nexus,4,"Denying the Jewish identity of certain Jews because they are perceived as holding the ""wrong"" position (too favorable) on Israel.",resolved
+32-1,32,nexus,1,It is antisemitic to use symbols that present all Jews as collectively guilty for the actions of the State of Israel.,canonical
+32-2,32,nexus,2,It is antisemitic to use images that present all Jews as collectively guilty for the actions of the State of Israel.,canonical
+33-1,33,nexus,1,It is antisemitic to attack a Jew because of her/his relationship to Israel.,canonical
+33-2,33,nexus,2,It is antisemitic to physically harm a Jew because of her/his relationship to Israel.,canonical
+34-1,34,nexus,1,It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that intentionally provokes antisemitic violence.,canonical
+34-2,34,nexus,2,It is antisemitic to convey intense hostility toward Jews who are connected to Israel in a way that irresponsibly (acting with disregard to potential violent consequences) provokes antisemitic violence.,canonical
+35-1,35,nexus,1,It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to define themselves as a people.,canonical
+35-2,35,nexus,2,It is antisemitic to treat Israel in a negative manner based on a claim that Jews alone should be denied the right to exercise any form of self-determination.,canonical
+36-1,36,nexus,1,"It is antisemitic to advocate a political solution that denies Jews the right to define themselves as a people, thereby denying them — because they are Jews — the right to self-determination.",resolved
+36-2,36,nexus,2,It is antisemitic to deny Jews the right to physical safety.,resolved
+36-3,36,nexus,3,"It is antisemitic to deny Jews full human, civil, and religious rights.",resolved
+37-1,37,nexus,1,"It is antisemitic to treat Israel differently solely because it is a Jewish state, using standards different than those applied to other countries.",canonical
+38-1,38,nexus,1,"As a general rule, criticism of Zionism should not, as such, be deemed antisemitic.",canonical
+38-2,38,nexus,2,"As a general rule, criticism of Israel should not, as such, be deemed antisemitic.",canonical
+38-3,38,nexus,3,"As a general rule, opposition to Israel's policies should not, as such, be deemed antisemitic.",canonical
+38-4,38,nexus,4,"As a general rule, nonviolent political action directed at the State of Israel should not, as such, be deemed antisemitic.",canonical
+38-5,38,nexus,5,"As a general rule, nonviolent political action directed at its policies should not, as such, be deemed antisemitic.",canonical
+39-1,39,nexus,1,Using accusations of antisemitism as a tool to suppress criticism of Israel is dangerous on many levels.,canonical
+40-1,40,nexus,1,It distracts attention from bona fide antisemitism.,canonical
+40-2,40,nexus,2,It infringes on the principle of freedom of expression.,canonical
+40-3,40,nexus,3,It militates against constructive dialogue among people with differing opinions.,canonical
+40-4,40,nexus,4,It militates against constructive debate among people with differing opinions.,canonical
+41-1,41,nexus,1,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se illegitimate.",canonical
+41-2,41,nexus,2,"Even contentious, strident, or harsh criticism of Israel for its policies, including those that led to the creation of Israel, is not per se antisemitic.",canonical
+41-3,41,nexus,3,"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se illegitimate.",canonical
+41-4,41,nexus,4,"Even contentious, strident, or harsh criticism of Israel for its actions, including those that led to the creation of Israel, is not per se antisemitic.",canonical
+42-1,42,nexus,1,Opposition to Zionism does not necessarily reflect specific anti-Jewish animus.,resolved
+42-2,42,nexus,2,Opposition to Zionism does not necessarily purposefully lead to antisemitic behaviors.,resolved
+42-3,42,nexus,3,Opposition to Zionism does not necessarily purposefully lead to antisemitic conditions.,resolved
+42-4,42,nexus,4,Opposition to Israel does not necessarily reflect specific anti-Jewish animus.,resolved
+42-5,42,nexus,5,Opposition to Israel does not necessarily purposefully lead to antisemitic behaviors.,resolved
+42-6,42,nexus,6,Opposition to Israel does not necessarily purposefully lead to antisemitic conditions.,resolved
+43-1,43,nexus,1,"For example, someone might oppose the principle of nationalism.",canonical
+43-2,43,nexus,2,"For example, someone might oppose ethnonationalist ideology.",canonical
+44-1,44,nexus,1,"Similarly, someone's personal experience may have been adversely affected by the creation of the State of Israel.",resolved
+44-2,44,nexus,2,"Similarly, someone's national experience may have been adversely affected by the creation of the State of Israel.",resolved
+45-1,45,nexus,1,These motivations toward Israel do not necessarily constitute antisemitic behavior.,canonical
+45-2,45,nexus,2,These motivations toward Zionism do not necessarily constitute antisemitic behavior.,canonical
+45-3,45,nexus,3,These attitudes toward Israel do not necessarily constitute antisemitic behavior.,canonical
+45-4,45,nexus,4,These attitudes toward Zionism do not necessarily constitute antisemitic behavior.,canonical
+46-1,46,nexus,1,Paying disproportionate attention to Israel is not prima facie proof of antisemitism.,canonical
+46-2,46,nexus,2,Treating Israel differently than other countries is not prima facie proof of antisemitism.,canonical
+48-1,48,jda,1,Antisemitism is discrimination against Jews as Jews.,example
+48-2,48,jda,2,Antisemitism is discrimination against Jewish institutions as Jewish.,example
+48-3,48,jda,3,Antisemitism is prejudice against Jews as Jews.,example
+48-4,48,jda,4,Antisemitism is prejudice against Jewish institutions as Jewish.,example
+48-5,48,jda,5,Antisemitism is hostility against Jews as Jews.,example
+48-6,48,jda,6,Antisemitism is hostility against Jewish institutions as Jewish.,example
+48-7,48,jda,7,Antisemitism is violence against Jews as Jews.,example
+48-8,48,jda,8,Antisemitism is violence against Jewish institutions as Jewish.,example
+49-1,49,jda,1,It is racist to essentialize (treat a character trait as inherent) about a given population.,resolved
+49-2,49,jda,2,It is racist to make sweeping negative generalizations about a given population.,resolved
+50-1,50,jda,1,What is true of racism in general is true of antisemitism in particular.,canonical
+51-1,51,jda,1,What is particular in classic antisemitism is the idea that Jews are linked to the forces of evil.,canonical
+52-1,52,jda,1,"This stands at the core of many anti-Jewish fantasies, such as the idea of a Jewish conspiracy in which ""the Jews"" possess hidden power that they use to promote their own collective agenda at the expense of other people.",canonical
+53-1,53,jda,1,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" control governments with a ""hidden hand"".",canonical
+53-2,53,jda,2,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" own the banks.",canonical
+53-3,53,jda,3,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" control the media.",canonical
+53-4,53,jda,4,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" act as ""a state within a state"".",canonical
+53-5,53,jda,5,"This linkage between Jews and evil continues in the present: in the fantasy that ""the Jews"" are responsible for spreading disease (such as Covid-19).",canonical
+54-1,54,jda,1,All these features can be instrumentalized by different (and even antagonistic) political causes.,canonical
+55-1,55,jda,1,Antisemitism can be manifested in words.,canonical
+55-2,55,jda,2,Antisemitism can be manifested in visual images.,canonical
+55-3,55,jda,3,Antisemitism can be manifested in deeds.,canonical
+56-1,56,jda,1,Examples of antisemitic words include utterances that all Jews are wealthy.,canonical
+56-2,56,jda,2,Examples of antisemitic words include utterances that all Jews are inherently stingy.,canonical
+56-3,56,jda,3,Examples of antisemitic words include utterances that all Jews are unpatriotic.,canonical
+57-1,57,jda,1,"In antisemitic caricatures, Jews are often depicted as grotesque.",canonical
+57-2,57,jda,2,"In antisemitic caricatures, Jews are often depicted with big noses.",canonical
+57-3,57,jda,3,"In antisemitic caricatures, Jews are often associated with wealth.",canonical
+58-1,58,jda,1,Examples of antisemitic deeds are: assaulting someone because she or he is Jewish.,example
+58-2,58,jda,2,Examples of antisemitic deeds are: attacking a synagogue.,example
+58-3,58,jda,3,Examples of antisemitic deeds are: daubing swastikas on Jewish graves.,example
+58-4,58,jda,4,Examples of antisemitic deeds are: refusing to hire people because they are Jewish.,example
+58-5,58,jda,5,Examples of antisemitic deeds are: refusing to promote people because they are Jewish.,example
+59-1,59,jda,1,Antisemitism can be direct.,canonical
+59-2,59,jda,2,Antisemitism can be indirect.,canonical
+59-3,59,jda,3,Antisemitism can be explicit.,canonical
+59-4,59,jda,4,Antisemitism can be coded.,canonical
+60-1,60,jda,1,"For example, ""the Rothschilds control the world"" is a coded statement about the alleged power of ""the Jews"" over banks.",canonical
+60-2,60,jda,2,"For example, ""the Rothschilds control the world"" is a coded statement about the alleged power of ""the Jews"" over international finance.",canonical
+61-1,61,jda,1,"Similarly, portraying Israel as the ultimate evil can be a coded way of racializing Jews.",canonical
+61-2,61,jda,2,"Similarly, portraying Israel as the ultimate evil can be a coded way of stigmatizing Jews.",canonical
+61-3,61,jda,3,"Similarly, grossly exaggerating its actual influence can be a coded way of racializing Jews.",canonical
+61-4,61,jda,4,"Similarly, grossly exaggerating its actual influence can be a coded way of stigmatizing Jews.",canonical
+62-1,62,jda,1,"In many cases, identifying coded speech is a matter of context, taking account of these guidelines.",canonical
+62-2,62,jda,2,"In many cases, identifying coded speech is a matter of judgement, taking account of these guidelines.",canonical
+63-1,63,jda,1,Denying the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,example
+63-2,63,jda,2,Denying the Holocaust by claiming that there were no extermination camps is antisemitic.,example
+63-3,63,jda,3,Denying the Holocaust by claiming that there were no gas chambers is antisemitic.,example
+63-4,63,jda,4,Denying the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.,example
+63-5,63,jda,5,Minimizing the Holocaust by claiming that the deliberate Nazi genocide of the Jews did not take place is antisemitic.,example
+63-6,63,jda,6,Minimizing the Holocaust by claiming that there were no extermination camps is antisemitic.,example
+63-7,63,jda,7,Minimizing the Holocaust by claiming that there were no gas chambers is antisemitic.,example
+63-8,63,jda,8,Minimizing the Holocaust by claiming that the number of victims was a fraction of the actual total is antisemitic.,example
+64-1,64,jda,1,Applying the symbols of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,canonical
+64-2,64,jda,2,Applying the images of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,canonical
+64-3,64,jda,3,Applying the negative stereotypes of classical antisemitism (see guidelines 2 and 3) to the State of Israel.,canonical
+65-1,65,jda,1,Holding Jews collectively responsible for Israel's conduct.,canonical
+65-2,65,jda,2,"Treating Jews, simply because they are Jewish, as agents of Israel.",canonical
+66-1,66,jda,1,"Requiring people, because they are Jewish, publicly to condemn Israel (for example, at a political meeting).",canonical
+66-2,66,jda,2,"Requiring people, because they are Jewish, publicly to condemn Zionism (for example, at a political meeting).",canonical
+67-1,67,jda,1,"Assuming that non-Israeli Jews, simply because they are Jews, are necessarily more loyal to Israel than to their own countries.",canonical
+68-1,68,jda,1,"Denying the right of Jews in the State of Israel to exist, collectively, as Jews, in accordance with the principle of equality.",canonical
+68-2,68,jda,2,"Denying the right of Jews in the State of Israel to exist, individually, as Jews, in accordance with the principle of equality.",canonical
+68-3,68,jda,3,"Denying the right of Jews in the State of Israel to flourish, collectively, as Jews, in accordance with the principle of equality.",canonical
+68-4,68,jda,4,"Denying the right of Jews in the State of Israel to flourish, individually, as Jews, in accordance with the principle of equality.",canonical
+69-1,69,jda,1,"Supporting the Palestinian demand for justice, as encapsulated in international law.",resolved
+69-2,69,jda,2,"Supporting the Palestinian demand for the full grant of their political, national, civil, and human rights, as encapsulated in international law.",resolved
+70-1,70,jda,1,Criticizing Zionism as a form of nationalism.,example
+70-2,70,jda,2,Opposing Zionism as a form of nationalism.,example
+70-3,70,jda,3,Arguing for a variety of constitutional arrangements for Jews and Palestinians in the area between the Jordan River and the Mediterranean.,example
+71-1,71,jda,1,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in two states.",resolved
+71-2,71,jda,2,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a binational state.",resolved
+71-3,71,jda,3,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a unitary democratic state.",resolved
+71-4,71,jda,4,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in a federal state.",resolved
+71-5,71,jda,5,"It is not antisemitic to support arrangements that accord full equality to all inhabitants ""between the river and the sea"" in whatever form.",resolved
+72-1,72,jda,1,Evidence-based criticism of Israel as a state.,canonical
+73-1,73,jda,1,This includes its institutions.,canonical
+73-2,73,jda,2,This includes its founding principles.,canonical
+74-1,74,jda,1,"It also includes its policies, domestic.",resolved
+74-2,74,jda,2,"It also includes its policies, abroad.",resolved
+74-3,74,jda,3,"It also includes its practices, domestic.",resolved
+74-4,74,jda,4,"It also includes its practices, abroad.",resolved
+74-5,74,jda,5,It also includes the conduct of Israel in the West Bank and Gaza.,resolved
+74-6,74,jda,6,It also includes the role Israel plays in the region.,resolved
+74-7,74,jda,7,"It also includes any other way in which, as a state, it influences events in the world.",resolved
+75-1,75,jda,1,It is not antisemitic to point out systematic racial discrimination.,canonical
+76-1,76,jda,1,"In general, the same norms of debate that apply to other states apply in the case of Israel and Palestine.",canonical
+76-2,76,jda,2,"In general, the same norms of debate that apply to other conflicts over national self-determination apply in the case of Israel and Palestine.",canonical
+77-1,77,jda,1,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including settler-colonialism.",canonical
+77-2,77,jda,2,"Thus, even if contentious, it is not antisemitic, in and of itself, to compare Israel with other historical cases, including apartheid.",canonical
+78-1,78,jda,1,"Boycott are commonplace, non-violent forms of political protest against states.",canonical
+78-2,78,jda,2,"Divestment are commonplace, non-violent forms of political protest against states.",canonical
+78-3,78,jda,3,"Sanctions are commonplace, non-violent forms of political protest against states.",canonical
+79-1,79,jda,1,"In the Israeli case they are not, in and of themselves, antisemitic.",canonical
+80-1,80,jda,1,"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 19 of the Universal Declaration of Human Rights.",resolved
+80-2,80,jda,2,"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under article 10 of the European Convention on Human Rights.",resolved
+80-3,80,jda,3,"Political speech does not have to be measured, proportional, tempered, or reasonable to be protected under other human rights instruments.",resolved
+81-1,81,jda,1,"Criticism that some may see as excessive is not, in and of itself, antisemitic.",canonical
+81-2,81,jda,2,"Criticism that some may see as contentious is not, in and of itself, antisemitic.",canonical
+81-3,81,jda,3,"Criticism that some may see as reflecting a ""double standard"", is not, in and of itself, antisemitic.",canonical
+82-1,82,jda,1,"In general, the line between antisemitic and non-antisemitic speech is different from the line between unreasonable and reasonable speech.",canonical
